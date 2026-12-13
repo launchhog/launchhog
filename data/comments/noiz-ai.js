@@ -1,0 +1,1 @@
+(window.COMMENTS=window.COMMENTS||{})["noiz-ai"]=[{"id":"x2112475369630797931","p":"x","by":"alixbuilds","at":"2026-10-20","s":105,"r":20,"u":"https://x.com/alixbuilds/status/2112475369630797931","v":6420,"t":"Going to pull the code right now to see if my local GPU can handle this preview version.\n\n#HelixWorld #NoizAI #worldmodel"}];

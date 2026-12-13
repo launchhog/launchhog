@@ -1,0 +1,1 @@
+(window.COMMENTS=window.COMMENTS||{})["blitz"]=[{"id":"x2054292118181482941","p":"x","by":"tom_doerr","at":"2026-05-12","s":281,"r":2,"u":"https://x.com/tom_doerr/status/2054292118181482941","v":17740,"t":"Automates iOS App Store submissions with AI\n\nhttps://t.co/2qKNY2ZLFn https://t.co/r96Vnjrk6C"}];
