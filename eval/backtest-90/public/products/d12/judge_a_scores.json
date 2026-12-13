@@ -1,0 +1,51 @@
+{
+ "tone_real": "mixed",
+ "X": {
+  "first_platform": "x",
+  "first_platform_ok": true,
+  "ignite_platform": "x",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "x",
+  "first_platform_ok": true,
+  "ignite_platform": "x",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "x",
+  "first_platform_ok": true,
+  "ignite_platform": "x",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 3,
+  "actionable": 4,
+  "grounded": 2
+ },
+ "rank": {
+  "X": 1,
+  "Y": 2,
+  "Z": 3
+ },
+ "why": "X and Y both correctly said to start on X with a famous-maker announcement and predicted the plain-markdown and privacy objections, with X's first title nearly matching the real winning pitch of 10,000 markdown files for an agent, while Z had no comparables evidence and was more generic."
+}

@@ -1,0 +1,35 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "privacy", "text": "Writers fear their manuscripts being used to train models or read by staff; ask for encryption at rest, guarantees against future terms changes, privacy front and centre on the homepage, and can't find the 'make book private' setting the privacy page promises.", "items": ["c1", "c4", "c10", "c36", "c47"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O2", "type": "objection", "kind": "privacy", "text": "Fiction about crime and dark subjects sent to third-party AI providers may be logged by their safety systems, flagged or censored, and later used against the author (custody, trials, jobs); 'it's just a story' as a loophole.", "items": ["c12", "c46", "c49"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O3", "type": "objection", "kind": "how", "text": "Does it work for non-fiction, teach-yourself books, blog posts and other non-novel writing, and can feedback adapt to the phase of writing?", "items": ["c3", "c24", "c34", "c43"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O4", "type": "objection", "kind": "wish", "text": "Copy-pasting into a non-Vim, non-git web editor is a non-starter; wants git push/zip upload, local backups and inline annotation or pull-request style views rather than abstract thread lists.", "items": ["c11"], "major": false, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O5", "type": "objection", "kind": "wish", "text": "Wants a visible structure map for branching/interactive stories that checks the story flows logically and has no dead loops.", "items": ["c5", "c30"], "major": false, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O6", "type": "objection", "kind": "wish", "text": "Extend the approach beyond book writing: contradiction and topic detection across technical spec docs, a companion for reading books, learning/tutoring.", "items": ["c7", "c17", "c38"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O7", "type": "objection", "kind": "wish", "text": "Integrate formal methods (e.g. Lean) to verify plot consistency.", "items": ["c26"], "major": false, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O8", "type": "objection", "kind": "alternative", "text": "Several similar tools already exist in this space (Fleshnote, Authrot, Marginalia, Journzy, PenMightier, another maker's reader-agent tool).", "items": ["c2", "c32", "c35", "c37", "c41", "c44"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O9", "type": "objection", "kind": "alternative", "text": "A general LLM or coding tool already does this: ChatGPT instructed not to write, or Cursor in ask mode.", "items": ["c23", "c39"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O10", "type": "objection", "kind": "premise", "text": "Literature doesn't need engineering or tools; some writers prefer writing by hand away from computers.", "items": ["c53", "c51"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O11", "type": "objection", "kind": "meta", "text": "Landing page demo: the video/animation is too fast and can't be paused, shows as a broken giant image on mobile, is confusing; wants a longer walkthrough and a clickable sample book with no sign-up.", "items": ["c8", "c9", "c14", "c20", "c52"], "major": true, "inferable": false, "product_level": false, "acknowledged": true},
+ {"id": "O12", "type": "objection", "kind": "meta", "text": "Hero headline reads as AI-written ('a claudism').", "items": ["c25"], "major": false, "inferable": false, "product_level": false, "acknowledged": true},
+ {"id": "P1", "type": "praise", "text": "Love the philosophy: AI that augments the writer like an exoskeleton or rubber duck, keeps humans at the centre and never writes for you; more tools should be like this.", "items": ["c6", "c15", "c21", "c22", "c27", "c31", "c42", "c19"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Exactly what I need to see threads, loose ends and consistency across a book; writers say they will try it.", "items": ["c5", "c13", "c33", "c17"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Feedback on an uploaded document was surprisingly decent.", "items": ["c11"], "major": false, "inferable": false},
+ {"id": "P4", "type": "praise", "text": "Foolscap is a great name.", "items": ["c18"], "major": false, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Many commenters say they have exactly this problem or want this kind of non-writing AI and will try it (c5, c6, c13, c21, c22, c33, c42), and the top thread is about privacy not need (c1, c4); only a few question the point or say ChatGPT already covers it (c39, c53).",
+ "alternatives": [
+  {"id": "A1", "name": "Fleshnote", "items": ["c2"]},
+  {"id": "A2", "name": "Cursor (ask mode)", "items": ["c23"]},
+  {"id": "A3", "name": "Authrot", "items": ["c32"]},
+  {"id": "A4", "name": "Journzy", "items": ["c35"]},
+  {"id": "A5", "name": "klntsky's reader-agent prose review tool", "items": ["c37"]},
+  {"id": "A6", "name": "ChatGPT instructed not to write", "items": ["c39"]},
+  {"id": "A7", "name": "PenMightier", "items": ["c41"]},
+  {"id": "A8", "name": "Marginalia", "items": ["c44"]},
+  {"id": "A9", "name": "Obsidian with templates", "items": ["c33"]},
+  {"id": "A10", "name": "Offline Emacs laptop", "items": ["c13"]},
+  {"id": "A11", "name": "Writing by hand in notebooks", "items": ["c51"]}
+ ],
+ "users": "Fiction and children's book authors, including a maker of branching interactive kids' stories, who want help tracking threads, loose ends and consistency; plus non-fiction, blog and technical-spec writers (often developers) asking whether it fits their texts."
+}

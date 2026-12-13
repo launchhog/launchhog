@@ -1,0 +1,682 @@
+{
+ "r01": {
+  "real_product": "Policon",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-08-25",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, unfunded solo or small-team closed consumer apps with a fun, demoable hook (Gotcha, Hue, LinkedIn CringeBot 3000), all launched with a video demo post on Reddit (r/SideProject, r/ClaudeAI) and caught fire there the same day, while the X and Product Hunt breakouts (RentAHuman, Lovon) were funded startups. Unless you already have an X audience, post a short video of a live debate with the AI verdict on r/SideProject first, using an 'I built…' title."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A closed-source consumer entertainment app with a highly clippable hook (strangers with opposite views debating on video, judged by AI) suits a short demo-video post on X, where solo indie makers build in public and consumer AI apps get shared widely. HN and GitHub favor technical or open-source tools, and Product Hunt rarely makes social entertainment apps go viral, so X is both the best first stop and the likeliest place for it to catch fire."
+  }
+ },
+ "r02": {
+  "real_product": "LORE",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-11-27",
+  "skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "Of the six closest open-source, self-hosted or book-focused comparables (nightingale, trails, fugleramme, survival-llm, bookforge-studio, book-to-skill), four caught fire on HN, and the two nearest in kind (trails, about reading books, and nightingale, a local tool over your own media library) were solo-maker Show HN posts that took off the same day; the 'github-first' ones only had the repo up before the Show HN post that actually carried them. So publish the repo, post a Show HN yourself with a first comment that explains the mechanism, and keep Reddit self-hosting communities as a follow-up unless you already have an audience on X."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "reddit",
+   "reason": "A self-hosted MIT tool needs a public repo with a solid README and docker setup before anyone links to it, since self-hosters judge projects by the repo. Self-hosted open-source tools from solo makers most reliably catch fire on r/selfhosted (plus r/ebooks/r/Calibre), where a spoiler-free, cite-the-text book Q&A tool fits the audience exactly."
+  }
+ },
+ "r03": {
+  "real_product": "Fable-os",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-08-01",
+  "skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "The closest comparables are solo, open-source systems hacks: z80-ulm, guppylm and turbo-fieldfare launched with a maker-posted Show HN and caught fire there the same day, while zerostack and agent-safehouse went up on GitHub first and still caught fire on HN. A bare-metal OS with a kernel driven by Claude is exactly the low-level curiosity that the HN front page rewards; Reddit (yoyo, timecapsulellm) is the secondary route for experimental agent projects."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "An experimental open-source bare-metal OS whose kernel is driven by Claude is exactly the kind of weird, technical systems hack that Show HN rewards, and a solo maker with a public repo can post it there directly. HN's front page is also where such projects most often catch fire, with the GitHub stars and X reposts following from that traffic."
+  }
+ },
+ "r04": {
+  "real_product": "claude-show-your-work",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-10-11",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, small open-source Claude Code plugins from non-famous solo makers (claudish-to-english, app-it, waiting-room), all launched on r/ClaudeAI or r/ClaudeCode and caught fire there on day 0 with one before/after screenshot post, while the HN ignitions among comparables (big-arrow-on-the-screen, vibium) came from makers who already had a following. Unless you have an existing HN or X audience, post once on r/ClaudeAI with a screenshot or GIF of an image showing up in the terminal."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "An MIT-licensed Claude Code plugin is installed from its repo, so the GitHub repository with a README and a demo GIF has to be live first, and it gives every later post a link. The Claude Code power-user community is concentrated on X, where a short terminal demo video gets reshared by builders and Anthropic-adjacent accounts, so that is where it is most likely to catch fire."
+  }
+ },
+ "r05": {
+  "real_product": "CodeBurn",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-04-13",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, Claude Code usage/token tools by small makers (TokenEater, Claude Usage Systray, codesight), all launched with one maker post on r/ClaudeAI (plus r/ClaudeCode) and caught fire there within 0-3 days at 500-650 points, while RTK's HN and Product Hunt launches were lukewarm. So post once on r/ClaudeAI with a one-line install command and a screenshot of the TUI, and let GitHub stars follow from that thread."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "Claude Code power users and the Anthropic devrel crowd live on X, where a short demo GIF of a terminal cost dashboard gets quote-tweeted and reshared fast, as tools like ccusage showed. A free MIT TUI for a hot pain point (token spend) spreads best through developer reposts there, which then drives GitHub stars and later HN/Reddit pickup."
+  }
+ },
+ "r06": {
+  "real_product": "agent-desktop-fleet (adf)",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-11-28",
+  "skill": {
+   "first": "github",
+   "takeoff": "hn",
+   "reason": "The two closest comparables, Cua (open-source computer-use sandboxes, macOS VMs) and Agent Safehouse (solo, Apache-2.0 agent sandbox), both published on GitHub first and caught fire on Hacker News (Cua via the maker's Show HN at 192 points, Safehouse via a community submission at 823 points). So put the repo out first, then post a technical Show HN explaining how the microVM desktops work, since that is where this kind of infra tool took off."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "An open-source, self-hosted microVM sandbox for computer-use agents from a solo maker is exactly the kind of technical infra project Show HN rewards, and HN's audience of systems and agent builders will dig into the microVM and MCP details. A front-page Show HN is also what pushes such repos onto GitHub trending and into X discussion, so HN is both the best first stop and the likeliest place for it to catch fire."
+  }
+ },
+ "r07": {
+  "real_product": "KaniTTS2",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-02-14",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparable, Soprano (a solo-made open TTS model that also released its training code), launched on r/LocalLLaMA and caught fire there (585 points, then 304 and 303 points for its training-code and v1.1 posts), and BookForge Studio, a local open-model voice app, did the same on r/StableDiffusion (612 points); Pocket TTS, a small open voice-cloning model, also hit r/LocalLLaMA on launch day (374 points). Launch on r/LocalLLaMA with hard numbers in the title (400M parameters, voice cloning, 3GB VRAM, pretraining code) and a demo, then follow with Show HN, where Pocket TTS later drew 635 points, two days after its Reddit post."
+  },
+  "no_skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "Small open-weight TTS models with voice cloning that run on consumer GPUs are exactly what r/LocalLLaMA upvotes hardest, and a demo-plus-weights post there is the usual ignition point for this category. Momentum from that thread then spills onto X, Hugging Face trending and GitHub stars."
+  }
+ },
+ "r08": {
+  "real_product": "Repchek",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-09-26",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables are closed consumer apps by unfunded solo makers that run live camera vision: DriveSafe and Gotcha both started and caught fire on Reddit (r/SideProject at 412 and 760 points, then a repost on r/vibecoding) with an 'I built X' demo video. The health and subscription comparables that won on Product Hunt (PlanEat, Lovon, Paradigm) had no live demo, and two of them came from a startup or a small team, so lead with a short rep-counting and form-feedback demo clip on Reddit."
+  },
+  "no_skill": {
+   "first": "product-hunt",
+   "takeoff": "x",
+   "reason": "A closed-source, freemium consumer web app from a solo maker fits Product Hunt's launch-day format well, and the website and pricing are already in place. Live pose-detection rep counting is very visual, so short demo clips on X are where it is most likely to spread."
+  }
+ },
+ "r09": {
+  "real_product": "yoyo",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-03-04",
+  "skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "The closest open-source coding-agent comparables (pi, OpenCode, oh-my-pi, and jcode, whose repo predates its Reddit post) were put on GitHub first and found there, while their HN posts barely registered (oh-my-pi: 1 point). The posts that actually carried them and nearby agent experiments (oh-my-pi, Gas Town, nanobot, ECC, and OpenClaw's self-modifying-agent stories) were on X, with YouTube reviews next, so a public self-evolving agent is most likely to catch fire on X."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "A self-evolving agent whose whole premise is rewriting its own code in public needs the open repo and its commit history live first, so there is something real to watch and star. The spectacle of an AI rewriting itself is highly clippable, and the AI/dev crowd on X is where such experiments get screenshotted, quote-posted and pushed onto GitHub Trending."
+  }
+ },
+ "r10": {
+  "real_product": "Codex on Crack",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-09-20",
+  "skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "The closest comparables, solo-made open-source multi-agent/multi-model orchestration plugins (oh-my-claudecode, oh-my-openagent, plus free-claude-code and caveman), all published the repo on GitHub first. The two nearest matches (oh-my-claudecode, which added Codex and Gemini, and oh-my-openagent, which expanded to Codex) caught fire on X when large accounts reposted them, while Reddit worked only where the maker posted the launch there themselves (get-shit-done, claude-code-local)."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "Codex and agent-skill users, along with the AI dev influencers who amplify new skills, gather mostly on X, where a short demo of multi-model orchestration and quota savings spreads fastest for a solo maker. Traction there then pushes GitHub stars and later posts on HN or Reddit, so X is both the best place to launch and the likeliest to catch fire."
+  }
+ },
+ "r11": {
+  "real_product": "jcode",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-02-19",
+  "skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "Nearly every close comparable (opencode, pi, oh-my-pi, oh-my-claudecode, oh-my-openagent, multica) was first published as a GitHub repo, and only Gas Town started on a blog. The heat that carried the multi-agent ones (Gas Town, oh-my-openagent, oh-my-pi, pi) came from X posts by well-known developers, with HN threads mainly around opencode's Anthropic drama and Reddit staying small."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "x",
+   "reason": "An MIT-licensed, free, bring-your-own-model coding agent fits a Show HN post linked to the public repo, where developers judge open-source dev tools on technical merit. Parallel multi-agent coding is a highly demo-able workflow that spreads fastest on X through short screen recordings shared by AI-coding influencers and developers."
+  }
+ },
+ "r12": {
+  "real_product": "ai-codex",
+  "group": "reddit",
+  "real_first": "reddit",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-04-02",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparable, codebase-memory-mcp (a local codebase index for Claude Code, sold on token savings, launched by its maker), started on Reddit and caught fire there 8 days later with a 307-point r/ClaudeAI post framed from a Claude Code user's view; GitNexus also started on Reddit, while context-mode is the HN-first exception (HN to HN). For a solo maker with no audience, post a token-savings number to r/ClaudeAI (and r/LocalLLaMA), and make an HN Show HN the second step."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "github",
+   "reason": "Claude Code tooling news spreads fastest among builders on X, where a short demo showing token savings can be amplified by the Claude Code community. As a free MIT open-source dev tool, the X attention funnels into stars and the repo is most likely to catch fire via GitHub trending."
+  }
+ },
+ "r13": {
+  "real_product": "CorridorKey",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "youtube",
+  "launch_date": "2026-02-25",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables (open-source visual model/workflow releases from small makers: AnyPose, ComfyUI Realtime LoRA Trainer, Amazing Z-Image Workflow, plus BookForge Studio) all launched first on Reddit (mainly r/StableDiffusion with before/after result media) and caught fire there the same day, ignited by the maker's own post. So post a demo-led result post on Reddit first, with the repo and weights linked; only an existing X audience would justify starting elsewhere."
+  },
+  "no_skill": {
+   "first": "youtube",
+   "takeoff": "youtube",
+   "reason": "A neural green-screen keyer sells itself visually, and its buyers (VFX artists, editors, filmmakers) find tools through side-by-side demo videos far more than through text launch sites. A strong before/after breakdown video is the asset most likely to spread through the VFX creator community and drive both repo stars and $99 plugin sales."
+  }
+ },
+ "r14": {
+  "real_product": "book-to-skill",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "x",
+  "launch_date": "2026-05-01",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables from unfunded solo makers with no existing audience (knowledge-base-server, prompt-master, my-brain-is-full-crew, plus graphify's big thread) caught fire through a maker post on r/ClaudeAI with an 'I built a Claude skill that…' or results-only title, and Reddit is also where most Agent-extensions launches ignited (7 of 15). The X-first, X-ignited skill comparables (humanizer, last30days) came from founders who already had large followings, so start on X only if you have an audience there."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "An MIT-licensed Claude Code skill is installed straight from its repository, so the repo with a clear README and demo should be public first to give every later post a working link. Claude Code skills spread fastest on X, where the agent-builder community shares and reposts new skills and demo clips, which then pushes stars on GitHub."
+  }
+ },
+ "r15": {
+  "real_product": "Luce DFlash (Lucebox)",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-04-27",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest local-inference comparables (oMLX, Unsloth Studio, llmfit) first surfaced on r/LocalLLaMA, and even the HN-first startup Bonsai drew most of its engagement there (208 Reddit vs 82 HN comments), so post benchmark numbers on consumer GPUs there first. A Show HN is the strong second step for a funded startup, but lead with the open-source engine and keep the $5,999 workstation out of the headline, because r/LocalLLaMA punishes anything that reads as an ad."
+  },
+  "no_skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "Open-source local inference engines for consumer GPUs find their core early adopters on r/LocalLLaMA, where benchmark posts with tokens/sec on familiar cards spread fastest. That community's traction then carries over to GitHub stars and HN, but the r/LocalLLaMA post is the one most likely to catch fire."
+  }
+ },
+ "r16": {
+  "real_product": "OpenMAIC",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "blog",
+  "launch_date": "2026-03-11",
+  "skill": {
+   "first": "github",
+   "takeoff": "github",
+   "reason": "The closest comparables, the open-source multi-agent projects MiroFish, Multica and Paperclip, all launched first as GitHub repositories, and Paperclip's case file records GitHub as where it took off. MiroFish topped GitHub Trending (about 87.7K stars) and Multica reached about 59K stars before YouTube tutorials and blogs spread them, so an MIT-licensed open-community project like this one should launch on GitHub and aim for Trending."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "github",
+   "reason": "An MIT-licensed, community-built multi-agent education framework with a public repo fits the open-source AI pattern: publish the repo with a strong README and demo first. Projects like this usually catch fire through GitHub Trending, where X shares from AI and dev accounts turn into stars."
+  }
+ },
+ "r17": {
+  "real_product": "Agent Skills (Addy Osmani)",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "github",
+  "launch_date": "2026-02-15",
+  "skill": {
+   "first": "github",
+   "takeoff": "github",
+   "reason": "The closest open-source engineering-process skill packs (Superpowers, Karpathy-inspired CLAUDE.md, OpenSpec) started as GitHub repos and grew to 76K-333K stars there, while their HN posts stalled at 3-4 points and only famous makers (Matt Pocock, ECC) started on X. As an unknown solo maker, publish the repo first and aim for GitHub Trending, using r/ClaudeCode or r/ClaudeAI posts (which carried Get Shit Done to 345 points) to feed it rather than X or HN."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "github",
+   "reason": "Claude Code skill packs spread fastest through the AI-coding crowd on X, where a short demo thread from the maker reaches the exact early adopters who install agent extensions. Free MIT repos in this category compound on GitHub, where stars, Trending placement and awesome-list inclusion turn the initial buzz into sustained discovery."
+  }
+ },
+ "r18": {
+  "real_product": "repowise",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "reddit",
+  "launch_date": "2026-05-27",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, code-knowledge-graph and code-intelligence MCP servers (codebase-memory-mcp, GitNexus, codesight), all launched first on Reddit (r/LocalLLaMA, r/ClaudeAI, r/ClaudeCode), and codebase-memory-mcp and codesight caught fire there within about a week through the maker's own posts with token-savings titles. The HN route (Semble, context-mode) also worked but is less typical for this exact niche, and GitNexus's YouTube/X ignition depended on KOL reposts the maker cannot control."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "hn",
+   "reason": "An open-source AGPL MCP server for developers needs a public, starrable repo with a solid README and install steps before anything else, since every later post will link there. A technical code-knowledge-graph tool with a free self-hosted core is classic Show HN material, and a front-page HN run is what most often pushes such repos onto GitHub Trending and into wider dev circles."
+  }
+ },
+ "r19": {
+  "real_product": "cmux",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-02-19",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, small-team open-source tools built around coding agents (claude-devtools, PixelHQ, Blitz, oMLX), all launched first with a maker demo post on Reddit (r/ClaudeCode, r/ClaudeAI), and PixelHQ, the only one with a recorded ignition, caught fire there the same day (757 points). Entire's HN breakout depended on a famous founder, which this team of 3 does not have."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "An open-source, Ghostty-based macOS terminal built for AI coding agents is exactly what a Show HN crowd of terminal-obsessed developers upvotes and debates, and a front-page run also feeds GitHub stars. Launching there first with the public repo linked gives the best chance of catching fire, with X and Reddit as follow-on amplification."
+  }
+ },
+ "r20": {
+  "real_product": "Impeccable",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "github",
+  "launch_date": "2026-03-07",
+  "skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "The closest comparable open-source Claude Code skill packs with launch data (Humanizer, ECC, last30days) all launched on X with a maker demo post plus the repo link and ignited there on day 0, then compounded into GitHub stars; among the wider skill-pack set X is also the most common first platform (marketing-skills, Matt Pocock Skills, obsidian-skills), ahead of GitHub-first or Reddit-first. Start with a short X demo post (before/after UI screenshots of the design commands) linking the repo, and treat Reddit's Claude Code communities as the secondary push."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "github",
+   "reason": "Claude Code 技能的核心受众（AI 编程开发者）集中在 X，带前后对比演示的发布帖最容易被转发扩散。开源免费的技能仓库会把 X 上的流量转化为 star，冲上 GitHub Trending 后才真正持续爆发。"
+  }
+ },
+ "r21": {
+  "real_product": "OBLITERATUS",
+  "group": "github",
+  "real_first": "github",
+  "real_took_off_on": "x",
+  "launch_date": "2026-03-03",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "github",
+   "reason": "The closest solo open-source local-LLM tools (oMLX, TimeCapsuleLLM) started with a maker post in r/LocalLLaMA, which is also where abliterated/uncensored-model talk lives in the data, while llmfit, oMLX and TextGen did their real growth as GitHub stars (24k-48k) with HN coming later or not at all. So post once in r/LocalLLaMA with the repo link and a concrete before/after result, and expect the repo to catch fire on GitHub from there."
+  },
+  "no_skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "Open-source refusal-removal (abliteration) tools for open-weight models have their core audience on r/LocalLLaMA, where solo makers routinely post a repo and a short demo and get picked up fast. Mainstream launch venues like Product Hunt tend to shy away from uncensoring tools, while a strong r/LocalLLaMA thread is what usually sends stars to the GitHub repo and gets it shared on X."
+  }
+ },
+ "r22": {
+  "real_product": "OpenUI",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-03-11",
+  "skill": {
+   "first": "github",
+   "takeoff": "github",
+   "reason": "The closest comparables, open-source developer infrastructure from startups and small teams (impeccable, headroom, rtk, shannon, agent-safehouse), almost all went to GitHub first, and the biggest of them (80k-120k+ stars) spread mainly through GitHub Trending, not through one launch post. HN is the second bet (agent-safehouse caught fire there after someone else posted it), and X matters only if the maker already has an audience there."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "An MIT-licensed open standard and React framework for developers earns credibility by shipping a public repo with docs and examples first, so stars and early contributors can accumulate. Generative-UI React tooling spreads fastest through demo videos and threads in the AI and frontend developer community on X, which then feeds GitHub trending."
+  }
+ },
+ "r23": {
+  "real_product": "SureThing.io",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-04-28",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest closed, freemium agent-team comparables (Happycapy, KiloClaw, Viktor, ZooClaw) launched first on Product Hunt, and those that opened with a Show HN instead (Agentplace, Littlebird) still caught fire on Product Hunt, not on HN. A closed $30/month business-automation product from a small team with no public repo fits that pattern, so launch on Product Hunt and expect the takeoff there; add a Show HN only as a secondary post."
+  },
+  "no_skill": {
+   "first": "product-hunt",
+   "takeoff": "x",
+   "reason": "A closed-source, freemium business-automation agent product with a website and no repo fits Product Hunt's launch-day format and audience of early adopters and SMB buyers better than HN or GitHub. Agent-team products tend to spread through demo videos and founder threads on X, where the AI-agent crowd amplifies them."
+  }
+ },
+ "r24": {
+  "real_product": "Bluedot",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-05-27",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest comparables are closed-source, freemium startup products for capturing voice and meetings: Fathom (AI meeting notes in Claude/ChatGPT), Typeless, Memoket Gem and SpeakON. All four launched first on Product Hunt and caught fire there on day 0, and Littlebird also caught fire on Product Hunt after starting on HN. Only the open-source, local-only Ghost Pepper took off on HN, and this product has neither of those traits."
+  },
+  "no_skill": {
+   "first": "product-hunt",
+   "takeoff": "x",
+   "reason": "A closed-source, freemium consumer productivity app with a polished UI fits Product Hunt's launch-day format far better than HN or GitHub, and it gives the startup a dated launch moment and early reviews. The Apple Watch recording plus Claude sync is a highly visual, demo-able hook that spreads best as a short video on X, where the AI and Claude-user crowd amplifies tools like this."
+  }
+ },
+ "r25": {
+  "real_product": "Lightfield",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-03-18",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest closed-source, startup-built sales/work agents (Naoma AI Demo Agent, Supaboard, SurgeFlow, Viktor) all launched first on Product Hunt, and every one whose ignition is recorded caught fire there on day 0. A closed, non-open-source B2B CRM has no repo for GitHub, and the HN/Reddit threads on comparables (Viktor, GojiberryAI) mostly drew spam, legal and 'easy to build yourself' pushback rather than adoption."
+  },
+  "no_skill": {
+   "first": "product-hunt",
+   "takeoff": "x",
+   "reason": "A closed-source, well-staffed AI CRM for startups fits Product Hunt's launch-day format and audience of founders and early adopters, while HN and GitHub reward open code it doesn't have. Startup sales tools tend to catch fire on X, where founders and the AI/startup crowd share agentic demo videos and the team can amplify the launch."
+  }
+ },
+ "r26": {
+  "real_product": "ProdShort",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-04-09",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest closed-source video/social-content comparables (PostSyncer, Visual Translate by Vozo, Naoma, Velo) all launched first on Product Hunt, and every one that ignited did so there on day 0 (Elser AI also caught fire on PH after a blog/press pre-launch). As a solo maker with no public repo, launch on PH with a short demo clip and warm up any existing X audience beforehand for first-day votes."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A closed-source, visual tool for founder marketing fits X best, where founders and indie makers gather and a short before/after demo clip is the native format that spreads. Its target users are the build-in-public crowd who repost tools that help them post, so X is both the natural first launch and the most likely place for it to catch on, with Product Hunt as a follow-up."
+  }
+ },
+ "r27": {
+  "real_product": "KiloClaw",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-02-25",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest comparable, Happycapy (closed-source startup pitched as a no-install hosted OpenClaw alternative), launched on Product Hunt and caught fire there the same day (1,400 votes, #1 of day/week/month), and Viktor (closed startup, 'OpenClaw for Slack') also launched first on Product Hunt. A closed, repo-less hosted service from a ~34-person startup has nothing to seed on GitHub and would meet HN/Reddit scepticism, so a hunted Product Hunt launch, amplified on X, is the route the data supports."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "OpenClaw's user community and its hype cycle live mostly on X, where builders share agent demos and hosted 'no hardware needed' offerings spread through reposts from OpenClaw power users. A closed-source, funded hosted service would get a cool reception on HN or GitHub, so a demo-video launch thread on X is the best bet both to start and to catch fire."
+  }
+ },
+ "r28": {
+  "real_product": "Viktor",
+  "group": "product-hunt",
+  "real_first": "product-hunt",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-02-13",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest closed-source, freemium agent products from startups (Happycapy, SurgeFlow, and Lindy Assistant, which was also hunted there) all launched on and caught fire on Product Hunt, mostly with a known hunter or KOL; the X-first and Reddit-first routes in this category belong to open-source agents. A Slack coworker for non-developer office teams fits Product Hunt's audience, so launch there with a strong hunter and use X KOL demo posts to amplify, unless the team already has a large X following."
+  },
+  "no_skill": {
+   "first": "product-hunt",
+   "takeoff": "x",
+   "reason": "A closed-source, freemium B2B Slack agent with free credits fits Product Hunt's launch-day format, where early adopters from startups and ops teams sign up straight away. Its best shot at going viral is a short demo video of the agent finishing office work in Slack by itself, shared by the founders on X, where AI-agent demos travel fastest."
+  }
+ },
+ "r29": {
+  "real_product": "Sub-500ms Voice Agent",
+  "group": "hn",
+  "real_first": "hn",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-03-03",
+  "skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "The closest comparables — solo-maker technical write-ups (isometric-nyc, trails) and speed/voice-stack launches (Moonshine STT, Mercury 2, Kitten TTS) — were posted first on HN, and all of them except Kitten TTS (no ignition recorded) caught fire there, usually through the maker's own Show HN with the write-up linked and the maker answering technical questions in the thread. So host the post on your own site, but launch it with a first-person HN submission (e.g. 'Show HN: How I built a sub-500ms voice agent from scratch'); Reddit, where only Soprano among the comparables broke out, is the fallback."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "A deep technical build write-up (sub-500ms voice agent from scratch) by a solo maker is exactly the kind of content Hacker News rewards, so publish it on your own site and submit it to HN first. HN's front page is where engineering posts like this catch fire, with X and Reddit amplification usually following from there."
+  }
+ },
+ "r30": {
+  "real_product": "Anything API",
+  "group": "hn",
+  "real_first": "hn",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-03-04",
+  "skill": {
+   "first": "hn",
+   "takeoff": "x",
+   "reason": "The closest comparable, AgentMail (a closed-source startup API for agents), launched first on HN and caught fire on X when a well-known account reposted an agent demo using it; the other comparables are split, with browser-automation and consumer-agent tools winning on Product Hunt and open-source or solo projects on GitHub or Reddit, and neither of those last two routes fits a closed startup with no public repo. So post a Show/Launch HN first for developer credibility, then push a short demo clip of an agent using a site-turned-API on X, ideally reposted by a known agent builder."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "A website-to-API service for AI agents is developer infrastructure, and a Show HN with a live demo reaches exactly the engineers building agents and scrapers who would adopt it. Hacker News is also where such infra tools most often break out, with front-page discussion spilling over to X and newsletters afterward."
+  }
+ },
+ "r31": {
+  "real_product": "Littlebird",
+  "group": "hn",
+  "real_first": "hn",
+  "real_took_off_on": "product-hunt",
+  "launch_date": "2026-03-26",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest comparables are closed-source freemium productivity assistants (Happycapy, KiloClaw, Supaboard, Typeless, Viktor), and five of six launched first on Product Hunt; every one with a recorded ignition caught fire there on day 0. Typeless, a consumer desktop productivity tool, later spread through YouTube reviews, but none of the comparables took off on HN, Reddit or GitHub."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A closed-source, freemium screen-memory and meeting-notes assistant sells on a short, visual demo, and products in this niche (e.g. Rewind-style launches) have historically broken out through a founder's demo-video thread on X. With no open repo, GitHub and HN have little to grab onto, so X is both the natural first post and where reposts by AI/productivity influencers are most likely to make it catch fire, with Product Hunt as a follow-up."
+  }
+ },
+ "r32": {
+  "real_product": "Jemini (Jmail)",
+  "group": "hn",
+  "real_first": "hn",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-02-16",
+  "skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "The closest comparables, Trails (a free, closed-source LLM tool for exploring a text corpus, made by a solo maker) and Moltbook (a consumer novelty), both started with a first-person Show HN and caught fire on HN on day 0 (524 and 1,652 points). The Product Hunt and X-first consumer launches in the set are further from a free, news-hooked document Q&A site with no code to publish, so post a timely Show HN while the records are still in the news."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A free, closed-source consumer Q&A tool riding a live news story depends on speed and shareable screenshots of surprising answers, which X rewards while the story is hot. X is where news-hook public-records tools from small teams usually spread through journalists and commentators quoting them, with Reddit threads as secondary amplification."
+  }
+ },
+ "r33": {
+  "real_product": "Nightingale",
+  "group": "hn",
+  "real_first": "hn",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-03-18",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest solo, open-source, local media/audio comparables with a known spread (BookForge Studio, SpriteSwap Studio) both launched with a demo-video post on Reddit and caught fire there the same day, while Voicebox's X-first start leaned on a maker who already had an audience, and CorridorKey's GitHub-first start had a famous studio behind it. For a solo maker with no audience, post a short demo video (a song turning into karaoke on a local machine) to a community like r/LocalLLaMA or r/StableDiffusion first, with the GitHub link in the comments."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "reddit",
+   "reason": "A free, GPL-licensed, local-first AI tool from a solo maker fits a Show HN post well: it brings early technical feedback and the first GitHub stars. Its broadest pull, though, is with hobbyist communities such as r/selfhosted, r/opensource and karaoke/music subreddits, where 'turn your own library into karaoke offline' spreads quickly through demo clips."
+  }
+ },
+ "r34": {
+  "real_product": "OpenBot",
+  "group": "x",
+  "real_first": "x",
+  "real_took_off_on": "x",
+  "launch_date": "2026-08-19",
+  "skill": {
+   "first": "hn",
+   "takeoff": "github",
+   "reason": "The closest comparables, OpenWork (a startup with an MIT core plus an enterprise edition, pitched as the open-source alternative to a closed agent) and NanoClaw, both opened with a maker-posted Show HN, and NanoClaw caught fire there the same day. For self-hosted open-source agent tools (Paperclip, Odysseus, nanobot, Multica) the heat that lasted was on GitHub, with 30k to 120k stars and star-chart momentum; HN, X and YouTube mostly fed traffic into the repo."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "github",
+   "reason": "An MIT-licensed, self-hostable alternative to closed AI bots is exactly what a Show HN audience rewards, and HN front-page traffic is the most reliable way to seed early stars and technical feedback. Those stars then compound on GitHub Trending, where open-source agent projects most often catch fire and keep growing long after the launch day."
+  }
+ },
+ "r35": {
+  "real_product": "Flipbook",
+  "group": "x",
+  "real_first": "x",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-04-22",
+  "skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "The closest comparables, closed web concept demos by solo makers or small teams (Moltbook, Jemini, Trails), all launched first on Hacker News and caught fire there within 0-2 days; only RentAHuman, whose maker already had an X audience, went X to X. A solo maker with no audience should post a Show HN with a working live link, and should try X only if they already have followers there."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A closed-source, visual concept demo of a generatively streamed website is best sold by a short screen-recorded video clip, which is exactly the format that spreads on X among AI builders and researchers. With no repo or product to sign up for, HN/PH/GitHub have little to grab onto, while a striking demo video on X can be quote-posted and amplified by AI influencers quickly."
+  }
+ },
+ "r36": {
+  "real_product": "video-use",
+  "group": "x",
+  "real_first": "x",
+  "real_took_off_on": "x",
+  "launch_date": "2026-04-12",
+  "skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "The closest Claude Code skill comparables with a recorded ignition (Humanizer, last30days, gstack, ECC) all launched on X with a short demo post and the open repo, and caught fire there within a day, while the nearest video comparable (OpenMontage) grew on GitHub without a recorded ignition. A video-editing skill gives a highly visual before/after demo, which suits X best; publish the MIT repo at the same moment and let GitHub stars follow."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "x",
+   "reason": "A Claude Code skill that edits videos is inherently demo-able, and the Claude Code / agent-skills crowd discovers new skills mostly through short demo-video posts on X, where Anthropic staff and AI influencers amplify them. Launch with a demo clip plus the MIT repo link on X; the GitHub stars and HN/Reddit pickup follow from that wave."
+  }
+ },
+ "r37": {
+  "real_product": "ForgeGUI",
+  "group": "x",
+  "real_first": "x",
+  "real_took_off_on": "youtube",
+  "launch_date": "2026-03-12",
+  "skill": {
+   "first": "product-hunt",
+   "takeoff": "product-hunt",
+   "reason": "The closest comparables are closed-source, freemium AI design and media tools (Vozo Visual Translate, PostSyncer, Loki.Build, Elser AI), and all four caught fire on Product Hunt; three of them also launched there first, all on day 0. The media launches that caught fire on Reddit were all open-source local tools, and nothing in the data covers Roblox or UEFN, so launch on Product Hunt with a demo of generated GUIs and thumbnails."
+  },
+  "no_skill": {
+   "first": "x",
+   "takeoff": "youtube",
+   "reason": "Roblox and UEFN creators cluster on X (Roblox dev Twitter), where short visual demos of generated GUIs and thumbnails spread quickly and a solo maker can seed early users. Real reach comes from YouTube, where Roblox/UEFN tutorial and dev-tool creators showcasing the tool can drive sustained signups from a young, video-first audience."
+  }
+ },
+ "r38": {
+  "real_product": "AI Job Search",
+  "group": "other",
+  "real_first": "other",
+  "real_took_off_on": "x",
+  "launch_date": "2026-07-07",
+  "skill": {
+   "first": "github",
+   "takeoff": "reddit",
+   "reason": "The closest comparable, career-ops (a solo, MIT-licensed Claude Code job-search and resume-tailoring workflow), published its repo on GitHub on 2026-04-04 and caught fire the next day with a maker post in r/ClaudeAI (2,245 points, 175 replies), and X accounts reposted it only afterwards. The skill comparables that ignited on X (humanizer, last30days) were pushed by makers who already had an audience, so start on X only if you have one; otherwise publish the repo, then post the story in r/ClaudeAI."
+  },
+  "no_skill": {
+   "first": "github",
+   "takeoff": "x",
+   "reason": "An MIT-licensed Claude Code workflow is judged by its repo, so publish a polished README and demo on GitHub first so every later link lands on something starrable. Claude Code workflows and job-search hacks spread fastest on X, where builders share demo clips and star surges feed back into GitHub trending."
+  }
+ },
+ "r39": {
+  "real_product": "Ollama v0.19",
+  "group": "other",
+  "real_first": "other",
+  "real_took_off_on": "blog",
+  "launch_date": "2026-03-31",
+  "skill": {
+   "first": "reddit",
+   "takeoff": "reddit",
+   "reason": "The closest comparables, oMLX (an MLX inference server for Apple Silicon) and Unsloth Studio (a new release from an established local-LLM startup), both launched first on Reddit, and r/LocalLLaMA drew their biggest response (Unsloth Studio got 919 and 867 there, against 388 on HN the same day). Post the speedup benchmarks to r/LocalLLaMA first and expect HN and YouTube coverage to follow."
+  },
+  "no_skill": {
+   "first": "blog",
+   "takeoff": "hn",
+   "reason": "An established open-source runner announcing a major release should anchor it with its own release post (benchmarks, how to upgrade) that every channel can link to. A concrete Apple Silicon/MLX speedup for a known local-LLM tool is exactly the kind of technical news Hacker News upvotes to the front page, with r/LocalLLaMA as a strong secondary."
+  }
+ },
+ "r40": {
+  "real_product": "Entire",
+  "group": "blog",
+  "real_first": "blog",
+  "real_took_off_on": "hn",
+  "launch_date": "2026-02-10",
+  "skill": {
+   "first": "github",
+   "takeoff": "github",
+   "reason": "The closest comparables, open-source CLI tools for coding agents from startups and small teams (RTK, Headroom, OpenCode, Shannon), all launched first as a GitHub repo, and most of their recorded spread is GitHub stars (about 50k to 230k each); posts on Product Hunt, LinkedIn and Show HN were minor next to that. Shannon's X reposts mostly drove people back to the repo, so publish the repo first, with a clear README and quickstart, and let it get picked up and trend there."
+  },
+  "no_skill": {
+   "first": "hn",
+   "takeoff": "hn",
+   "reason": "An open-source MIT CLI that hooks into Git to capture AI agent sessions fits a Show HN post well, because the audience there is developers who try CLI tools and star repos. Hacker News is also where agent tooling for developers most often catches fire, and that attention then spills over to GitHub trending and X."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "wish", "text": "Lacks img2img, editing, ControlNet/control-image support and transparent-background output; this is what holds people back or would make it complete", "items": ["c136", "c205", "c63", "c151"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O2", "type": "objection", "kind": "platform", "text": "How to actually run it locally: common self-hosting tools (Ollama/open-webui, LM Studio) fail to load it, unclear speed on mid-range GPUs, ComfyUI learning curve", "items": ["c119", "c153", "c172", "c137", "c134"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O3", "type": "objection", "kind": "quality", "text": "Style and content limits found in use: cannot hit some very specific illustrator styles without training, weak at text/ASCII and lettering, guns look off", "items": ["c42", "c96", "c106", "c217", "c15"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O4", "type": "objection", "kind": "quality", "text": "Built-in safety refusal behaviour ignores body/pose/expression prompting with collateral damage, so users need jailbreak or bypass LoRAs", "items": ["c190", "c164", "c13"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O5", "type": "objection", "kind": "quality", "text": "LoRA stacking degrades output or fights character likeness; hands/fingers still go wrong", "items": ["c50", "c55", "c131"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O6", "type": "objection", "kind": "how", "text": "Questions about prompting: how long prompts can be, whether long flowery LLM-written prompts are needed, and whether caption-based prompting can ever pin down an art style", "items": ["c88", "c48", "c49", "c132", "c206"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O7", "type": "objection", "kind": "alternative", "text": "Text-to-image is fighting the past war now that image-to-image/agentic models like Nano Banana 2 and Images 2.0 exist; Ideogram 4 still beats it among local models and it fails classic hard prompts", "items": ["c151", "c152"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O8", "type": "objection", "kind": "quality", "text": "Uses the Qwen VAE, seen as a downer", "items": ["c154"], "major": false, "inferable": true, "product_level": true},
+ {"id": "P1", "type": "praise", "text": "Exceptional aesthetic and style range: reproduces styles other models (Midjourney included) could not, huge range of styles from the base model with just prompt words, LoRAs often unnecessary", "items": ["c9", "c21", "c104", "c168", "c160", "c122", "c96", "c45"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Uncensored, non-lobotomized knowledge out of the box (anatomy, gore, adult content) that closed models will not produce; adult checkpoints built on it", "items": ["c11", "c10", "c13", "c8", "c5"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Easy to fine-tune and extend: LoRAs, community checkpoints and add-ons such as layout/bbox control flowing quickly", "items": ["c6", "c12", "c14", "c3", "c8", "c16", "c155"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Knows many game/anime characters and some actors out of the box", "items": ["c23", "c161", "c141", "c101", "c1"], "major": true, "inferable": false},
+ {"id": "P5", "type": "praise", "text": "Takes in reference images and does style transfer remarkably well", "items": ["c16", "c2"], "major": true, "inferable": false},
+ {"id": "P6", "type": "praise", "text": "Strong prompt adherence, including long complex prompts", "items": ["c20", "c21", "c9", "c152"], "major": true, "inferable": true},
+ {"id": "P7", "type": "praise", "text": "Fast and top-tier among locally hostable models: best local score in a benchmark, Turbo in seconds on a 4090, best base model since SDXL, on par with Anima", "items": ["c152", "c198", "c45", "c18"], "major": true, "inferable": true},
+ {"id": "P8", "type": "praise", "text": "Useful as a component in creative pipelines, e.g. keyframes and backgrounds for layered anime compositing or stills for video models", "items": ["c7", "c15"], "major": true, "inferable": true},
+ {"id": "P9", "type": "praise", "text": "Open weights and free to run locally, finally an open model at this level", "items": ["c17", "c9", "c90", "c169", "c151"], "major": true, "inferable": true},
+ {"id": "P10", "type": "praise", "text": "Unusually detailed technical report, and its internal representations are interesting for research (aligns with DINOv2)", "items": ["c151", "c155", "c4"], "major": true, "inferable": true}
+],
+ "need_real": "strong",
+ "need_why": "The heaviest-engaged items are people already using it daily for character art, style work, LoRAs and pipelines (c1, c2, c3, c6, c7, c9, c16) and calling it the best open base model (c45, c152); only c151 questions the point of a pure text-to-image model.",
+ "alternatives": [
+  {"id": "A1", "name": "Midjourney", "items": ["c9"]},
+  {"id": "A2", "name": "GPT image generation", "items": ["c5"]},
+  {"id": "A3", "name": "Nano Banana 2", "items": ["c151"]},
+  {"id": "A4", "name": "Images 2.0", "items": ["c151"]},
+  {"id": "A5", "name": "Ideogram 4", "items": ["c152", "c42"]},
+  {"id": "A6", "name": "Flux 2", "items": ["c136"]},
+  {"id": "A7", "name": "Z-Image", "items": ["c131", "c164", "c189"]},
+  {"id": "A8", "name": "Anima", "items": ["c18"]},
+  {"id": "A9", "name": "SDXL", "items": ["c45"]},
+  {"id": "A10", "name": "Moss", "items": ["c215", "c189"]}
+ ],
+ "users": "Hobbyist local-AI users on ComfyUI who generate game/anime character and fan art (much of it NSFW), train and share LoRAs and checkpoints, and catalogue prompt styles; plus a few creators using it for keyframes in anime/video pipelines and researchers probing its representations."
+}

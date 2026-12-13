@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "product-hunt",
+  "first_platform_ok": true,
+  "ignite_platform": "product-hunt",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "product-hunt",
+  "first_platform_ok": true,
+  "ignite_platform": "product-hunt",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "x",
+  "first_platform_ok": false,
+  "ignite_platform": "x",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "Y": 1,
+  "X": 2,
+  "Z": 3
+ },
+ "why": "Y predicted the warm PH-first, PH-ignited launch and covered the most real questions (debate bias, guardrail conflicts, vague policies, model export), with comparable-launch evidence that sharpened its tone and route calls; X got the route and tone right with slightly less theme coverage, while Z, though right that the need is strong, routed the launch research-first on X/LinkedIn and expected a more contested reception."
+}

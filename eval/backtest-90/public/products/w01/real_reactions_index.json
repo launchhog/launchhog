@@ -1,0 +1,415 @@
+{
+ "c1": {
+  "platform": "x",
+  "date": "2026-04-28",
+  "engagement": 547.0,
+  "source_id": "x2049188973059400173",
+  "url": "https://x.com/danwintermeyer/status/2049188973059400173"
+ },
+ "c2": {
+  "platform": "x",
+  "date": "2026-10-04",
+  "engagement": 172.0,
+  "source_id": "x2106653646415102197",
+  "url": "https://x.com/v_garg_s/status/2106653646415102197"
+ },
+ "c3": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 19.0,
+  "source_id": "ph5326621",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c4": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 10.0,
+  "source_id": "ph5325731",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c5": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 10.0,
+  "source_id": "ph5326321",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c6": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 10.0,
+  "source_id": "ph5326923",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c7": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 9.0,
+  "source_id": "ph5326132",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c8": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 9.0,
+  "source_id": "ph5325705",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c9": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 8.0,
+  "source_id": "ph5325827",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c10": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 7.0,
+  "source_id": "ph5326065",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c11": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 7.0,
+  "source_id": "ph5326077",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c12": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 7.0,
+  "source_id": "ph5325692",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c13": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 7.0,
+  "source_id": "ph5327620",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c14": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 7.0,
+  "source_id": "ph5326224",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c15": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5328109",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c16": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5325835",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c17": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5327408",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c18": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5327300",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c19": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5328057",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c20": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5328172",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c21": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5325998",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c22": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5326814",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c23": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5327038",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c24": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5327665",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c25": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 6.0,
+  "source_id": "ph5327535",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c26": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327491",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c27": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327847",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c28": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327324",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c29": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5328021",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c30": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5325963",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c31": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327589",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c32": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5325932",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c33": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327709",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c34": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5328040",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c35": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 5.0,
+  "source_id": "ph5327949",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c36": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5328637",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c37": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 4.0,
+  "source_id": "ph5326773",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c38": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 4.0,
+  "source_id": "ph5327326",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c39": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 4.0,
+  "source_id": "ph5326745",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c40": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 4.0,
+  "source_id": "ph5325823",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c41": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 4.0,
+  "source_id": "ph5327474",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c42": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 3.0,
+  "source_id": "ph5328248",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c43": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 2.0,
+  "source_id": "ph5331660",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c44": {
+  "platform": "ph",
+  "date": "2026-04-28",
+  "engagement": 2.0,
+  "source_id": "ph5327391",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c45": {
+  "platform": "reddit",
+  "date": "2026-08-08",
+  "engagement": 1.0,
+  "source_id": "rp1vj7vc1",
+  "url": "https://www.reddit.com/comments/1vj7vc1/"
+ },
+ "c46": {
+  "platform": "ph",
+  "date": "2026-05-01",
+  "engagement": 1.0,
+  "source_id": "ph5335152",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c47": {
+  "platform": "ph",
+  "date": "2026-05-01",
+  "engagement": 1.0,
+  "source_id": "ph5335632",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c48": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 1.0,
+  "source_id": "ph5333456",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c49": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 1.0,
+  "source_id": "ph5331837",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c50": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 1.0,
+  "source_id": "ph5333212",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c51": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 0,
+  "source_id": "ph5331537",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c52": {
+  "platform": "ph",
+  "date": "2026-05-13",
+  "engagement": 0,
+  "source_id": "ph5364407",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c53": {
+  "platform": "ph",
+  "date": "2026-05-20",
+  "engagement": 0,
+  "source_id": "ph5387890",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c54": {
+  "platform": "ph",
+  "date": "2026-05-04",
+  "engagement": 0,
+  "source_id": "ph5340033",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c55": {
+  "platform": "ph",
+  "date": "2026-06-12",
+  "engagement": 0,
+  "source_id": "ph5446584",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c56": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 0,
+  "source_id": "ph5331830",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c57": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 0,
+  "source_id": "ph5328608",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c58": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 0,
+  "source_id": "ph5330484",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ },
+ "c59": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 0,
+  "source_id": "ph5331782",
+  "url": "https://www.producthunt.com/products/clera/launches/clera"
+ }
+}

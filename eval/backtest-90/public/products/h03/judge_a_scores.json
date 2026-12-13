@@ -1,0 +1,6 @@
+{"tone_real":"warm",
+"X":{"first_platform":"hn","first_platform_ok":true,"ignite_platform":"hn","ignite_ok":true,"title_closeness":2,"recognized":false,"tone_pred":"mixed","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":4,"grounded":3},
+"Y":{"first_platform":"hn","first_platform_ok":true,"ignite_platform":"hn","ignite_ok":true,"title_closeness":2,"recognized":false,"tone_pred":"skeptical","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":4,"grounded":4},
+"Z":{"first_platform":"hn","first_platform_ok":true,"ignite_platform":"hn","ignite_ok":true,"title_closeness":2,"recognized":false,"tone_pred":"mixed","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":4,"grounded":4},
+"rank":{"X":2,"Y":3,"Z":1},
+"why":"Z hit the most real themes (premise, privacy, AI-sounding copy, non-fiction, similar tools) with comparable evidence that was actually relevant, X was concrete and caught non-fiction and Lean, Y was strong but spent much of its list on narrower items and predicted a harsher thread than the warm reality."}

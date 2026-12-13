@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "X": 1,
+  "Y": 2,
+  "Z": 3
+ },
+ "why": "All three named a Show HN as first post and HN as ignition with titles nearly identical to the real one, so the tie-break is coverage of real objections (slow runs, Windows, VM overkill, AI-written post) where X and Y matched more than Z, whose evidence base was thinnest."
+}

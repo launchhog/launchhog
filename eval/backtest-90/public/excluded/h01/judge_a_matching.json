@@ -1,0 +1,865 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O12"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O3"
+   },
+   {
+    "n": 6,
+    "match": "O8"
+   },
+   {
+    "n": 7,
+    "match": "O15"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O6"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O3"
+   },
+   {
+    "n": 15,
+    "match": "O9"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O14"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P4"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "O12"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O3"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O8"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "O15"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O12"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "O15"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "O2"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "G1",
+    "theme": "O12"
+   },
+   {
+    "ref": "G2",
+    "text": "G2",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "G3",
+    "theme": "O4"
+   },
+   {
+    "ref": "G4",
+    "text": "G4",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "G5",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "G6",
+    "theme": "O3"
+   }
+  ],
+  "alt": [
+   "A7",
+   "A24",
+   "A27",
+   "A28"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O12"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O4"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O3"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O12"
+   },
+   {
+    "n": 5,
+    "match": "O4"
+   },
+   {
+    "n": 6,
+    "match": "O15"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O8"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O3"
+   },
+   {
+    "n": 14,
+    "match": "O6"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O9"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O17"
+   },
+   {
+    "n": 22,
+    "match": "O2"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P4"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "O12"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O4"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O15"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "O8",
+    "theme": "O8"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "O12"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "O15"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "O3"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "O9"
+   },
+   {
+    "ref": "K13",
+    "text": "K13",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "K14",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "K15",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "K16",
+    "theme": "O2"
+   }
+  ],
+  "alt": [
+   "A7",
+   "A24",
+   "A27",
+   "A28"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O12"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O15"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O9"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O6"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O10"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P4"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "O12"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O15"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O4"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "O8",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "O12"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "O12"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "O15"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "O4"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "O9"
+   },
+   {
+    "ref": "K13",
+    "text": "K13",
+    "theme": "O3"
+   },
+   {
+    "ref": "K14",
+    "text": "K14",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "K15",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "G1",
+    "theme": "O12"
+   },
+   {
+    "ref": "G2",
+    "text": "G2",
+    "theme": "O6"
+   },
+   {
+    "ref": "G3",
+    "text": "G3",
+    "theme": "O15"
+   },
+   {
+    "ref": "G4",
+    "text": "G4",
+    "theme": "O4"
+   },
+   {
+    "ref": "G5",
+    "text": "G5",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "G6",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A24",
+   "A27",
+   "A28"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O12"
+    },
+    {
+     "n": 2,
+     "match": "O6"
+    },
+    {
+     "n": 3,
+     "match": "O15"
+    },
+    {
+     "n": 4,
+     "match": "O4"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Z and X were closest: all three nailed the crowded-field comparison, local summary quality and YC/maker questions, and X/Z also saw the Mac-only speaker names gap. All missed the generic name Yogurt as the largest joke/complaint (only Y flagged name searchability), the consent/legal issue was caught by all but only as a minor item, and none predicted the diarisation-without-a-bot question as the headline or the 'why build the tenth clone / contribute instead' premise."
+}

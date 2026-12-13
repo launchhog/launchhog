@@ -1,0 +1,51 @@
+{
+ "tone_real": "mixed",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "rank": {
+  "X": 1,
+  "Y": 3,
+  "Z": 2
+ },
+ "why": "X hit the most real objection themes (existing VM tools, ssh-agent/credentials, Apple-silicon-only, disk, README-AI, separate user) with concrete fixes, Z covered the crowded-space, lighter-sandbox and remote-box themes, while Y's strongest points (DNS exfiltration, signed binaries) were never raised in the real thread."
+}

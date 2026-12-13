@@ -1,0 +1,938 @@
+{
+ "set": "final",
+ "subset": "grp=x",
+ "n_products": 3,
+ "n_rows": 6,
+ "arms": {
+  "D3": {
+   "rec": 0.381,
+   "rec_k": 0.381,
+   "inf": 0.441,
+   "prec": 0.28,
+   "top5": 0.5,
+   "off": 0.021,
+   "prp": 0.45,
+   "prr": 0.395,
+   "fix": 0.405,
+   "head10": 0.367,
+   "uniq": 0.024,
+   "cal_top": 0.633,
+   "cal_rest": 0.176,
+   "first": 0.667,
+   "ignite": 0.667,
+   "route": 0.667,
+   "use": 0.819,
+   "specific": 4.333,
+   "actionable": 4.667,
+   "grounded": 3.833,
+   "rankscore": 0.583,
+   "rank1": 0.5,
+   "recognized": 0.0,
+   "tone": 0.792,
+   "facterr": 0.167,
+   "n_obj": 22.0,
+   "n_pra": 10.0,
+   "words": 4295.0,
+   "need": null,
+   "users": null,
+   "gap_prec": null,
+   "gap_top3": null,
+   "alt": 0.289,
+   "ack": null,
+   "ack_said": null,
+   "n_gap": null,
+   "cal_vl": null,
+   "cal_l": null,
+   "cal_p": null,
+   "kind_premise": 0.667,
+   "kind_proof": 0.667,
+   "kind_how": 0.5,
+   "kind_wish": 0.0,
+   "kind_alternative": 0.0,
+   "kind_platform": null,
+   "kind_price": 0.0,
+   "kind_privacy": null,
+   "kind_quality": 1.0,
+   "kind_meta": 0.125,
+   "kind_other": 1.0,
+   "DIM_objections": 0.387,
+   "DIM_route": 0.667,
+   "DIM_praise": 0.422,
+   "DIM_usefulness": 0.701,
+   "DIM_diagnosis": 0
+  },
+  "B": {
+   "rec": 0.452,
+   "rec_k": 0.452,
+   "inf": 0.529,
+   "prec": 0.333,
+   "top5": 0.467,
+   "off": 0.0,
+   "prp": 0.364,
+   "prr": 0.316,
+   "fix": 0.429,
+   "head10": 0.533,
+   "uniq": 0.071,
+   "cal_top": 0.6,
+   "cal_rest": 0.212,
+   "first": 0.667,
+   "ignite": 0.5,
+   "route": 0.583,
+   "use": 0.681,
+   "specific": 3.833,
+   "actionable": 4.167,
+   "grounded": 3.167,
+   "rankscore": 0.333,
+   "rank1": 0.333,
+   "recognized": 0.0,
+   "tone": 0.792,
+   "facterr": 0.0,
+   "n_obj": 16.0,
+   "n_pra": 7.333,
+   "words": 3636.667,
+   "need": 0.667,
+   "users": 0.833,
+   "gap_prec": 0.444,
+   "gap_top3": 0.167,
+   "alt": 0.316,
+   "ack": null,
+   "ack_said": null,
+   "n_gap": 6.0,
+   "cal_vl": 0.778,
+   "cal_l": 0.318,
+   "cal_p": 0.25,
+   "kind_premise": 1.0,
+   "kind_proof": 0.667,
+   "kind_how": 0.167,
+   "kind_wish": 0.25,
+   "kind_alternative": 0.0,
+   "kind_platform": null,
+   "kind_price": 1.0,
+   "kind_privacy": null,
+   "kind_quality": 1.0,
+   "kind_meta": 0.125,
+   "kind_other": 1.0,
+   "DIM_objections": 0.417,
+   "DIM_route": 0.583,
+   "DIM_praise": 0.34,
+   "DIM_usefulness": 0.507,
+   "DIM_diagnosis": 0.485
+  },
+  "E1": {
+   "rec": 0.429,
+   "rec_k": 0.429,
+   "inf": 0.471,
+   "prec": 0.319,
+   "top5": 0.467,
+   "off": 0.038,
+   "prp": 0.533,
+   "prr": 0.474,
+   "fix": 0.5,
+   "head10": 0.467,
+   "uniq": 0.024,
+   "cal_top": 0.6,
+   "cal_rest": 0.221,
+   "first": 0.667,
+   "ignite": 0.667,
+   "route": 0.667,
+   "use": 0.847,
+   "specific": 4.333,
+   "actionable": 5.0,
+   "grounded": 3.833,
+   "rankscore": 0.667,
+   "rank1": 0.333,
+   "recognized": 0.0,
+   "tone": 0.792,
+   "facterr": 0.167,
+   "n_obj": 19.333,
+   "n_pra": 10.0,
+   "words": 4674.667,
+   "need": 0.5,
+   "users": 0.917,
+   "gap_prec": 0.472,
+   "gap_top3": 0.389,
+   "alt": 0.447,
+   "ack": null,
+   "ack_said": null,
+   "n_gap": 6.0,
+   "cal_vl": 0.875,
+   "cal_l": 0.333,
+   "cal_p": 0.2,
+   "kind_premise": 0.667,
+   "kind_proof": 0.667,
+   "kind_how": 0.333,
+   "kind_wish": 0.0,
+   "kind_alternative": 0.0,
+   "kind_platform": null,
+   "kind_price": 1.0,
+   "kind_privacy": null,
+   "kind_quality": 1.0,
+   "kind_meta": 0.25,
+   "kind_other": 1.0,
+   "DIM_objections": 0.405,
+   "DIM_route": 0.667,
+   "DIM_praise": 0.504,
+   "DIM_usefulness": 0.757,
+   "DIM_diagnosis": 0.545
+  }
+ },
+ "compare": {
+  "E1_vs_D3": {
+   "objections": {
+    "diff": 0.018,
+    "ci": [
+     -0.041,
+     0.088
+    ]
+   },
+   "route": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "praise": {
+    "diff": 0.081,
+    "ci": [
+     -0.05,
+     0.294
+    ]
+   },
+   "usefulness": {
+    "diff": 0.056,
+    "ci": [
+     -0.25,
+     0.271
+    ]
+   },
+   "diagnosis": {
+    "diff": 0
+   },
+   "m_rec": {
+    "diff_pts": 4.8,
+    "ci95_pts": [
+     -8.3,
+     25.0
+    ],
+    "clear": false
+   },
+   "m_rec_k": {
+    "diff_pts": 4.8,
+    "ci95_pts": [
+     -8.3,
+     25.0
+    ],
+    "clear": false
+   },
+   "m_inf": {
+    "diff_pts": 2.9,
+    "ci95_pts": [
+     -8.3,
+     20.0
+    ],
+    "clear": false
+   },
+   "m_prec": {
+    "diff_pts": 3.9,
+    "ci95_pts": [
+     -3.9,
+     11.5
+    ],
+    "clear": false
+   },
+   "m_top5": {
+    "diff_pts": -3.3,
+    "ci95_pts": [
+     -10.0,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_prp": {
+    "diff_pts": 8.3,
+    "ci95_pts": [
+     -10.0,
+     40.0
+    ],
+    "clear": false
+   },
+   "m_prr": {
+    "diff_pts": 7.9,
+    "ci95_pts": [
+     0.0,
+     18.8
+    ],
+    "clear": false
+   },
+   "m_fix": {
+    "diff_pts": 9.5,
+    "ci95_pts": [
+     0.0,
+     16.7
+    ],
+    "clear": false
+   },
+   "m_head10": {
+    "diff_pts": 10.0,
+    "ci95_pts": [
+     -5.0,
+     35.0
+    ],
+    "clear": false
+   },
+   "m_rankscore": {
+    "diff_pts": 8.3,
+    "ci95_pts": [
+     -50.0,
+     50.0
+    ],
+    "clear": false
+   },
+   "m_use": {
+    "diff_pts": 2.8,
+    "ci95_pts": [
+     0.0,
+     4.2
+    ],
+    "clear": false
+   },
+   "m_route": {
+    "diff_pts": 0.0,
+    "ci95_pts": [
+     0.0,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_alt": {
+    "diff_pts": 15.8,
+    "ci95_pts": [
+     0.0,
+     33.3
+    ],
+    "clear": false
+   },
+   "facterr_diff": 0.0,
+   "dims_ahead": 3,
+   "verdict_original_3of4": true,
+   "guards": {
+    "rec>=-3": true,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": true
+   },
+   "reasons": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": true
+   },
+   "verdict_better": true,
+   "clearly_effective": false,
+   "route_praise": {
+    "rec>=-3": true,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": true
+   },
+   "route_objections": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": true
+   },
+   "wtl": [
+    1,
+    1,
+    1
+   ]
+  },
+  "E1_vs_B": {
+   "objections": {
+    "diff": -0.013,
+    "ci": [
+     -0.167,
+     0.115
+    ]
+   },
+   "route": {
+    "diff": 0.083,
+    "ci": [
+     0.0,
+     0.25
+    ]
+   },
+   "praise": {
+    "diff": 0.164,
+    "ci": [
+     -0.018,
+     0.475
+    ]
+   },
+   "usefulness": {
+    "diff": 0.25,
+    "ci": [
+     -0.208,
+     0.646
+    ]
+   },
+   "diagnosis": {
+    "diff": 0.06,
+    "ci": [
+     -0.069,
+     0.228
+    ]
+   },
+   "m_rec": {
+    "diff_pts": -2.4,
+    "ci95_pts": [
+     -16.7,
+     8.3
+    ],
+    "clear": false
+   },
+   "m_rec_k": {
+    "diff_pts": -2.4,
+    "ci95_pts": [
+     -16.7,
+     8.3
+    ],
+    "clear": false
+   },
+   "m_inf": {
+    "diff_pts": -5.9,
+    "ci95_pts": [
+     -16.7,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_prec": {
+    "diff_pts": -1.4,
+    "ci95_pts": [
+     -13.3,
+     6.1
+    ],
+    "clear": false
+   },
+   "m_top5": {
+    "diff_pts": 0.0,
+    "ci95_pts": [
+     -20.0,
+     20.0
+    ],
+    "clear": false
+   },
+   "m_prp": {
+    "diff_pts": 17.0,
+    "ci95_pts": [
+     -3.6,
+     57.5
+    ],
+    "clear": false
+   },
+   "m_prr": {
+    "diff_pts": 15.8,
+    "ci95_pts": [
+     0.0,
+     37.5
+    ],
+    "clear": false
+   },
+   "m_fix": {
+    "diff_pts": 7.1,
+    "ci95_pts": [
+     -8.3,
+     16.7
+    ],
+    "clear": false
+   },
+   "m_head10": {
+    "diff_pts": -6.7,
+    "ci95_pts": [
+     -35.0,
+     15.0
+    ],
+    "clear": false
+   },
+   "m_rankscore": {
+    "diff_pts": 33.3,
+    "ci95_pts": [
+     -50.0,
+     100.0
+    ],
+    "clear": false
+   },
+   "m_use": {
+    "diff_pts": 16.7,
+    "ci95_pts": [
+     8.3,
+     29.2
+    ],
+    "clear": true
+   },
+   "m_route": {
+    "diff_pts": 8.3,
+    "ci95_pts": [
+     0.0,
+     25.0
+    ],
+    "clear": false
+   },
+   "m_alt": {
+    "diff_pts": 13.2,
+    "ci95_pts": [
+     0.0,
+     22.2
+    ],
+    "clear": false
+   },
+   "m_gap_top3": {
+    "diff_pts": 22.2,
+    "ci95_pts": [
+     16.7,
+     33.3
+    ],
+    "clear": true
+   },
+   "m_gap_prec": {
+    "diff_pts": 2.8,
+    "ci95_pts": [
+     -16.7,
+     33.3
+    ],
+    "clear": false
+   },
+   "facterr_diff": 0.167,
+   "dims_ahead": 3,
+   "verdict_original_3of4": false,
+   "guards": {
+    "rec>=-3": true,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": false
+   },
+   "reasons": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": true
+   },
+   "verdict_better": false,
+   "clearly_effective": false,
+   "route_praise": {
+    "rec>=-3": true,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": false
+   },
+   "route_objections": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": true
+   },
+   "wtl": [
+    1,
+    1,
+    1
+   ]
+  },
+  "D3_vs_B": {
+   "objections": {
+    "diff": -0.03,
+    "ci": [
+     -0.126,
+     0.026
+    ]
+   },
+   "route": {
+    "diff": 0.083,
+    "ci": [
+     0.0,
+     0.25
+    ]
+   },
+   "praise": {
+    "diff": 0.083,
+    "ci": [
+     0.007,
+     0.181
+    ]
+   },
+   "usefulness": {
+    "diff": 0.194,
+    "ci": [
+     -0.479,
+     0.562
+    ]
+   },
+   "diagnosis": {
+    "diff": 0
+   },
+   "m_rec": {
+    "diff_pts": -7.1,
+    "ci95_pts": [
+     -16.7,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_rec_k": {
+    "diff_pts": -7.1,
+    "ci95_pts": [
+     -16.7,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_inf": {
+    "diff_pts": -8.8,
+    "ci95_pts": [
+     -20.0,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_prec": {
+    "diff_pts": -5.3,
+    "ci95_pts": [
+     -9.4,
+     -1.1
+    ],
+    "clear": true
+   },
+   "m_top5": {
+    "diff_pts": 3.3,
+    "ci95_pts": [
+     -20.0,
+     30.0
+    ],
+    "clear": false
+   },
+   "m_prp": {
+    "diff_pts": 8.6,
+    "ci95_pts": [
+     1.4,
+     17.5
+    ],
+    "clear": true
+   },
+   "m_prr": {
+    "diff_pts": 7.9,
+    "ci95_pts": [
+     0.0,
+     18.8
+    ],
+    "clear": false
+   },
+   "m_fix": {
+    "diff_pts": -2.4,
+    "ci95_pts": [
+     -25.0,
+     16.7
+    ],
+    "clear": false
+   },
+   "m_head10": {
+    "diff_pts": -16.7,
+    "ci95_pts": [
+     -30.0,
+     0.0
+    ],
+    "clear": false
+   },
+   "m_rankscore": {
+    "diff_pts": 25.0,
+    "ci95_pts": [
+     -100.0,
+     100.0
+    ],
+    "clear": false
+   },
+   "m_use": {
+    "diff_pts": 13.9,
+    "ci95_pts": [
+     4.2,
+     25.0
+    ],
+    "clear": true
+   },
+   "m_route": {
+    "diff_pts": 8.3,
+    "ci95_pts": [
+     0.0,
+     25.0
+    ],
+    "clear": false
+   },
+   "m_alt": {
+    "diff_pts": -2.6,
+    "ci95_pts": [
+     -33.3,
+     7.1
+    ],
+    "clear": false
+   },
+   "facterr_diff": 0.167,
+   "dims_ahead": 3,
+   "verdict_original_3of4": false,
+   "guards": {
+    "rec>=-3": false,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": false
+   },
+   "reasons": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": false
+   },
+   "verdict_better": false,
+   "clearly_effective": false,
+   "route_praise": {
+    "rec>=-3": false,
+    "prr>=-5": true,
+    "prp>=-4": true,
+    "usefulness>=-0.05": true,
+    "facterr<=+0.15": false
+   },
+   "route_objections": {
+    "prec>=+3 clear": false,
+    "rec_k>=+4 clear": false,
+    "ack>=+8 clear": false,
+    "diagnosis not below B by >0.02": false
+   },
+   "wtl": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "counts": {
+  "D3": {
+   "rec": [
+    16,
+    42
+   ],
+   "uniq": [
+    1,
+    42
+   ],
+   "fix": [
+    17,
+    42
+   ],
+   "head10": [
+    22,
+    60
+   ],
+   "kind_premise": [
+    4,
+    6
+   ],
+   "kind_proof": [
+    4,
+    6
+   ],
+   "kind_how": [
+    3,
+    6
+   ],
+   "kind_wish": [
+    0,
+    4
+   ],
+   "kind_alternative": [
+    0,
+    6
+   ],
+   "kind_platform": [
+    0,
+    0
+   ],
+   "kind_price": [
+    0,
+    2
+   ],
+   "kind_privacy": [
+    0,
+    0
+   ],
+   "kind_quality": [
+    2,
+    2
+   ],
+   "kind_meta": [
+    1,
+    8
+   ],
+   "kind_other": [
+    2,
+    2
+   ]
+  },
+  "B": {
+   "rec": [
+    19,
+    42
+   ],
+   "uniq": [
+    3,
+    42
+   ],
+   "fix": [
+    18,
+    42
+   ],
+   "head10": [
+    32,
+    60
+   ],
+   "kind_premise": [
+    6,
+    6
+   ],
+   "kind_proof": [
+    4,
+    6
+   ],
+   "kind_how": [
+    1,
+    6
+   ],
+   "kind_wish": [
+    1,
+    4
+   ],
+   "kind_alternative": [
+    0,
+    6
+   ],
+   "kind_platform": [
+    0,
+    0
+   ],
+   "kind_price": [
+    2,
+    2
+   ],
+   "kind_privacy": [
+    0,
+    0
+   ],
+   "kind_quality": [
+    2,
+    2
+   ],
+   "kind_meta": [
+    1,
+    8
+   ],
+   "kind_other": [
+    2,
+    2
+   ]
+  },
+  "E1": {
+   "rec": [
+    18,
+    42
+   ],
+   "uniq": [
+    1,
+    42
+   ],
+   "fix": [
+    21,
+    42
+   ],
+   "head10": [
+    28,
+    60
+   ],
+   "kind_premise": [
+    4,
+    6
+   ],
+   "kind_proof": [
+    4,
+    6
+   ],
+   "kind_how": [
+    2,
+    6
+   ],
+   "kind_wish": [
+    0,
+    4
+   ],
+   "kind_alternative": [
+    0,
+    6
+   ],
+   "kind_platform": [
+    0,
+    0
+   ],
+   "kind_price": [
+    2,
+    2
+   ],
+   "kind_privacy": [
+    0,
+    0
+   ],
+   "kind_quality": [
+    2,
+    2
+   ],
+   "kind_meta": [
+    2,
+    8
+   ],
+   "kind_other": [
+    2,
+    2
+   ]
+  }
+ },
+ "per_product": [
+  {
+   "code": "d03",
+   "cat": "media",
+   "grp": "x",
+   "D3": "2/6+3/6",
+   "B": "3/6+3/6",
+   "E1": "2/6+2/6"
+  },
+  {
+   "code": "d04",
+   "cat": "infra",
+   "grp": "x",
+   "D3": "4/9+4/9",
+   "B": "4/9+4/9",
+   "E1": "4/9+4/9"
+  },
+  {
+   "code": "d12",
+   "cat": "agentext",
+   "grp": "x",
+   "D3": "1/6+2/6",
+   "B": "2/6+3/6",
+   "E1": "3/6+3/6"
+  }
+ ],
+ "judge_agreement": {
+  "recall_corr": 0.632,
+  "mean_abs_recall_diff": 0.056
+ }
+}

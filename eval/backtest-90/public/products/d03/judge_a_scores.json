@@ -1,0 +1,6 @@
+{"tone_real": "mixed",
+ "X": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "reddit", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "Y": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "reddit", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 4},
+ "Z": {"first_platform": "other", "first_platform_ok": false, "ignite_platform": "hn", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 4},
+ "rank": {"X": 2, "Y": 3, "Z": 1},
+ "why": "Z hit the spatial-reasoning, why-not-just-learn-CAD, capability-question and token-cost themes with a concrete limits section and robotics angle, edging X's similarly strong checklist, while Y covered fewer real themes and had no product section; all three misjudged the X-led, influencer-driven ignition."}

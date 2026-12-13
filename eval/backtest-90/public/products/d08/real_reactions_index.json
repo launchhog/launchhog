@@ -1,0 +1,1542 @@
+{
+ "c1": {
+  "platform": "x",
+  "date": "2026-09-29",
+  "engagement": 4974.0,
+  "source_id": "x2104895659157684597",
+  "url": "https://x.com/neerajjj6785/status/2104895659157684597"
+ },
+ "c2": {
+  "platform": "x",
+  "date": "2026-04-16",
+  "engagement": 907.0,
+  "source_id": "x2044624275232149807",
+  "url": "https://x.com/shawmakesmagic/status/2044624275232149807"
+ },
+ "c3": {
+  "platform": "x",
+  "date": "2026-08-14",
+  "engagement": 639.0,
+  "source_id": "x2088218243039150121",
+  "url": "https://x.com/unicodef1wn/status/2088218243039150121"
+ },
+ "c4": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 393.0,
+  "source_id": "rp1sl967a",
+  "url": "https://www.reddit.com/comments/1sl967a/"
+ },
+ "c5": {
+  "platform": "x",
+  "date": "2026-09-18",
+  "engagement": 326.0,
+  "source_id": "x2100853580588814374",
+  "url": "https://x.com/RoundtableSpace/status/2100853580588814374"
+ },
+ "c6": {
+  "platform": "x",
+  "date": "2026-11-14",
+  "engagement": 287.0,
+  "source_id": "x2121524078209310803",
+  "url": "https://x.com/csaba_kissi/status/2121524078209310803"
+ },
+ "c7": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 240.0,
+  "source_id": "rp1sczass",
+  "url": "https://www.reddit.com/comments/1sczass/"
+ },
+ "c8": {
+  "platform": "x",
+  "date": "2026-06-20",
+  "engagement": 207.0,
+  "source_id": "x2068385393251369031",
+  "url": "https://x.com/dhruvtwt_/status/2068385393251369031"
+ },
+ "c9": {
+  "platform": "x",
+  "date": "2026-07-24",
+  "engagement": 202.0,
+  "source_id": "x2080695755598430243",
+  "url": "https://x.com/RoundtableSpace/status/2080695755598430243"
+ },
+ "c10": {
+  "platform": "x",
+  "date": "2026-04-12",
+  "engagement": 164.0,
+  "source_id": "x2043375441948692844",
+  "url": "https://x.com/heyshrutimishra/status/2043375441948692844"
+ },
+ "c11": {
+  "platform": "reddit",
+  "date": "2026-06-07",
+  "engagement": 160.0,
+  "source_id": "rp1tzq1qb",
+  "url": "https://www.reddit.com/comments/1tzq1qb/"
+ },
+ "c12": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 158.0,
+  "source_id": "rdog58hd5",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og58hd5/"
+ },
+ "c13": {
+  "platform": "x",
+  "date": "2026-11-07",
+  "engagement": 151.0,
+  "source_id": "x2119058330647708147",
+  "url": "https://x.com/plusxbt/status/2119058330647708147"
+ },
+ "c14": {
+  "platform": "x",
+  "date": "2026-04-09",
+  "engagement": 147.0,
+  "source_id": "x2042327667664388418",
+  "url": "https://x.com/tom_doerr/status/2042327667664388418"
+ },
+ "c15": {
+  "platform": "x",
+  "date": "2026-08-11",
+  "engagement": 141.0,
+  "source_id": "x2087231319998877792",
+  "url": "https://x.com/julius_brussee/status/2087231319998877792"
+ },
+ "c16": {
+  "platform": "x",
+  "date": "2026-10-05",
+  "engagement": 122.0,
+  "source_id": "x2106965288658870358",
+  "url": "https://x.com/malagojr/status/2106965288658870358"
+ },
+ "c17": {
+  "platform": "reddit",
+  "date": "2026-06-24",
+  "engagement": 104.0,
+  "source_id": "rp1ue8oyc",
+  "url": "https://www.reddit.com/comments/1ue8oyc/"
+ },
+ "c18": {
+  "platform": "reddit",
+  "date": "2026-05-09",
+  "engagement": 103.0,
+  "source_id": "rp1t8461y",
+  "url": "https://www.reddit.com/comments/1t8461y/"
+ },
+ "c19": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 92.0,
+  "source_id": "rdog5ssi8",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5ssi8/"
+ },
+ "c20": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 88.0,
+  "source_id": "rp1u9anzk",
+  "url": "https://www.reddit.com/comments/1u9anzk/"
+ },
+ "c21": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 80.0,
+  "source_id": "rdoeerplk",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeerplk/"
+ },
+ "c22": {
+  "platform": "reddit",
+  "date": "2026-05-21",
+  "engagement": 76.0,
+  "source_id": "rp1tjmpzu",
+  "url": "https://www.reddit.com/comments/1tjmpzu/"
+ },
+ "c23": {
+  "platform": "reddit",
+  "date": "2026-11-02",
+  "engagement": 67.0,
+  "source_id": "rp1xlv8wg",
+  "url": "https://www.reddit.com/comments/1xlv8wg/"
+ },
+ "c24": {
+  "platform": "reddit",
+  "date": "2026-10-23",
+  "engagement": 62.0,
+  "source_id": "rp1xdqtfa",
+  "url": "https://www.reddit.com/comments/1xdqtfa/"
+ },
+ "c25": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 56.0,
+  "source_id": "rdog5ijjb",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5ijjb/"
+ },
+ "c26": {
+  "platform": "reddit",
+  "date": "2026-05-21",
+  "engagement": 56.0,
+  "source_id": "rp1tjlbiv",
+  "url": "https://www.reddit.com/comments/1tjlbiv/"
+ },
+ "c27": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 52.0,
+  "source_id": "hn47647907",
+  "url": "https://news.ycombinator.com/item?id=47647907"
+ },
+ "c28": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 47.0,
+  "source_id": "rdog64bje",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og64bje/"
+ },
+ "c29": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 45.0,
+  "source_id": "rdog75pqg",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og75pqg/"
+ },
+ "c30": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 44.0,
+  "source_id": "rdoeew8t9",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeew8t9/"
+ },
+ "c31": {
+  "platform": "reddit",
+  "date": "2026-05-27",
+  "engagement": 37.0,
+  "source_id": "rp1tphvo8",
+  "url": "https://www.reddit.com/comments/1tphvo8/"
+ },
+ "c32": {
+  "platform": "reddit",
+  "date": "2026-04-12",
+  "engagement": 36.0,
+  "source_id": "rp1sjcznl",
+  "url": "https://www.reddit.com/comments/1sjcznl/"
+ },
+ "c33": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 35.0,
+  "source_id": "rdosew7u7",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/osew7u7/"
+ },
+ "c34": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 32.0,
+  "source_id": "rdog5tzac",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5tzac/"
+ },
+ "c35": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 32.0,
+  "source_id": "rp1u9b7xg",
+  "url": "https://www.reddit.com/comments/1u9b7xg/"
+ },
+ "c36": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 29.0,
+  "source_id": "rdog61f8e",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og61f8e/"
+ },
+ "c37": {
+  "platform": "reddit",
+  "date": "2026-06-17",
+  "engagement": 29.0,
+  "source_id": "rp1u8fp3i",
+  "url": "https://www.reddit.com/comments/1u8fp3i/"
+ },
+ "c38": {
+  "platform": "reddit",
+  "date": "2026-06-24",
+  "engagement": 26.0,
+  "source_id": "rp1uejs6n",
+  "url": "https://www.reddit.com/comments/1uejs6n/"
+ },
+ "c39": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 24.0,
+  "source_id": "rdog53q4o",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og53q4o/"
+ },
+ "c40": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 21.0,
+  "source_id": "rdog8xp52",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og8xp52/"
+ },
+ "c41": {
+  "platform": "reddit",
+  "date": "2026-06-27",
+  "engagement": 21.0,
+  "source_id": "rp1uhbbla",
+  "url": "https://www.reddit.com/comments/1uhbbla/"
+ },
+ "c42": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 17.0,
+  "source_id": "rdoeetfwb",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeetfwb/"
+ },
+ "c43": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 16.0,
+  "source_id": "hn47648391",
+  "url": "https://news.ycombinator.com/item?id=47648391"
+ },
+ "c44": {
+  "platform": "reddit",
+  "date": "2026-05-09",
+  "engagement": 16.0,
+  "source_id": "rdoktlv9g",
+  "url": "https://www.reddit.com/comments/1t8461y/_/oktlv9g/"
+ },
+ "c45": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 16.0,
+  "source_id": "rdoeg2m0u",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeg2m0u/"
+ },
+ "c46": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 15.0,
+  "source_id": "rdoeeojya",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeeojya/"
+ },
+ "c47": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 15.0,
+  "source_id": "rdog933uu",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og933uu/"
+ },
+ "c48": {
+  "platform": "reddit",
+  "date": "2026-09-14",
+  "engagement": 15.0,
+  "source_id": "rp1wge3ct",
+  "url": "https://www.reddit.com/comments/1wge3ct/"
+ },
+ "c49": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 14.0,
+  "source_id": "rdog5u038",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5u038/"
+ },
+ "c50": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 12.0,
+  "source_id": "rdosfbmq2",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/osfbmq2/"
+ },
+ "c51": {
+  "platform": "reddit",
+  "date": "2026-04-21",
+  "engagement": 12.0,
+  "source_id": "rp1srovr0",
+  "url": "https://www.reddit.com/comments/1srovr0/"
+ },
+ "c52": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 11.0,
+  "source_id": "rdog5k4k4",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5k4k4/"
+ },
+ "c53": {
+  "platform": "reddit",
+  "date": "2026-10-07",
+  "engagement": 11.0,
+  "source_id": "rp1wzuvaz",
+  "url": "https://www.reddit.com/comments/1wzuvaz/"
+ },
+ "c54": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 10.0,
+  "source_id": "hn47650509",
+  "url": "https://news.ycombinator.com/item?id=47650509"
+ },
+ "c55": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 10.0,
+  "source_id": "hn47647930",
+  "url": "https://news.ycombinator.com/item?id=47647930"
+ },
+ "c56": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 10.0,
+  "source_id": "rdosf1rrb",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/osf1rrb/"
+ },
+ "c57": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 10.0,
+  "source_id": "rdog78unl",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og78unl/"
+ },
+ "c58": {
+  "platform": "reddit",
+  "date": "2026-07-29",
+  "engagement": 10.0,
+  "source_id": "rp1v9ic32",
+  "url": "https://www.reddit.com/comments/1v9ic32/"
+ },
+ "c59": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 9.0,
+  "source_id": "rdog5mzxm",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5mzxm/"
+ },
+ "c60": {
+  "platform": "reddit",
+  "date": "2026-06-24",
+  "engagement": 9.0,
+  "source_id": "rdothyuys",
+  "url": "https://www.reddit.com/comments/1ue8oyc/_/othyuys/"
+ },
+ "c61": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 9.0,
+  "source_id": "rdog7zg1u",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og7zg1u/"
+ },
+ "c62": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47650449",
+  "url": "https://news.ycombinator.com/item?id=47650449"
+ },
+ "c63": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47648178",
+  "url": "https://news.ycombinator.com/item?id=47648178"
+ },
+ "c64": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47648171",
+  "url": "https://news.ycombinator.com/item?id=47648171"
+ },
+ "c65": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47648008",
+  "url": "https://news.ycombinator.com/item?id=47648008"
+ },
+ "c66": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47652551",
+  "url": "https://news.ycombinator.com/item?id=47652551"
+ },
+ "c67": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "hn47652865",
+  "url": "https://news.ycombinator.com/item?id=47652865"
+ },
+ "c68": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 8.0,
+  "source_id": "rdoeetql6",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeetql6/"
+ },
+ "c69": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 8.0,
+  "source_id": "rdog8ygbp",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og8ygbp/"
+ },
+ "c70": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 8.0,
+  "source_id": "rdoga6tl3",
+  "url": "https://www.reddit.com/comments/1sl967a/_/oga6tl3/"
+ },
+ "c71": {
+  "platform": "reddit",
+  "date": "2026-05-06",
+  "engagement": 8.0,
+  "source_id": "rp1t565yt",
+  "url": "https://www.reddit.com/comments/1t565yt/"
+ },
+ "c72": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 7.0,
+  "source_id": "rdoef6qx0",
+  "url": "https://www.reddit.com/comments/1sczass/_/oef6qx0/"
+ },
+ "c73": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 7.0,
+  "source_id": "rdoeexymo",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeexymo/"
+ },
+ "c74": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 7.0,
+  "source_id": "rdog97zsw",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og97zsw/"
+ },
+ "c75": {
+  "platform": "ph",
+  "date": "2026-04-14",
+  "engagement": 7.0,
+  "source_id": "ph5291983",
+  "url": "https://www.producthunt.com/products/caveman-claude-code-skill-plugin/launches/caveman"
+ },
+ "c76": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47649772",
+  "url": "https://news.ycombinator.com/item?id=47649772"
+ },
+ "c77": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47648132",
+  "url": "https://news.ycombinator.com/item?id=47648132"
+ },
+ "c78": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47653328",
+  "url": "https://news.ycombinator.com/item?id=47653328"
+ },
+ "c79": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47648041",
+  "url": "https://news.ycombinator.com/item?id=47648041"
+ },
+ "c80": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47649445",
+  "url": "https://news.ycombinator.com/item?id=47649445"
+ },
+ "c81": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47648257",
+  "url": "https://news.ycombinator.com/item?id=47648257"
+ },
+ "c82": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47648109",
+  "url": "https://news.ycombinator.com/item?id=47648109"
+ },
+ "c83": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "hn47648266",
+  "url": "https://news.ycombinator.com/item?id=47648266"
+ },
+ "c84": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 6.0,
+  "source_id": "rdoga6q8t",
+  "url": "https://www.reddit.com/comments/1sl967a/_/oga6q8t/"
+ },
+ "c85": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "rdoef2v8l",
+  "url": "https://www.reddit.com/comments/1sczass/_/oef2v8l/"
+ },
+ "c86": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 6.0,
+  "source_id": "rdoeevzsd",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeevzsd/"
+ },
+ "c87": {
+  "platform": "reddit",
+  "date": "2026-09-09",
+  "engagement": 6.0,
+  "source_id": "rp1wc1pr6",
+  "url": "https://www.reddit.com/comments/1wc1pr6/"
+ },
+ "c88": {
+  "platform": "reddit",
+  "date": "2026-10-21",
+  "engagement": 6.0,
+  "source_id": "rp1xbh8il",
+  "url": "https://www.reddit.com/comments/1xbh8il/"
+ },
+ "c89": {
+  "platform": "reddit",
+  "date": "2026-08-26",
+  "engagement": 6.0,
+  "source_id": "rp1vyrnos",
+  "url": "https://www.reddit.com/comments/1vyrnos/"
+ },
+ "c90": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 5.0,
+  "source_id": "rdoset2nb",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/oset2nb/"
+ },
+ "c91": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 5.0,
+  "source_id": "rdogawiad",
+  "url": "https://www.reddit.com/comments/1sl967a/_/ogawiad/"
+ },
+ "c92": {
+  "platform": "reddit",
+  "date": "2026-05-09",
+  "engagement": 5.0,
+  "source_id": "rdoktmshk",
+  "url": "https://www.reddit.com/comments/1t8461y/_/oktmshk/"
+ },
+ "c93": {
+  "platform": "reddit",
+  "date": "2026-06-19",
+  "engagement": 5.0,
+  "source_id": "rdosj6qxj",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/osj6qxj/"
+ },
+ "c94": {
+  "platform": "reddit",
+  "date": "2026-05-09",
+  "engagement": 5.0,
+  "source_id": "rdokto6py",
+  "url": "https://www.reddit.com/comments/1t8461y/_/okto6py/"
+ },
+ "c95": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 5.0,
+  "source_id": "rdog6wphi",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og6wphi/"
+ },
+ "c96": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 5.0,
+  "source_id": "rdog5nftj",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5nftj/"
+ },
+ "c97": {
+  "platform": "reddit",
+  "date": "2026-05-09",
+  "engagement": 5.0,
+  "source_id": "rdoktmba8",
+  "url": "https://www.reddit.com/comments/1t8461y/_/oktmba8/"
+ },
+ "c98": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 5.0,
+  "source_id": "rdog9y18t",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9y18t/"
+ },
+ "c99": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 5.0,
+  "source_id": "rdog6hocc",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og6hocc/"
+ },
+ "c100": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 5.0,
+  "source_id": "rdog9v4nj",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9v4nj/"
+ },
+ "c101": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 5.0,
+  "source_id": "rdog9363o",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9363o/"
+ },
+ "c102": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 5.0,
+  "source_id": "rdogag9t8",
+  "url": "https://www.reddit.com/comments/1sl967a/_/ogag9t8/"
+ },
+ "c103": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47651221",
+  "url": "https://news.ycombinator.com/item?id=47651221"
+ },
+ "c104": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650217",
+  "url": "https://news.ycombinator.com/item?id=47650217"
+ },
+ "c105": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650106",
+  "url": "https://news.ycombinator.com/item?id=47650106"
+ },
+ "c106": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47647972",
+  "url": "https://news.ycombinator.com/item?id=47647972"
+ },
+ "c107": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648086",
+  "url": "https://news.ycombinator.com/item?id=47648086"
+ },
+ "c108": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47647904",
+  "url": "https://news.ycombinator.com/item?id=47647904"
+ },
+ "c109": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47651436",
+  "url": "https://news.ycombinator.com/item?id=47651436"
+ },
+ "c110": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47652959",
+  "url": "https://news.ycombinator.com/item?id=47652959"
+ },
+ "c111": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649390",
+  "url": "https://news.ycombinator.com/item?id=47649390"
+ },
+ "c112": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649030",
+  "url": "https://news.ycombinator.com/item?id=47649030"
+ },
+ "c113": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47652100",
+  "url": "https://news.ycombinator.com/item?id=47652100"
+ },
+ "c114": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648381",
+  "url": "https://news.ycombinator.com/item?id=47648381"
+ },
+ "c115": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648726",
+  "url": "https://news.ycombinator.com/item?id=47648726"
+ },
+ "c116": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650640",
+  "url": "https://news.ycombinator.com/item?id=47650640"
+ },
+ "c117": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649105",
+  "url": "https://news.ycombinator.com/item?id=47649105"
+ },
+ "c118": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648156",
+  "url": "https://news.ycombinator.com/item?id=47648156"
+ },
+ "c119": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 4.0,
+  "source_id": "hn47663234",
+  "url": "https://news.ycombinator.com/item?id=47663234"
+ },
+ "c120": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649189",
+  "url": "https://news.ycombinator.com/item?id=47649189"
+ },
+ "c121": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650397",
+  "url": "https://news.ycombinator.com/item?id=47650397"
+ },
+ "c122": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649846",
+  "url": "https://news.ycombinator.com/item?id=47649846"
+ },
+ "c123": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650895",
+  "url": "https://news.ycombinator.com/item?id=47650895"
+ },
+ "c124": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648534",
+  "url": "https://news.ycombinator.com/item?id=47648534"
+ },
+ "c125": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47649444",
+  "url": "https://news.ycombinator.com/item?id=47649444"
+ },
+ "c126": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648543",
+  "url": "https://news.ycombinator.com/item?id=47648543"
+ },
+ "c127": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648331",
+  "url": "https://news.ycombinator.com/item?id=47648331"
+ },
+ "c128": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648434",
+  "url": "https://news.ycombinator.com/item?id=47648434"
+ },
+ "c129": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648126",
+  "url": "https://news.ycombinator.com/item?id=47648126"
+ },
+ "c130": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47650717",
+  "url": "https://news.ycombinator.com/item?id=47650717"
+ },
+ "c131": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648541",
+  "url": "https://news.ycombinator.com/item?id=47648541"
+ },
+ "c132": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648417",
+  "url": "https://news.ycombinator.com/item?id=47648417"
+ },
+ "c133": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47653995",
+  "url": "https://news.ycombinator.com/item?id=47653995"
+ },
+ "c134": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648347",
+  "url": "https://news.ycombinator.com/item?id=47648347"
+ },
+ "c135": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648172",
+  "url": "https://news.ycombinator.com/item?id=47648172"
+ },
+ "c136": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47648976",
+  "url": "https://news.ycombinator.com/item?id=47648976"
+ },
+ "c137": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "hn47651122",
+  "url": "https://news.ycombinator.com/item?id=47651122"
+ },
+ "c138": {
+  "platform": "hn",
+  "date": "2026-12-02",
+  "engagement": 4.0,
+  "source_id": "hn50726471",
+  "url": "https://news.ycombinator.com/item?id=50726471"
+ },
+ "c139": {
+  "platform": "reddit",
+  "date": "2026-06-19",
+  "engagement": 4.0,
+  "source_id": "rdosk0als",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/osk0als/"
+ },
+ "c140": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 4.0,
+  "source_id": "rdog5pjvd",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og5pjvd/"
+ },
+ "c141": {
+  "platform": "reddit",
+  "date": "2026-06-18",
+  "engagement": 4.0,
+  "source_id": "rdoserh3d",
+  "url": "https://www.reddit.com/comments/1u9anzk/_/oserh3d/"
+ },
+ "c142": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 4.0,
+  "source_id": "rdog9ld6y",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9ld6y/"
+ },
+ "c143": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 4.0,
+  "source_id": "rdoefcpqd",
+  "url": "https://www.reddit.com/comments/1sczass/_/oefcpqd/"
+ },
+ "c144": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 4.0,
+  "source_id": "rdog9pv23",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9pv23/"
+ },
+ "c145": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 4.0,
+  "source_id": "rdog9l572",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og9l572/"
+ },
+ "c146": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 4.0,
+  "source_id": "rdogbm1tq",
+  "url": "https://www.reddit.com/comments/1sl967a/_/ogbm1tq/"
+ },
+ "c147": {
+  "platform": "reddit",
+  "date": "2026-08-05",
+  "engagement": 4.0,
+  "source_id": "rp1vgeydi",
+  "url": "https://www.reddit.com/comments/1vgeydi/"
+ },
+ "c148": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoefbjjh",
+  "url": "https://www.reddit.com/comments/1sczass/_/oefbjjh/"
+ },
+ "c149": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoefhe9a",
+  "url": "https://www.reddit.com/comments/1sczass/_/oefhe9a/"
+ },
+ "c150": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 3.0,
+  "source_id": "rdog8l3aa",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og8l3aa/"
+ },
+ "c151": {
+  "platform": "reddit",
+  "date": "2026-04-14",
+  "engagement": 3.0,
+  "source_id": "rdog6frce",
+  "url": "https://www.reddit.com/comments/1sl967a/_/og6frce/"
+ },
+ "c152": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoeev1cx",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeev1cx/"
+ },
+ "c153": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 3.0,
+  "source_id": "rdogb67rl",
+  "url": "https://www.reddit.com/comments/1sl967a/_/ogb67rl/"
+ },
+ "c154": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoef6itf",
+  "url": "https://www.reddit.com/comments/1sczass/_/oef6itf/"
+ },
+ "c155": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoef9pzy",
+  "url": "https://www.reddit.com/comments/1sczass/_/oef9pzy/"
+ },
+ "c156": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoefacih",
+  "url": "https://www.reddit.com/comments/1sczass/_/oefacih/"
+ },
+ "c157": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoefaj46",
+  "url": "https://www.reddit.com/comments/1sczass/_/oefaj46/"
+ },
+ "c158": {
+  "platform": "reddit",
+  "date": "2026-04-15",
+  "engagement": 3.0,
+  "source_id": "rdogacylu",
+  "url": "https://www.reddit.com/comments/1sl967a/_/ogacylu/"
+ },
+ "c159": {
+  "platform": "reddit",
+  "date": "2026-04-05",
+  "engagement": 3.0,
+  "source_id": "rdoeevhln",
+  "url": "https://www.reddit.com/comments/1sczass/_/oeevhln/"
+ },
+ "c160": {
+  "platform": "reddit",
+  "date": "2026-06-25",
+  "engagement": 3.0,
+  "source_id": "rp1uf6lcj",
+  "url": "https://www.reddit.com/comments/1uf6lcj/"
+ },
+ "c161": {
+  "platform": "reddit",
+  "date": "2026-07-10",
+  "engagement": 3.0,
+  "source_id": "rp1usmb22",
+  "url": "https://www.reddit.com/comments/1usmb22/"
+ },
+ "c162": {
+  "platform": "reddit",
+  "date": "2026-05-30",
+  "engagement": 3.0,
+  "source_id": "rp1trnd2i",
+  "url": "https://www.reddit.com/comments/1trnd2i/"
+ },
+ "c163": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47652807",
+  "url": "https://news.ycombinator.com/item?id=47652807"
+ },
+ "c164": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648326",
+  "url": "https://news.ycombinator.com/item?id=47648326"
+ },
+ "c165": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648468",
+  "url": "https://news.ycombinator.com/item?id=47648468"
+ },
+ "c166": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 2.0,
+  "source_id": "hn47656992",
+  "url": "https://news.ycombinator.com/item?id=47656992"
+ },
+ "c167": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649217",
+  "url": "https://news.ycombinator.com/item?id=47649217"
+ },
+ "c168": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648028",
+  "url": "https://news.ycombinator.com/item?id=47648028"
+ },
+ "c169": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47654906",
+  "url": "https://news.ycombinator.com/item?id=47654906"
+ },
+ "c170": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649587",
+  "url": "https://news.ycombinator.com/item?id=47649587"
+ },
+ "c171": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47652532",
+  "url": "https://news.ycombinator.com/item?id=47652532"
+ },
+ "c172": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47652753",
+  "url": "https://news.ycombinator.com/item?id=47652753"
+ },
+ "c173": {
+  "platform": "hn",
+  "date": "2026-12-02",
+  "engagement": 2.0,
+  "source_id": "hn50732401",
+  "url": "https://news.ycombinator.com/item?id=50732401"
+ },
+ "c174": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648802",
+  "url": "https://news.ycombinator.com/item?id=47648802"
+ },
+ "c175": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649626",
+  "url": "https://news.ycombinator.com/item?id=47649626"
+ },
+ "c176": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47647910",
+  "url": "https://news.ycombinator.com/item?id=47647910"
+ },
+ "c177": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47647925",
+  "url": "https://news.ycombinator.com/item?id=47647925"
+ },
+ "c178": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648469",
+  "url": "https://news.ycombinator.com/item?id=47648469"
+ },
+ "c179": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47647989",
+  "url": "https://news.ycombinator.com/item?id=47647989"
+ },
+ "c180": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648261",
+  "url": "https://news.ycombinator.com/item?id=47648261"
+ },
+ "c181": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648069",
+  "url": "https://news.ycombinator.com/item?id=47648069"
+ },
+ "c182": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47647902",
+  "url": "https://news.ycombinator.com/item?id=47647902"
+ },
+ "c183": {
+  "platform": "hn",
+  "date": "2026-12-02",
+  "engagement": 2.0,
+  "source_id": "hn50724195",
+  "url": "https://news.ycombinator.com/item?id=50724195"
+ },
+ "c184": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650040",
+  "url": "https://news.ycombinator.com/item?id=47650040"
+ },
+ "c185": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650445",
+  "url": "https://news.ycombinator.com/item?id=47650445"
+ },
+ "c186": {
+  "platform": "hn",
+  "date": "2026-12-01",
+  "engagement": 2.0,
+  "source_id": "hn50722039",
+  "url": "https://news.ycombinator.com/item?id=50722039"
+ },
+ "c187": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 2.0,
+  "source_id": "hn47664879",
+  "url": "https://news.ycombinator.com/item?id=47664879"
+ },
+ "c188": {
+  "platform": "hn",
+  "date": "2026-12-01",
+  "engagement": 2.0,
+  "source_id": "hn50722259",
+  "url": "https://news.ycombinator.com/item?id=50722259"
+ },
+ "c189": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47653984",
+  "url": "https://news.ycombinator.com/item?id=47653984"
+ },
+ "c190": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 2.0,
+  "source_id": "hn47655605",
+  "url": "https://news.ycombinator.com/item?id=47655605"
+ },
+ "c191": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47652675",
+  "url": "https://news.ycombinator.com/item?id=47652675"
+ },
+ "c192": {
+  "platform": "hn",
+  "date": "2026-12-01",
+  "engagement": 2.0,
+  "source_id": "hn50722103",
+  "url": "https://news.ycombinator.com/item?id=50722103"
+ },
+ "c193": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47653600",
+  "url": "https://news.ycombinator.com/item?id=47653600"
+ },
+ "c194": {
+  "platform": "hn",
+  "date": "2026-12-02",
+  "engagement": 2.0,
+  "source_id": "hn50724266",
+  "url": "https://news.ycombinator.com/item?id=50724266"
+ },
+ "c195": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47651404",
+  "url": "https://news.ycombinator.com/item?id=47651404"
+ },
+ "c196": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47651289",
+  "url": "https://news.ycombinator.com/item?id=47651289"
+ },
+ "c197": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650743",
+  "url": "https://news.ycombinator.com/item?id=47650743"
+ },
+ "c198": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649109",
+  "url": "https://news.ycombinator.com/item?id=47649109"
+ },
+ "c199": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650639",
+  "url": "https://news.ycombinator.com/item?id=47650639"
+ },
+ "c200": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47653838",
+  "url": "https://news.ycombinator.com/item?id=47653838"
+ },
+ "c201": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47653922",
+  "url": "https://news.ycombinator.com/item?id=47653922"
+ },
+ "c202": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47651243",
+  "url": "https://news.ycombinator.com/item?id=47651243"
+ },
+ "c203": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 2.0,
+  "source_id": "hn47655535",
+  "url": "https://news.ycombinator.com/item?id=47655535"
+ },
+ "c204": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648308",
+  "url": "https://news.ycombinator.com/item?id=47648308"
+ },
+ "c205": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650494",
+  "url": "https://news.ycombinator.com/item?id=47650494"
+ },
+ "c206": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649090",
+  "url": "https://news.ycombinator.com/item?id=47649090"
+ },
+ "c207": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649848",
+  "url": "https://news.ycombinator.com/item?id=47649848"
+ },
+ "c208": {
+  "platform": "hn",
+  "date": "2026-04-06",
+  "engagement": 2.0,
+  "source_id": "hn47659293",
+  "url": "https://news.ycombinator.com/item?id=47659293"
+ },
+ "c209": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648868",
+  "url": "https://news.ycombinator.com/item?id=47648868"
+ },
+ "c210": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47650230",
+  "url": "https://news.ycombinator.com/item?id=47650230"
+ },
+ "c211": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649281",
+  "url": "https://news.ycombinator.com/item?id=47649281"
+ },
+ "c212": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47655160",
+  "url": "https://news.ycombinator.com/item?id=47655160"
+ },
+ "c213": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47654081",
+  "url": "https://news.ycombinator.com/item?id=47654081"
+ },
+ "c214": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649938",
+  "url": "https://news.ycombinator.com/item?id=47649938"
+ },
+ "c215": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649935",
+  "url": "https://news.ycombinator.com/item?id=47649935"
+ },
+ "c216": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648413",
+  "url": "https://news.ycombinator.com/item?id=47648413"
+ },
+ "c217": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648348",
+  "url": "https://news.ycombinator.com/item?id=47648348"
+ },
+ "c218": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648653",
+  "url": "https://news.ycombinator.com/item?id=47648653"
+ },
+ "c219": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47648023",
+  "url": "https://news.ycombinator.com/item?id=47648023"
+ },
+ "c220": {
+  "platform": "hn",
+  "date": "2026-04-05",
+  "engagement": 2.0,
+  "source_id": "hn47649092",
+  "url": "https://news.ycombinator.com/item?id=47649092"
+ }
+}

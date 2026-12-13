@@ -1,0 +1,36 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "proof", "text": "The headline benchmark claims are misleading or false: the 100% needs LLM rerank passes, benchmarks were 'fixed', the repo does not live up to the README; people want independent verification before trusting it.", "items": ["c10","c13","c22","c37","c61","c64","c74","c91","c108","c146","c181","c192","c194","c199","c218"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O2", "type": "objection", "kind": "proof", "text": "The 'lossless 30x compression' shorthand (AAAK/Glyph) is untrue: code audit shows a lossy tag extractor, token examples wrong, and it regresses versus raw mode.", "items": ["c48","c55","c119","c218"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O3", "type": "objection", "kind": "meta", "text": "The engineer is a crypto founder with no AI track record and the celebrity is a publicity figurehead; the launch looks like a grift or celebrity-backed hype.", "items": ["c2","c33","c71","c73","c96","c121","c137","c142","c148","c159","c204"], "major": true, "inferable": false, "product_level": false, "acknowledged": false},
+ {"id": "O4", "type": "objection", "kind": "meta", "text": "Did the actress actually build it? Commenters question her real role versus her developer partner who wrote the code.", "items": ["c33","c40","c41","c58","c75","c130","c171","c191","c197"], "major": true, "inferable": true, "product_level": false, "acknowledged": false},
+ {"id": "O5", "type": "objection", "kind": "other", "text": "It is vibe-coded: few commits, Claude listed as contributor, no real author history, AI 'slopped' it out.", "items": ["c2","c47","c96","c125","c132","c142","c167"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O6", "type": "objection", "kind": "premise", "text": "Not a breakthrough: the memory-palace story is just a storage tree/hybrid RAG, spatial metaphors do not help LLMs, simpler approaches (text files, JSON transcripts) suffice, and it does not solve what memory is actually needed in context or scale to specialised domains.", "items": ["c47","c104","c163","c177","c178","c187","c220"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O7", "type": "objection", "kind": "alternative", "text": "Rivals beat it: GBrain, iai-mcp, EverOS/Hindsight and memweave claim better results; 'much better memory systems' exist.", "items": ["c14","c25","c26","c42","c45","c56","c89","c137","c153"], "major": true, "inferable": false, "product_level": true, "acknowledged": false},
+ {"id": "O8", "type": "objection", "kind": "alternative", "text": "Users wonder whether an Obsidian vault / plain-text docs would serve them better; one user finds it works only 'alright' and wants clear-text, linked docs instead.", "items": ["c127","c193","c187"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O9", "type": "objection", "kind": "quality", "text": "Memory setups using it still burn Claude token/usage limits.", "items": ["c66","c92"], "major": false, "inferable": false, "product_level": true, "acknowledged": false},
+ {"id": "O10", "type": "objection", "kind": "meta", "text": "Name and branding: the repo sits under the actress's name (suspicious / possible impersonation), and joke renames like 'Resident Eval'.", "items": ["c3","c10","c137","c214"], "major": true, "inferable": false, "product_level": false, "acknowledged": false},
+ {"id": "P1", "type": "praise", "text": "Top benchmark scores, beating every paid memory product, for free.", "items": ["c1","c5","c9","c12","c20","c31","c176"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Runs fully locally with no API calls, no cloud and no cost; data never leaves your machine.", "items": ["c5","c9","c12","c16","c36","c129"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "The design of verbatim storage plus a structured palace (method of loci) is a good idea and gives near-perfect recall.", "items": ["c5","c12","c36","c79","c91","c94","c154","c177"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Delight that a non-technical celebrity, with AI tools and a developer, built something like this; ideas now matter more than code.", "items": ["c18","c49","c101","c113","c129","c143","c155","c176"], "major": true, "inferable": true},
+ {"id": "P5", "type": "praise", "text": "Widely adopted and built upon: deployed at a company, integrated into agent harnesses and templates, listed among the defining repos of 2026.", "items": ["c6","c15","c16","c19","c21","c24","c28","c29","c39","c46","c141","c161","c175"], "major": true, "inferable": false},
+ {"id": "P6", "type": "praise", "text": "Makers addressed criticism with public corrections to the docs.", "items": ["c143","c218"], "major": false, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Many describe the cross-session memory pain and use or build on it (c6, c20, c29, c46, c57, c66, c141, c161), and the dominant criticism targets inflated claims and the makers (c2, c37, c55) rather than the need, with only a few saying simpler approaches suffice (c104, c178, c187).",
+ "alternatives": [
+  {"id": "A1", "name": "GBrain", "items": ["c14","c15","c25","c26"]},
+  {"id": "A2", "name": "iai-mcp", "items": ["c45","c56"]},
+  {"id": "A3", "name": "Obsidian vault", "items": ["c80","c127","c193"]},
+  {"id": "A4", "name": "Karpathy LLM Wiki", "items": ["c57"]},
+  {"id": "A5", "name": "EverOS", "items": ["c42","c89"]},
+  {"id": "A6", "name": "Hindsight", "items": ["c42","c89","c198"]},
+  {"id": "A7", "name": "memweave", "items": ["c153"]},
+  {"id": "A8", "name": "Exported JSON transcripts with a schema", "items": ["c104"]},
+  {"id": "A9", "name": "Plain text files", "items": ["c187"]},
+  {"id": "A10", "name": "Tuned BM25 / keyword search", "items": ["c42","c206"]},
+  {"id": "A11", "name": "Sekha", "items": ["c217"]},
+  {"id": "A12", "name": "Hybrid RAG", "items": ["c220"]}
+ ],
+ "users": "Mostly Claude Code and agent developers who want persistent memory across sessions, plugging it in as an MCP server or as the memory layer of their own harnesses and templates; one company says it deployed it to its AI agent 'employees'."
+}

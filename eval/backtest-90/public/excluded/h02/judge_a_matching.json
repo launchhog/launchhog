@@ -1,0 +1,839 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O3"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O10"
+   },
+   {
+    "n": 7,
+    "match": "O11"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O8"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "O4"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "limit ssh-agent",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "boundary tests",
+    "theme": "O3"
+   },
+   {
+    "ref": "O4",
+    "text": "support matrix",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "lead with capability",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "publish numbers",
+    "theme": "O10"
+   },
+   {
+    "ref": "O7",
+    "text": "write README yourself",
+    "theme": "O11"
+   },
+   {
+    "ref": "O8",
+    "text": "persistent deps docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "tests",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "narrow blast radius",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "K4",
+    "text": "support matrix",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "measured numbers",
+    "theme": "O10"
+   },
+   {
+    "ref": "K6",
+    "text": "persistent deps docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit components",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "clean install test",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "name maker",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "hand-write README",
+    "theme": "O11"
+   },
+   {
+    "ref": "G1",
+    "text": "selftest",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "no ssh forward",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "G4",
+    "text": "first screen limits",
+    "theme": "O9"
+   },
+   {
+    "ref": "G5",
+    "text": "custom image docs",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "numbers",
+    "theme": "O10"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A4",
+   "A25"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "O6"
+    },
+    {
+     "n": 4,
+     "match": "O9"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O10"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O5"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "NXDOMAIN or reword claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "opt-in ssh-agent",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "first comment table",
+    "theme": "O6"
+   },
+   {
+    "ref": "O6",
+    "text": "sign and notarize",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Apple silicon in title",
+    "theme": "O9"
+   },
+   {
+    "ref": "O7",
+    "text": "numbers",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "on create hook docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "fix every protocol claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "ssh-agent opt-in",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "threat model",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "K5",
+    "text": "numbers",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "platform limit",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "docker hardware",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "sign binary",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "data leaving",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "on create docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit, acknowledge Lima",
+    "theme": "O6"
+   },
+   {
+    "ref": "K12",
+    "text": "clean test",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "answer in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "DNS NXDOMAIN",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "strict preset",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "G4",
+    "text": "say limits",
+    "theme": "O9"
+   },
+   {
+    "ref": "G5",
+    "text": "document hooks",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "signed releases",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A2",
+   "A4",
+   "A11",
+   "A25",
+   "A34"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "O6"
+    },
+    {
+     "n": 4,
+     "match": "O9"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O3"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O11"
+   },
+   {
+    "n": 9,
+    "match": "O1"
+   },
+   {
+    "n": 10,
+    "match": "O5"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O3"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "threat model, scope ssh",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "lead README comparison",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "tests, signed releases",
+    "theme": "O3"
+   },
+   {
+    "ref": "O5",
+    "text": "not-for line, measure",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "agent instruction on refusals",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "write by hand",
+    "theme": "O11"
+   },
+   {
+    "ref": "K1",
+    "text": "comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "K2",
+    "text": "threat model",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "stricter option",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "boundary tests",
+    "theme": "O3"
+   },
+   {
+    "ref": "K5",
+    "text": "releases checksums",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "refusal message",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "not-for line",
+    "theme": "O9"
+   },
+   {
+    "ref": "K8",
+    "text": "hardware list",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "measured number",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "clean test",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "hand-written comment",
+    "theme": "O11"
+   }
+  ],
+  "alt": [
+   "A2",
+   "A4",
+   "A14",
+   "A25",
+   "A38"
+  ],
+  "diag": null
+ },
+ "notes": "X was closest: it matched the existing-VM-tool, ssh-agent, Apple-silicon, separate-user, disk and README-AI objections and led the matched count. Y and Z each hit fewer real themes; Z was the only one to pair a lighter-sandbox and remote-box objection with the crowded-space one. All three missed the biggest real thread (a non-sudo user or Docker is enough) as a lead item, the flood of named alternatives (incus, Vagrant, exe.dev, Sprites), and the credential-proxy/policy-engine wish, and they spent many items on DNS, token and day-one failure risks nobody raised."
+}

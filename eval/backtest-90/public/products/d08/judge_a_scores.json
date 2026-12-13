@@ -1,0 +1,6 @@
+{"tone_real": "mixed",
+ "X": {"first_platform": "x", "first_platform_ok": false, "ignite_platform": "x", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "Y": {"first_platform": "x", "first_platform_ok": false, "ignite_platform": "reddit", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "Z": {"first_platform": "x", "first_platform_ok": false, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "rank": {"X": 2, "Y": 1, "Z": 3},
+ "why": "Y and X both anticipated the main skepticism (output-only savings, missing benchmark, be-concise alternative, caching) with concrete fixes, Y slightly better with a product section and token-saver comparison, while Z covered the same ground more generically and had no evidence base."}

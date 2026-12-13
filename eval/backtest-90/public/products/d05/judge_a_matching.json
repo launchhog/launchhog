@@ -1,0 +1,869 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O10"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "O11"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O4"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P5"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P2"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O10"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "O8",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "O5"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "O1"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "O10"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "G1",
+    "theme": "O9"
+   },
+   {
+    "ref": "G2",
+    "text": "G2",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "G3",
+    "theme": "O4"
+   },
+   {
+    "ref": "G4",
+    "text": "G4",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "G5",
+    "theme": "O5"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O9"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O4"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O5"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "O10"
+   },
+   {
+    "n": 5,
+    "match": "O5"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O11"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O11"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P5"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "O10"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "O8",
+    "theme": "none"
+   },
+   {
+    "ref": "O9",
+    "text": "O9",
+    "theme": "none"
+   },
+   {
+    "ref": "O10",
+    "text": "O10",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "O1"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "O1"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "O5"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "O5"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "K13",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "K14",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "K15",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "K16",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "G1",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "G2",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "G3",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "G4",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "G5",
+    "theme": "O5"
+   },
+   {
+    "ref": "G6",
+    "text": "G6",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O5"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O5"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O10"
+   },
+   {
+    "n": 7,
+    "match": "O5"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "O11"
+   },
+   {
+    "n": 14,
+    "match": "O4"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "O6"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P6"
+   },
+   {
+    "n": 7,
+    "match": "P5"
+   },
+   {
+    "n": 8,
+    "match": "P5"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "P2"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "O1",
+    "theme": "O5"
+   },
+   {
+    "ref": "O2",
+    "text": "O2",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "O3",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "O4",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "O5",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "O6",
+    "theme": "O10"
+   },
+   {
+    "ref": "O7",
+    "text": "O7",
+    "theme": "O5"
+   },
+   {
+    "ref": "O8",
+    "text": "O8",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "K1",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "K2",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "K3",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "K4",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "K5",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "K6",
+    "theme": "O5"
+   },
+   {
+    "ref": "K7",
+    "text": "K7",
+    "theme": "O5"
+   },
+   {
+    "ref": "K8",
+    "text": "K8",
+    "theme": "O10"
+   },
+   {
+    "ref": "K9",
+    "text": "K9",
+    "theme": "O8"
+   },
+   {
+    "ref": "K10",
+    "text": "K10",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "K11",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "K12",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "K13",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "K14",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": null
+ },
+ "notes": "All three were similar and caught leakage, GGUF/VRAM and weak-claims themes; Z alone caught the no-safety-filter risk and X/Z the racism/Western bias; none predicted the factual-error/hallucination complaints, the too-small-data critique, or the enthusiasm around community builds and the team's credibility. X and Z were slightly closer via more matched themes; all spent much effort on Claude-in-post-training and operational items that did not surface."
+}

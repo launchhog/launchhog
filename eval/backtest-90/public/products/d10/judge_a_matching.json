@@ -1,0 +1,828 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O2"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O4"
+   },
+   {
+    "n": 13,
+    "match": "O3"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O5"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P3"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison table",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "tested macOS versions",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "list permissions, reviewable install",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Driver-only link",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "publish Bench pass rate and time per task",
+    "theme": "O2"
+   },
+   {
+    "ref": "O6",
+    "text": "publish prices",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "submit product not writeup",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "comparison table and video",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "permissions and data page",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "private API statement",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "publish pass rate and time",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "Driver landing section",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "reviewable install",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "cloud prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "credit Kasm",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "check names",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "test on clean Mac",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "write post yourself",
+    "theme": "O7"
+   },
+   {
+    "ref": "G1",
+    "text": "comparison table",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "permissions section",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "tested versions",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "bench Driver table",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "Driver-only page",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "prices",
+    "theme": "none"
+   }
+  ],
+  "alt": [],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O4"
+   },
+   {
+    "n": 10,
+    "match": "O2"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O3"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "O7"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "P5"
+   },
+   {
+    "n": 10,
+    "match": "P2"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "SkyLight README section",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "three-row table",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "permissions, storage, retention",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "Driver-only page",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "compatibility list",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "signed install",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "drop first claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "cloud prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "SkyLight risk section",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "permissions, storage, uploads",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "allow-list or confirm",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "Driver-only page",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "comparison table",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "tested apps list",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "non-curl install",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "drop first multi-player",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "real screen recording",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit OmniParser Kasm",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "test links and signup",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "check names",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "write post yourself",
+    "theme": "O7"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O5"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O2"
+   },
+   {
+    "n": 13,
+    "match": "O3"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "tested versions",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "document allowlists, stop key",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "permissions, notarised binary",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Driver-only title",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "cloud prices, table",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "explain macOS fork licensing",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "unedited real video",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "requirements section",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "private-API note",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "safety controls",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "real video",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "install alternative",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "data leaving machine, retention",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "cloud pricing, Apple limits",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Driver-scoped post",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit projects",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "test on clean Mac",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "permissions section",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "tested versions matrix",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "real video",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "prices and retention",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "scope to Driver",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Homebrew, notarised",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three were similar and matched only the slow-runs, Windows-driver and background-cursor praise themes; Z called the need strong, which fits reality, and Y caught the AI-written post complaint. All missed the biggest real issue (telemetry on by default), the CUA-S1 model, the llama.cpp VM claim and the Hermes/Antigravity/Codex integrations."
+}

@@ -1,0 +1,55 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 1,
+  "fact_error_examples": [
+   "Says 'you release everything openly' though corpus/training code release is unstated (and it notes so elsewhere)"
+  ],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 1,
+  "fact_error_examples": [
+   "Summary says 'the model knows about the New Deal'; PRODUCT.md attributes that to the earlier 7B, not the 13B"
+  ],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "X": 2,
+  "Y": 1,
+  "Z": 3
+ },
+ "why": "Y and X both called the HN route, the plain-fact title and most real objections (leakage, racism, GGUF, coding/invention overclaim) with real TimeCapsuleLLM evidence that genuinely transferred, with Y slightly ahead for also flagging unfiltered safety, bias-as-window and the Python-learning appeal, while Z reached similar points from memory with less grounding."
+}

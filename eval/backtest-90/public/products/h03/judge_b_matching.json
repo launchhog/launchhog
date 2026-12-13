@@ -1,0 +1,792 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O1"
+   },
+   {
+    "n": 3,
+    "match": "O10"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "O12"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O10"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O4"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O7"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P3"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Hand-check sample findings, add 'what it gets wrong' note, show mark-deliberate",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Data paragraph: provider, retention/training terms, hosting, what private disables",
+    "theme": "O1"
+   },
+   {
+    "ref": "O3",
+    "text": "Concrete before/after example from own writing in post",
+    "theme": "O10"
+   },
+   {
+    "ref": "O4",
+    "text": "Sample book viewable without an account",
+    "theme": "O11"
+   },
+   {
+    "ref": "O4",
+    "text": "State trial card terms, free reading allowance, code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Sentence on what it does that a chat window doesn't",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "Write post and replies yourself, no AI polish",
+    "theme": "O12"
+   },
+   {
+    "ref": "O7",
+    "text": "Paragraph on how it reads a whole book, length limit",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Sample book and findings viewable without account",
+    "theme": "O11"
+   },
+   {
+    "ref": "K2",
+    "text": "Hand-check every sample finding",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Data-flow paragraph on site and first comment",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Trial terms and HN code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "How-it-reads explanation incl. length limit",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "'What it gets wrong' note",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Differentiation vs chatbot / graphify-novel / ProWritingAid",
+    "theme": "O9"
+   },
+   {
+    "ref": "K8",
+    "text": "Post and replies written by you, not AI-polished",
+    "theme": "O12"
+   },
+   {
+    "ref": "K9",
+    "text": "Test imports end to end",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Load-test signup/trial/reading, cap AI spend",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Name check for Ledgerleaf",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Credit open-source projects/models",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A6"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O9"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "O10"
+   },
+   {
+    "n": 8,
+    "match": "O8"
+   },
+   {
+    "n": 9,
+    "match": "O4"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "O7"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Free-tier taste of reading, trial terms, code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Side-by-side vs one-shot chat on same manuscript",
+    "theme": "O9"
+   },
+   {
+    "ref": "O3",
+    "text": "Name provider, retention, hosting region, subprocessors; align Privacy/Terms",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "Publish honest planted-error accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Add original sample text with planted errors",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Free tier or card-free trial including reading",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "'Where your book goes' page",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "Original sample manuscript viewable with no signup",
+    "theme": "O11"
+   },
+   {
+    "ref": "K4",
+    "text": "Side-by-side chat assistant vs Ledgerleaf",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "Small honest accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "Name export formats and shutdown/data commitment",
+    "theme": "O4"
+   },
+   {
+    "ref": "K7",
+    "text": "HN code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Credit open-source projects/models",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "End-to-end test of demo, signup, imports, export on clean machine",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Stress-test 100k-word manuscript and traffic costs",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Limited reading in free tier or card-free trial",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "'Where your book goes' page",
+    "theme": "O1"
+   },
+   {
+    "ref": "G3",
+    "text": "Side-by-side vs ChatGPT on unmemorised text",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "Second original sample manuscript",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Publish small accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Spell out export formats and shutdown plan",
+    "theme": "O4"
+   }
+  ],
+  "alt": [
+   "A6",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O1"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O4"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O10"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O12"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O4"
+   },
+   {
+    "n": 8,
+    "match": "O4"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O4"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O3"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "O8"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Lead post with dialectic, show a mark-deliberate example",
+    "theme": "O10"
+   },
+   {
+    "ref": "O2",
+    "text": "Run on unseen text, hand-check site findings, state false-positive rate",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Data page: providers, retention/no-training terms, storage region, encryption",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "One-line difference vs chatbot on page",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "Write post and replies yourself; terse quote-led findings",
+    "theme": "O12"
+   },
+   {
+    "ref": "O6",
+    "text": "Free-book capped reading or no-card trial; code in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "State offline behaviour and Scrivener round-trip",
+    "theme": "O4"
+   },
+   {
+    "ref": "O8",
+    "text": "Name yourself, state export format and shutdown plan",
+    "theme": "O4"
+   },
+   {
+    "ref": "K1",
+    "text": "Publish data page incl. encryption",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "Findings from unseen text; hand-check site findings",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Reading tryable without paying",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "50% code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "Test full signup/import/first-findings path",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "Check site and AI queue under launch traffic",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Write post and replies yourself",
+    "theme": "O12"
+   },
+   {
+    "ref": "K8",
+    "text": "One-liners for training-data drift and shutdown/export",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "Name check for Ledgerleaf",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Say what works offline / drop 'coming soon'",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Data page with provider, retention, storage, encryption",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "Demo on original text incl. a wrong finding",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "Free-tier capped reading or no-card trial",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "State private mode disables reading; BYO key later",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Say what works offline; date or drop 'coming soon'",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Put discount code in post",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A6"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three nailed the top privacy/provider-disclosure objection (O1), the ChatGPT alternative and the 'AI-written prose' risk; Z covered slightly more real themes (premise, AI-sounding copy, offline/own-editor, rival tools) and Y alone got non-fiction and correctly called the need strong. All missed the landing-page demo video problems (too fast, unpausable, broken on mobile), the dark-fiction safety-logging fear (O2), the wave of maker-posted rival tools (Fleshnote, Authrot etc.), and wishes to extend it to spec docs/reading; all spent heavily on pricing and false-positive accuracy, which nobody raised."
+}

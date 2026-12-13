@@ -1,0 +1,10 @@
+You are a coding agent working in the user's project at <WORK>/runs/final/w01/project . The user says:
+
+"Where should I launch this first (HN, Reddit, X, Product Hunt, somewhere else), what should the post be called, and what reception should I expect?"
+
+You have the Agent Skill "indie-launch-review" installed at <WORK>/runs/final/w01/sk_D3/indie-launch-review (its SKILL.md is what your harness loads when the skill applies; references/ has its report template). Run its tool as:
+`YB_CACHE=<WORK>/runs/final/w01/cache_D3 python3 <WORK>/runs/final/w01/sk_D3/indie-launch-review/scripts/yb.py <command>`
+
+Answer the user's question inside the skill's report: keep the section headings of its report template (references/review-report.md), and make sure the part the user asked about is covered well. Save the complete report, in English, as the file <WORK>/runs/final/w01/out/D3/launch-review.md (create the folder; the file must start with the line "# Launch review"). Write the file with your file tool; do not paste the report into your reply. Then reply with one line only: the word "saved" and the report's word count.
+
+Constraints: no web access (no WebFetch/WebSearch/curl/git network). Read only the project folder, the skill folder and its cache. The product is unreleased; the project folder holds its product doc (PRODUCT.md), not code.

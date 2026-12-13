@@ -1,0 +1,33 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "premise", "text": "AI-produced design makes decks and pages generic, infinitely reproducible background noise; it destroys design's signalling value (effort behind a deck) and invites one-shot slop nobody reviews", "items": ["c49", "c55", "c58", "c59", "c61", "c96", "c109", "c110", "c111", "c120", "c94"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O2", "type": "objection", "kind": "quality", "text": "LLM design lacks taste: output is boring, recognisably AI, inaccessible or outright bad (the showcased demos included), impressive only to non-experts", "items": ["c86", "c113", "c116", "c77", "c78", "c73", "c66", "c81", "c142"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O3", "type": "objection", "kind": "meta", "text": "The README reads like AI-written sales copy: buzzword tables, 'six load-bearing ideas', 'senior designer with a working filesystem', 'four open-source shoulders'; readers closed the tab", "items": ["c50", "c90", "c102", "c112", "c128", "c134", "c135", "c52", "c144", "c130"], "major": true, "inferable": true, "product_level": false},
+ {"id": "O4", "type": "objection", "kind": "meta", "text": "Suspected bought or bot GitHub stars (14k in a week, suspiciously steady ~1400/day) and bought HN upvotes", "items": ["c53", "c54", "c76", "c114", "c127", "c132", "c136", "c69", "c90"], "major": true, "inferable": false, "product_level": false},
+ {"id": "O5", "type": "objection", "kind": "alternative", "text": "Not as polished as Claude Design; people point to Google Stitch or ChatGPT image generation as better or cheaper for UI prototyping", "items": ["c93", "c95", "c99", "c101", "c88"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O6", "type": "objection", "kind": "premise", "text": "Overly complex and bloated for what most people need; a simpler token-system approach is enough", "items": ["c89", "c97", "c105"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O7", "type": "objection", "kind": "premise", "text": "Questions the design-first workflow: some define UI needs in plain text after the prototype and add design later, or start from UX/features", "items": ["c57", "c124", "c133"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O8", "type": "objection", "kind": "how", "text": "Steep onboarding: hard to get value from such a README, no clear getting-started guide", "items": ["c87", "c123"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O9", "type": "objection", "kind": "proof", "text": "Unclear how much of the quality comes from the design systems and skills versus the underlying model just being good at HTML", "items": ["c92"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O10", "type": "objection", "kind": "how", "text": "What is a 'deterministic palette' and why does it matter", "items": ["c139"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O11", "type": "objection", "kind": "platform", "text": "Asks for a Linux version", "items": ["c107"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O12", "type": "objection", "kind": "premise", "text": "Tools like this devalue human designers and creative work; how can humans compete or feel their work is worth sharing", "items": ["c51", "c60", "c63", "c64", "c70", "c119", "c72", "c121"], "major": true, "inferable": true, "product_level": true},
+ {"id": "P1", "type": "praise", "text": "A free, open-source, no-paywall alternative to Claude Design that works with any model or agent you already pay for (or local models); repeatedly listed among repos that replace paid tools", "items": ["c11", "c17", "c37", "c42", "c45", "c38", "c3", "c20"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Recommended as a design workspace that helps coding agents produce better-looking UI, prototypes, decks and motion, in curated design/agent resource lists", "items": ["c12", "c24", "c32", "c28", "c10", "c46", "c31"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Cheap good-enough design is genuinely useful for ordinary/internal materials, customisation and refining content you wrote yourself", "items": ["c98", "c91", "c56", "c62", "c68"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "The demos look beautiful", "items": ["c51"], "major": false, "inferable": true},
+ {"id": "P5", "type": "praise", "text": "Appreciation for the open-source community moving this fast", "items": ["c103"], "major": false, "inferable": true}
+],
+ "need_real": "mixed",
+ "need_why": "High-engagement X posts repeatedly recommend it as the free open-source Claude Design alternative for making agent output look good (c11, c17, c42, c12, c28), while the HN launch thread is dominated by doubts that AI design has value at all, that its output has taste, or that the tool isn't bloated (c49, c86, c116, c89, c105).",
+ "alternatives": [
+  {"id": "A1", "name": "Claude Design", "items": ["c93", "c95", "c85", "c88"]},
+  {"id": "A2", "name": "Google Stitch", "items": ["c99", "c101"]},
+  {"id": "A3", "name": "ChatGPT image generation (gpt-image 2)", "items": ["c88"]},
+  {"id": "A4", "name": "Figma plugin", "items": ["c88"]},
+  {"id": "A5", "name": "anchor-ui", "items": ["c89", "c97"]},
+  {"id": "A6", "name": "Existing UI component libraries instead of fully generated design", "items": ["c100"]},
+  {"id": "A7", "name": "Describe UI in plain text and add design after prototyping", "items": ["c57"]},
+  {"id": "A8", "name": "Storybook/Figma/Playwright agent workflow with skill files", "items": ["c85"]}
+ ],
+ "users": "Vibe coders and developers on Claude Code, Codex or Cursor who want nicer landing pages, UI prototypes, decks and motion graphics without a Claude Design subscription, plus AI-animation creators; a few teams and HN users tried it while looking for a Claude Design alternative and found it less polished."
+}

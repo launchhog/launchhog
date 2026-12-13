@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "rank": {
+  "Z": 1,
+  "X": 2,
+  "Y": 3
+ },
+ "why": "All three got the Show HN route and a near-identical title, but Z covered the most real themes (privacy and encryption, the premise, AI-sounding copy, own-editor and offline wishes) and X added the no-signup sample, while Y leaned hardest on pricing and accuracy, which nobody raised; the comparable-thread evidence in X and Z added modest value, mainly by setting expectations for the stance and privacy debate."
+}

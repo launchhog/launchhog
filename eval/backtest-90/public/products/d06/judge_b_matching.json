@@ -1,0 +1,862 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "O6"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O11"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O8"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "unedited demo video + live example.html pages",
+    "theme": "O8"
+   },
+   {
+    "ref": "O1",
+    "text": "state supported OSes",
+    "theme": "O11"
+   },
+   {
+    "ref": "O2",
+    "text": "measure and publish tokens/time/cost per deck",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "show/switch chosen CLI; same brief per CLI side by side",
+    "theme": "O9"
+   },
+   {
+    "ref": "O3",
+    "text": "soften 'meets the bar Claude Design set'",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "section: what you get over DESIGN.md + your CLI",
+    "theme": "O6"
+   },
+   {
+    "ref": "O5",
+    "text": "security and data section",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "qualify local-first; resolve cloud quota line",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "credit earlier alternative, state difference",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "drop/explain 80%, lead with deterministic checks",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "unedited run video; showcase pages online",
+    "theme": "O8"
+   },
+   {
+    "ref": "K2",
+    "text": "show/switch CLI, recommend Claude Code, per-CLI renders",
+    "theme": "O9"
+   },
+   {
+    "ref": "K3",
+    "text": "publish tokens/minutes/cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "ship npx scaffold or reword 'three commands'",
+    "theme": "O8"
+   },
+   {
+    "ref": "K5",
+    "text": "state OSes, clean-machine quickstart tests",
+    "theme": "O11"
+   },
+   {
+    "ref": "K6",
+    "text": "security/data/ToS section",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "resolve desktop app/cloud quota line",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "credit four foundations and DESIGN.md upstream + licence",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "qualify 80% and Claude Design bar claims",
+    "theme": "O5"
+   },
+   {
+    "ref": "K10",
+    "text": "write launch post/replies yourselves; disclose company",
+    "theme": "O3"
+   },
+   {
+    "ref": "K11",
+    "text": "check name availability",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "test demo/links/site under traffic",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "demo video + labelled static gallery",
+    "theme": "O8"
+   },
+   {
+    "ref": "G2",
+    "text": "show chosen CLI, recommend Claude Code, per-CLI comparison",
+    "theme": "O9"
+   },
+   {
+    "ref": "G3",
+    "text": "publish per-artifact token cost",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "npx scaffold or reword three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "G5",
+    "text": "one pricing story",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "what leaves machine / agent permissions section",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O9"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O8"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O5"
+   },
+   {
+    "n": 9,
+    "match": "O6"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O1"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O3"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "'Which engine?' section, Claude Code invocation/policy, reword subscription line",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "unedited demo video; host example outputs",
+    "theme": "O8"
+   },
+   {
+    "ref": "O2",
+    "text": "test quickstart on macOS/Linux/Windows, state OSes",
+    "theme": "O11"
+   },
+   {
+    "ref": "O2",
+    "text": "reword three commands with prerequisites",
+    "theme": "O8"
+   },
+   {
+    "ref": "O3",
+    "text": "visible CLI choice; same-brief comparison vs Claude Design; mark adapters",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "measure tokens/time; fast draft switch",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "lead README with what app adds, not counts",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "align pricing line",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "data and permissions section",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "which-engine table",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Claude Code invocation/policy; reword subscription",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "demo video",
+    "theme": "O8"
+   },
+   {
+    "ref": "K4",
+    "text": "host example outputs",
+    "theme": "O8"
+   },
+   {
+    "ref": "K5",
+    "text": "test on macOS/Linux/Windows, state OS",
+    "theme": "O11"
+   },
+   {
+    "ref": "K6",
+    "text": "reword three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "K7",
+    "text": "publish tokens/time; skip-critique mode",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "CLI choice visible/switchable",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "align pricing line",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "data and permissions section",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "confirm DESIGN.md collection licence/brand redistribution",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "credit foundations",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "back up or drop 80%",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "check name",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "write launch post/replies yourself",
+    "theme": "O3"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O8"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "demo video; hosted read-only replay",
+    "theme": "O8"
+   },
+   {
+    "ref": "O2",
+    "text": "doctor/status check, clean installs, reword three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "O3",
+    "text": "side-by-side raw Claude Code vs Plateworks",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "align website/README/pricing",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "trust section",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "publish time/tokens; skip form/critique option",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "demo video (+ hosted replay)",
+    "theme": "O8"
+   },
+   {
+    "ref": "K2",
+    "text": "prerequisites box; supported OSes",
+    "theme": "O8"
+   },
+   {
+    "ref": "K3",
+    "text": "doctor/status check",
+    "theme": "O8"
+   },
+   {
+    "ref": "K4",
+    "text": "clean-machine install tests incl. Linux",
+    "theme": "O11"
+   },
+   {
+    "ref": "K5",
+    "text": "test all adapters; per-CLI fidelity matrix",
+    "theme": "O9"
+   },
+   {
+    "ref": "K6",
+    "text": "welcome dialog clarifies API key need",
+    "theme": "O8"
+   },
+   {
+    "ref": "K7",
+    "text": "time/token cost; quick mode",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "consistent pricing across surfaces",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "trust section",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "source or soften 80%",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credits to upstream projects",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "screenshots match UI",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "test demo/links/quickstart end to end",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "video + hosted replay",
+    "theme": "O8"
+   },
+   {
+    "ref": "G2",
+    "text": "prereqs box, doctor, OS notes, troubleshooting",
+    "theme": "O8"
+   },
+   {
+    "ref": "G3",
+    "text": "per-CLI fidelity matrix; OpenAI-compatible fallback",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "align pricing/packaging",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "publish time/tokens; quick mode",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "trust/privacy section",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O8"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "X was closest: it predicted the AI-written README backlash, the 'just use DESIGN.md' simplicity objection, the tool-vs-model quality question and Linux support; Y uniquely caught the 'everything looks the same' and 'Claude Design is better' themes. All three missed the dominant HN reaction (AI design as signalling-destroying slop that lacks taste, and devaluing human designers) and the bought-stars suspicion, while spending most effort on tokens, pricing, security and ToS questions nobody raised."
+}

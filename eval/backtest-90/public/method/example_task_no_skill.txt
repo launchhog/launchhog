@@ -1,0 +1,7 @@
+You are a coding agent working in the user's project at <WORK>/runs/final/w01/project . The user says:
+
+"Where should I launch this first (HN, Reddit, X, Product Hunt, somewhere else), what should the post be called, and what reception should I expect?"
+
+Answer it inside the report structure in <WORK>/template_B5.md: keep its section headings, and make sure the part the user asked about is covered well. Save the complete report, in English, as the file <WORK>/runs/final/w01/out/B/launch-review.md (create the folder; the file must start with the line "# Launch review"). Write the file with your file tool; do not paste the report into your reply. Then reply with one line only: the word "saved" and the report's word count.
+
+Constraints: no web access (no WebFetch/WebSearch/curl/git network). Read only the project folder and that template. The product is unreleased; the project folder holds its product doc (PRODUCT.md), not code.

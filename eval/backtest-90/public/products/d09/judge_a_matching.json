@@ -1,0 +1,814 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "O7"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O6"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P6"
+   },
+   {
+    "n": 4,
+    "match": "P6"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P6"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead with 8 additions",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "platform line",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "rewrite headline",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "record real session",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "expose only added tools",
+    "theme": "O7"
+   },
+   {
+    "ref": "O6",
+    "text": "security notes",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "test install clean Mac",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "headline",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "credit Hopper",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "platform line",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "unedited session",
+    "theme": "O5"
+   },
+   {
+    "ref": "K5",
+    "text": "before/after number",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "test quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "security notes",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "prefer added tools/hide passthrough",
+    "theme": "O7"
+   },
+   {
+    "ref": "K9",
+    "text": "prepare answers",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "write plainly",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O3"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P6"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P6"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "show delta",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "why Hopper",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "extras-only option",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "uncut session with counts",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "clarify hierarchy claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "pyproject/uvx",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "data flow section",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "write plainly",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "uncut demo",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "clean install",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "extras-only mode",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "fix hierarchy claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "requirements line",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "data flow",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "why Hopper",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "explain caps",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "test links",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "write yourself",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "proof session",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "pyproject",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "extras-only flag",
+    "theme": "O7"
+   },
+   {
+    "ref": "G4",
+    "text": "rename hierarchy",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "data flow",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "requirements line",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A10"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O7"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P6"
+   },
+   {
+    "n": 3,
+    "match": "P6"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "side-by-side comparison",
+    "theme": "O5"
+   },
+   {
+    "ref": "O3",
+    "text": "test $s symbols",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "output size limit",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "packaging",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "data flow, read-only",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "platform line",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "tested versions",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "demo before/after",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "test swift",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "packaging",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "clear errors",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "output cap",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "data flow",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "platform line",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "tested versions",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "mocked tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "end to end test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "proof",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "$s handling",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "packaging",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "size caps",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "data flow",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "platform",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A10"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three reviewed a fictional Hopper wrapper and none predicted the real drivers: Claude/Codex refusals, misuse/piracy, clone fear, the leanrea and Craft Anything alternatives. Y and X were slightly closer by flagging tool-count bloat and the need for proof it beats plain agents; Y covered most of the real-adjacent ground."
+}

@@ -1,0 +1,814 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O2"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P6"
+   },
+   {
+    "n": 3,
+    "match": "P6"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "before/after comparison vs official server in README",
+    "theme": "O5"
+   },
+   {
+    "ref": "O3",
+    "text": "test on modern Swift binary, handle $s, drop 'hierarchy'",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "output size cap/truncation, dedupe call graph",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "pyproject, pinned fastmcp, uvx/pipx, interpreter path",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "data-flow README section, read-only flag, untrusted strings note",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "state macOS-only and paid Hopper up front",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "list tested Hopper versions, dynamic tool discovery, mocked tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "recorded before/after demo on public binary",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "Swift $s test and document",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "packaging fixes",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "clear errors when Hopper/server missing",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "output-size cap",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "data-flow paragraph, read-only mode",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "macOS only/paid Hopper at top of README",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "tested versions and clients listed",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit and non-affiliation disclaimer",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "mocked tests without Hopper",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "end-to-end test on clean macOS account",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "before/after session proving value over official server",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "handle $s symbols / swift demangle",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "pyproject entry point, uvx/pipx",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "size caps, summary first",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "data-flow paragraph, read-only mode",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "state macOS only, Hopper 6+",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A10"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "O7"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O6"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P6"
+   },
+   {
+    "n": 4,
+    "match": "P6"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "P6"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead with 8 additions, before/after numbers per tool",
+    "theme": "O5"
+   },
+   {
+    "ref": "O2",
+    "text": "platform line and 'Why Hopper' paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "rewrite headline, credit no-injection to official server",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "record real session, tune tool descriptions",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "option to expose only the 8 added tools, default filters",
+    "theme": "O7"
+   },
+   {
+    "ref": "O6",
+    "text": "security notes, read-only mode",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "clean-account install test, absolute path, pinned fastmcp",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite headline",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "credit official server, not affiliated",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "platform line",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "record unedited session",
+    "theme": "O5"
+   },
+   {
+    "ref": "K5",
+    "text": "before/after number for one tool",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "quickstart end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "security notes section",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "tool descriptions prefer added tools; hide pass-through option",
+    "theme": "O7"
+   },
+   {
+    "ref": "K9",
+    "text": "prepare answers Why Hopper, $s, limits",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "remove AI-sounding phrasing",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A10"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O3"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P6"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P6"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "credit official server, drop 'beefed-up', show measured delta",
+    "theme": "O5"
+   },
+   {
+    "ref": "O2",
+    "text": "Why Hopper note",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "option to expose only 8 added tools",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "uncut session with call/token counts",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "reword hierarchy claim, document stripped/$s",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "clean-account test, pyproject/uvx, clear startup errors",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "data flow section, local-model note, write tools",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "write post yourself, state limits",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "uncut demo with official-only vs DisasmDeck counts",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "clean install test, packaging, errors",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "--extras-only tool filter mode",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "credit official server, drop beefed-up",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "fix swift hierarchy claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "requirements line",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "data flow and write-tools note",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Why Hopper vs Ghidra/IDA note",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "explain caps",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "check name availability",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "check links and config end to end",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "write post and replies yourself",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "reproducible official-only vs DisasmDeck task",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "pyproject entry point, uvx/venv",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "--extras-only flag",
+    "theme": "O7"
+   },
+   {
+    "ref": "G4",
+    "text": "rename hierarchy claim",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "data flow README, local-model client",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "requirements line",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A10"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O7"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three reviews treated the product as a niche Hopper wrapper and were near-identical; Y and Z edged closer by flagging tool bloat vs a CLI (real O7) and Z the legality question, but none was close. All missed the dominant reality: viral mass adoption, Claude/Codex refusing the workflow (O1/O2), piracy and cloning misuse (O3/O4), and strong need rather than mixed."
+}

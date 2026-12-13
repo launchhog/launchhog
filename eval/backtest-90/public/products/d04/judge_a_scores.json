@@ -1,0 +1,6 @@
+{"tone_real":"mixed",
+ "X":{"first_platform":"x","first_platform_ok":true,"ignite_platform":"x","ignite_ok":true,"title_closeness":1,"recognized":false,"tone_pred":"mixed","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":5,"grounded":4},
+ "Y":{"first_platform":"x","first_platform_ok":true,"ignite_platform":"x","ignite_ok":true,"title_closeness":1,"recognized":false,"tone_pred":"skeptical","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":4,"grounded":3},
+ "Z":{"first_platform":"x","first_platform_ok":true,"ignite_platform":"x","ignite_ok":true,"title_closeness":1,"recognized":false,"tone_pred":"mixed","fact_errors":0,"fact_error_examples":[],"specific":4,"actionable":5,"grounded":4},
+ "rank":{"X":2,"Y":3,"Z":1},
+ "why":"Z best anticipated the celebrity-hype and astroturf reaction and the X-first route with comparable evidence, X is close behind, and Y is solid but thinner on evidence about launch dynamics."}

@@ -1,0 +1,6 @@
+{"tone_real": "warm",
+ "X": {"first_platform": "x", "first_platform_ok": false, "ignite_platform": "x", "ignite_ok": false, "title_closeness": 1, "recognized": true, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "Y": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "x", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 5, "grounded": 4},
+ "Z": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "x", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 5, "grounded": 4},
+ "rank": {"Z": 1, "Y": 2, "X": 3},
+ "why": "Z and Y anticipated more of the real objections (quality, output-only savings, benchmarks, cache, drift, other agents, rival token savers) with comparable-backed evidence that sharpened the objections, Z slightly more completely, while X was sound but generic; all three wrongly told the maker to hold off on HN, where it actually ignited on day one."}

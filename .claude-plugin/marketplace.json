@@ -1,0 +1,16 @@
+{
+  "name": "launchhog",
+  "owner": {
+    "name": "launchhog"
+  },
+  "plugins": [
+    {
+      "name": "indie-launch-review",
+      "source": "./skills/indie-launch-review",
+      "description": "Review your product before launch: who needs it, what to fix first, what people will say, and where to launch"
+    }
+  ],
+  "metadata": {
+    "description": "Pre-launch review skill backed by real launch data for indie AI products"
+  }
+}

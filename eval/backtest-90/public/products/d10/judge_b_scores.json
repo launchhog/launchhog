@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": true,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "rank": {
+  "X": 1,
+  "Z": 2,
+  "Y": 3
+ },
+ "why": "X and Z both called HN-first with a near-identical Show HN title and caught slowness, Windows, the VM/Tart alternative and the AI-written-post risk (Z also the 'why not general automation' question), with X marginally more on-target; Y gave sound but unevidenced generic advice and matched fewer real themes, and none foresaw the opt-out telemetry fight or the X-driven spread through Hermes/Omarchy."
+}

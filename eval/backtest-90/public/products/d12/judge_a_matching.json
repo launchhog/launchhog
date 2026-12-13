@@ -1,0 +1,859 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O2"
+   },
+   {
+    "n": 2,
+    "match": "O7"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O2"
+   },
+   {
+    "n": 9,
+    "match": "O1"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O7"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "P6"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P5"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "P8"
+   },
+   {
+    "n": 8,
+    "match": "P5"
+   },
+   {
+    "n": 9,
+    "match": "P4"
+   },
+   {
+    "n": 10,
+    "match": "P5"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "publish eval, lead with no-Postgres path",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "DATA.md, local embeddings, keyword-only",
+    "theme": "O7"
+   },
+   {
+    "ref": "O3",
+    "text": "write post yourself",
+    "theme": "O6"
+   },
+   {
+    "ref": "O4",
+    "text": "docker compose local postgres",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "cut smarter claims",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "show revert",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "lead copy change",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "local path + keyword-only",
+    "theme": "O7"
+   },
+   {
+    "ref": "K2",
+    "text": "sample brain + video",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "retrieval eval",
+    "theme": "O2"
+   },
+   {
+    "ref": "K4",
+    "text": "DATA.md",
+    "theme": "O7"
+   },
+   {
+    "ref": "K5",
+    "text": "rewrite smarter",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "hosted version",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit patterns",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "test quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "check numbers",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "write post yourself",
+    "theme": "O6"
+   },
+   {
+    "ref": "K12",
+    "text": "cron cost answer",
+    "theme": "O1"
+   },
+   {
+    "ref": "G1",
+    "text": "local path/docker/local embeddings",
+    "theme": "O7"
+   },
+   {
+    "ref": "G2",
+    "text": "sample brain",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "eval",
+    "theme": "O2"
+   },
+   {
+    "ref": "G4",
+    "text": "DATA.md",
+    "theme": "O7"
+   },
+   {
+    "ref": "G5",
+    "text": "honest setup time",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "open-core paragraph",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A4",
+   "A5",
+   "A7",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O7"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O2"
+    },
+    {
+     "n": 4,
+     "match": "O7"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O2"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O2"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O7"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P6"
+   },
+   {
+    "n": 3,
+    "match": "P5"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P5"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P5"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead with non-markdown engineering",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "comparison table, when not to use",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "local embeddings, data table",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "sqlite/docker",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "publish eval",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "lead with examples",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "auto-inject skill instructions",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "hosted paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "zero-account path",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "sample brain",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "local embeddings, leaves-machine table",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "eval",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "auto-inject skills, slim tools",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "hosted paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "ChatGPT/Windows status",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "comparison section",
+    "theme": "O2"
+   },
+   {
+    "ref": "K9",
+    "text": "opt-in documents scan",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "credit prior work",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "test on clean machine",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "write post yourself",
+    "theme": "O6"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A5",
+   "A7"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O2"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O7"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O1"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "P5"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P4"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "when to use something else section",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "docker compose, honest time claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "data-flow table, local embeddings",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "hosted paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "sample brain + video",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "serve skills over MCP",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "remove maker-specific type",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "docker compose",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "zero-key quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "data leaves machine table",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "local embedding provider",
+    "theme": "O7"
+   },
+   {
+    "ref": "K5",
+    "text": "sample brain + video",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "remeasure time claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "skills over MCP",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "hosted paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "when to use something else",
+    "theme": "O2"
+   },
+   {
+    "ref": "K10",
+    "text": "starter skillpack",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "gate files clean",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "monthly cost example",
+    "theme": "O1"
+   },
+   {
+    "ref": "K13",
+    "text": "ChatGPT status",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "credit projects",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "test clean machine",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "zero-infra search path",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "data story, local embeddings",
+    "theme": "O7"
+   },
+   {
+    "ref": "G3",
+    "text": "sample brain",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "skills over MCP",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "open-core paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "remove maker leftovers",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A4",
+   "A5",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O7"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "X and Z were closest on the privacy (O7) and plain-files-suffice (O2) themes; X also caught token cost (O1) via cron cost and the famous-maker skepticism. All three missed the no-visual-view wish (O3), the multi-harness sync question (O5), the retrieval-alternatives objection (O4) and the warm-up time (O8); all predicted mostly setup friction, whereas real reception was mostly warm adoption."
+}

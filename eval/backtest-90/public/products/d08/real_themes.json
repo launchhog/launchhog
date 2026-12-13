@@ -1,0 +1,34 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "proof", "text": "Tokens are units of computation/thinking; forcing terse caveman output makes the model dumber or less accurate, so the 'full technical accuracy' claim is doubted", "items": ["c27", "c34", "c55", "c103", "c114", "c117", "c126", "c129", "c174", "c177", "c184", "c191", "c196"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O2", "type": "objection", "kind": "premise", "text": "It only trims visible output; thinking/reasoning tokens and input/context tokens are the real bulk of the bill, so the savings are close to worthless", "items": ["c30", "c73", "c84", "c107", "c216", "c79"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O3", "type": "objection", "kind": "proof", "text": "Independent tests and users find little or no real reduction in total tokens or bill, far below the claimed 65-75%; people ask for benchmarks and whether it really saves", "items": ["c23", "c24", "c20", "c58", "c95", "c141", "c33", "c64", "c76", "c161", "c139"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O4", "type": "objection", "kind": "other", "text": "Caveman-style history hurts the agent itself: after compaction it loses context about its own past actions, and pruning responses can break prompt caching, adding cost", "items": ["c105", "c122"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O5", "type": "objection", "kind": "quality", "text": "Caveman output (and the Classical Chinese mode) is harder for humans to read than normal prose", "items": ["c30", "c212", "c140"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O6", "type": "objection", "kind": "quality", "text": "The style does not stick: the model drifts back to normal talk after a couple of exchanges", "items": ["c150"], "major": false, "inferable": false, "product_level": true, "acknowledged": false},
+ {"id": "O7", "type": "objection", "kind": "platform", "text": "How to install or use it outside Claude Code (Copilot in VS Code, GitHub Copilot, Claude web) and how to apply the lighter mode", "items": ["c52", "c49", "c185", "c91"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O8", "type": "objection", "kind": "other", "text": "Worry that talking like this erodes human language and cognition or drifts toward indecipherable machine language", "items": ["c108", "c111", "c42"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O9", "type": "objection", "kind": "wish", "text": "Extension ideas: decompress terse output with a cheap/local model, shorthand or telegram codes, 'richer' tokens instead of simpler ones, a caveman thinking mode, Yoda flavour", "items": ["c46", "c152", "c164", "c166", "c76", "c121", "c40", "c69", "c146"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O10", "type": "objection", "kind": "alternative", "text": "A plain 'be brief' / bullet-points instruction, one's own concise-response skill, telegram-style prompting or turning off reasoning does the same or better", "items": ["c68", "c53", "c178", "c79"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O11", "type": "objection", "kind": "alternative", "text": "Which token saver to pick or stack: Caveman vs RTK, Repomix, context-mode, headroom and others", "items": ["c18", "c71", "c92"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "P1", "type": "praise", "text": "Users report real token and usage savings and faster runs (e.g. 1 hour to 10 min, 40-50% fewer tokens, limits last longer)", "items": ["c4", "c37", "c95", "c162", "c96", "c89", "c10", "c14", "c75", "c39"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Output stays as good while being concise and to the point; people who hate verbose LLM replies love it, lite mode has no downside", "items": ["c4", "c25", "c44", "c151", "c89", "c106", "c142", "c19", "c57", "c109", "c204"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Funny, delightful meme that turned out to be useful; the joke-made-real (incl. Chinese compression mode) wins attention", "items": ["c2", "c29", "c21", "c190", "c179", "c137", "c153", "c61"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Became a staple: listed among top skill repos and essential token-saving / agent stacks, recommended alongside Superpowers, Ponytail, RTK", "items": ["c1", "c3", "c5", "c6", "c8", "c9", "c13", "c16", "c31", "c41", "c48", "c147"], "major": true, "inferable": false},
+ {"id": "P5", "type": "praise", "text": "Sound in principle: filler tokens carry little information, code needs few words, terse languages like Chinese work fine", "items": ["c62", "c83", "c104", "c175", "c132", "c195"], "major": true, "inferable": true}
+],
+ "need_real": "strong",
+ "need_why": "Many say they use it and save tokens or simply want less verbose output (c4, c37, c44, c162, c151), and it is listed as a staple in high-engagement stacks (c1, c3, c13); the skepticism (c27, c23, c24, c107) is about whether it works, not whether the need exists.",
+ "alternatives": [
+  {"id": "A1", "name": "RTK (rtk-ai)", "items": ["c18", "c71", "c23", "c20", "c97", "c50"]},
+  {"id": "A2", "name": "headroom", "items": ["c20", "c60"]},
+  {"id": "A3", "name": "Honey (I Shrunk the AI)", "items": ["c17", "c38"]},
+  {"id": "A4", "name": "Ponytail", "items": ["c17", "c48"]},
+  {"id": "A5", "name": "Plain 'be brief' / concise-response prompt or own skill", "items": ["c53", "c68"]},
+  {"id": "A6", "name": "Telegram-style prompting", "items": ["c178"]},
+  {"id": "A7", "name": "Turning off reasoning / effort parameter", "items": ["c79", "c214"]},
+  {"id": "A8", "name": "Repomix", "items": ["c18"]},
+  {"id": "A9", "name": "context-mode", "items": ["c18", "c41"]},
+  {"id": "A10", "name": "codegraph", "items": ["c97"]}
+ ],
+ "users": "Claude Code (and some Codex/Copilot) developers and vibe coders hitting usage limits or token bills, who use it to cut output tokens and to get terse, non-padded answers; some also run it in benchmarks and stacks with other token savers."
+}

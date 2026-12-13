@@ -1,0 +1,786 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O3"
+   },
+   {
+    "n": 2,
+    "match": "O7"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "O4"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O9"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O4"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O2"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P4"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O2",
+    "text": "define 79k/8-day/0 ghosted",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "privacy FAQ",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "state geography",
+    "theme": "O4"
+   },
+   {
+    "ref": "O8",
+    "text": "lead with candidate experience, not funding",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "privacy answer",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "answer FAQs",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "say who can use it",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "name companies/investors",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "define numbers",
+    "theme": "O7"
+   },
+   {
+    "ref": "K6",
+    "text": "state fee",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "humans in loop",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "lead with outcome",
+    "theme": "O9"
+   },
+   {
+    "ref": "K9",
+    "text": "candidate story",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "VCs share",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "end-to-end test",
+    "theme": "O6"
+   },
+   {
+    "ref": "K12",
+    "text": "check links",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "credit models",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "privacy section",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "named companies",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "answer FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "geography line",
+    "theme": "O4"
+   },
+   {
+    "ref": "G5",
+    "text": "fee model",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "footnote numbers",
+    "theme": "O7"
+   }
+  ],
+  "alt": [
+   "A4",
+   "A6"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O4"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O7"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O2"
+   },
+   {
+    "n": 2,
+    "match": "O7"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "O4"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O3"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O6"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "P4"
+   },
+   {
+    "n": 4,
+    "match": "P4"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P1"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "answer matching FAQ",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "define numbers",
+    "theme": "O7"
+   },
+   {
+    "ref": "O3",
+    "text": "data section",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "coverage on homepage",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "answer FAQs, show intro message",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "company pricing",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "name investors",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "answer FAQs",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "define numbers",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "data section",
+    "theme": "O5"
+   },
+   {
+    "ref": "K4",
+    "text": "state coverage",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "fee model",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "name investors",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "explain matching",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "something to read before chat",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "describe referral",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "end-to-end test",
+    "theme": "O6"
+   },
+   {
+    "ref": "K12",
+    "text": "no credit needed",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A4",
+   "A6",
+   "A7"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "O7"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O4"
+   },
+   {
+    "n": 10,
+    "match": "O4"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O6"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "P4"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "matching paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "role breakdown",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "privacy block",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "footnote numbers",
+    "theme": "O7"
+   },
+   {
+    "ref": "O5",
+    "text": "answer FAQs",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "fee disclosure",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "privacy block",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "role pool transparency",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "footnote numbers",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "answer FAQs",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "fee structure",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "backers names",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "referral terms",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "end-to-end test",
+    "theme": "O6"
+   },
+   {
+    "ref": "K9",
+    "text": "support capacity",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "write own comment",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "privacy",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "role pool breakdown",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "numbers method",
+    "theme": "O7"
+   },
+   {
+    "ref": "G4",
+    "text": "FAQ answers",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "incentive safeguard",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A4",
+   "A6",
+   "A7"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "O7"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Y was closest on matching/intro mechanics (O1,O2) plus privacy, coverage, numbers and day-one breakage; Z and X covered privacy, coverage and the 8-day claim but missed how-intro/sourcing questions. All three missed the real question about long-term vision, the bugs in resume analysis, and that the reception was mostly insider praise and hiring-company testimonials."
+}

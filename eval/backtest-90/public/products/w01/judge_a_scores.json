@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "product-hunt",
+  "first_platform_ok": true,
+  "ignite_platform": "product-hunt",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 3,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "Y": {
+  "first_platform": "product-hunt",
+  "first_platform_ok": true,
+  "ignite_platform": "product-hunt",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "product-hunt",
+  "first_platform_ok": true,
+  "ignite_platform": "product-hunt",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "warm",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "rank": {
+  "X": 3,
+  "Y": 1,
+  "Z": 2
+ },
+ "why": "Y covered the most real themes (matching mechanics, intro flow, privacy, coverage, claim doubts, day-one breakage) with checkable actions, Z was nearly as good but missed the intro-flow angle less, and X leaned on generic recruiter objections and had no comparable evidence."
+}

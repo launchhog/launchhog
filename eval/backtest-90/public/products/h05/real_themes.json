@@ -1,0 +1,32 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "price", "text": "What is the business model? Free forever sounds too good to be true; is it because users bring their own AI, and how are developers paid?", "items": ["c1", "c5", "c16"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O2", "type": "objection", "kind": "platform", "text": "No Windows version; people want one and are surprised an ex-banker launched Mac-first.", "items": ["c7", "c35", "c50"], "major": true, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O3", "type": "objection", "kind": "platform", "text": "Can the install script / app run on Linux (Ubuntu)?", "items": ["c15"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O4", "type": "objection", "kind": "proof", "text": "Does it really support all Excel formulas: dynamic arrays, LET, LAMBDA; which Excel version; surely not CALL/REGISTER?", "items": ["c3", "c28"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O5", "type": "objection", "kind": "how", "text": "Is the formula engine custom or built on a library such as Apache POI?", "items": ["c4", "c23"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O6", "type": "objection", "kind": "quality", "text": "Formatted tables and structured references are hard to find and incomplete compared with Excel (named ranges, autocomplete, name box, column selection).", "items": ["c9", "c36"], "major": false, "inferable": false, "product_level": true, "acknowledged": true},
+ {"id": "O7", "type": "objection", "kind": "wish", "text": "Requests for European number style as default and CSV import/open.", "items": ["c11"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O8", "type": "objection", "kind": "wish", "text": "No connection to external data / databases and no refresh; useless in a corporate setting without it, unclear target market.", "items": ["c8", "c32"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O9", "type": "objection", "kind": "meta", "text": "Landing page lists features but shows no screenshots of the app.", "items": ["c8"], "major": false, "inferable": true, "product_level": false, "acknowledged": false},
+ {"id": "O10", "type": "objection", "kind": "alternative", "text": "How is this different from openpyxl plus a UI layer with agentic co-editing?", "items": ["c13"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O11", "type": "objection", "kind": "how", "text": "Can the CLI convert xlsx to PDF, and what pagination / page sizing is supported?", "items": ["c18"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O12", "type": "objection", "kind": "wish", "text": "Wants xlsx files to be git-compatible / plaintext diffable.", "items": ["c25"], "major": false, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "O13", "type": "objection", "kind": "meta", "text": "The title should say macOS rather than 'agents and humans'.", "items": ["c17"], "major": false, "inferable": true, "product_level": false, "acknowledged": false},
+ {"id": "O14", "type": "objection", "kind": "privacy", "text": "Claims local-only data yet works with Claude/Codex/Gemini; are models run locally or does data leave the machine?", "items": ["c29"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O15", "type": "objection", "kind": "how", "text": "No uninstall instructions for the curl | sh install method.", "items": ["c31"], "major": false, "inferable": false, "product_level": true, "acknowledged": false},
+ {"id": "O16", "type": "objection", "kind": "meta", "text": "Over-the-top marketing copy ('fall in love with it') feels cult-like.", "items": ["c33"], "major": false, "inferable": false, "product_level": false, "acknowledged": false},
+ {"id": "O17", "type": "objection", "kind": "wish", "text": "Will the spreadsheet be made programmable / a platform (scripted formatting etc.)?", "items": ["c20", "c37"], "major": false, "inferable": true, "product_level": true, "acknowledged": true},
+ {"id": "P1", "type": "praise", "text": "General enthusiasm: cool, impressive, polished, keen to try it.", "items": ["c4", "c19", "c21", "c46", "c50", "c56"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Welcome a modern native Excel/Numbers alternative on Mac that opens office files without Microsoft; compared to Deno/Bun vs Node.", "items": ["c7", "c11", "c24", "c26"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Local desktop/CLI tool that any agent can use keeps privacy and avoids lock-in; smart idea to build an Excel runtime.", "items": ["c30", "c45"], "major": false, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Likes the art style of the landing-page images.", "items": ["c12", "c45"], "major": false, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Many want a modern Mac Excel alternative or agent-usable runtime (c7, c11, c24, c26, c30, c50), while doubts centre on business model and missing features (c1, c8) rather than the point of the product.",
+ "alternatives": [
+  {"id": "A1", "name": "Microsoft Excel", "items": ["c7", "c24"]},
+  {"id": "A2", "name": "Apple Numbers", "items": ["c26"]},
+  {"id": "A3", "name": "openpyxl", "items": ["c13"]}
+ ],
+ "users": "Mac users who handle xlsx files and want to avoid Microsoft Office, Excel power users (including corporate/finance analysts wanting database data), and developers wanting agents or CLI scripts (PDF export, git diffs) to work on workbooks."
+}

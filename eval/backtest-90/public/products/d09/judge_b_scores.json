@@ -1,0 +1,51 @@
+{
+ "tone_real": "enthusiastic",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 0,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 0,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "rank": {
+  "Z": 1,
+  "Y": 2,
+  "X": 3
+ },
+ "why": "All three framed a niche Hopper wrapper facing a skeptical Show HN and missed the viral, enthusiastic reception plus the lab-refusal and piracy storms; Z and Y at least anticipated the MCP tool-bloat-vs-CLI critique (and Z the legality question), with comparable-thread evidence that sharpened those points, while X's prompts were reasoned but unevidenced."
+}

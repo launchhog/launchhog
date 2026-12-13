@@ -1,0 +1,51 @@
+{
+ "tone_real": "mixed",
+ "X": {
+  "first_platform": "github",
+  "first_platform_ok": true,
+  "ignite_platform": "x",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "github",
+  "first_platform_ok": true,
+  "ignite_platform": "x",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": false,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "Y": 1,
+  "X": 2,
+  "Z": 3
+ },
+ "why": "Y covered the most real themes (README tone, simple DESIGN.md alternative, Claude Design polish) with a GitHub-first route, X was close behind, and Z was solid on onboarding but thinnest on reception themes."
+}

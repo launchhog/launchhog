@@ -1,0 +1,6 @@
+{"tone_real": "warm",
+ "X": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "hn", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 3},
+ "Y": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "reddit", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 3},
+ "Z": {"first_platform": "build123d community (GitHub Discussions/Discord)", "first_platform_ok": false, "ignite_platform": "hn", "ignite_ok": false, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "rank": {"Z": 1, "Y": 2, "X": 3},
+ "why": "All three share the same core advice (examples gallery, token-cost numbers, why-not-a-bare-prompt) and all missed that it would spread on X via influencer reposts, but Z alone anticipated the 'just model it yourself' premise fight, the drawings wish and the praise for the snapshot loop, and expected a less sceptical reception, while the comments from unrelated products quoted by X and Y added little CAD-specific insight."}

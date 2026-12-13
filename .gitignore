@@ -1,0 +1,19 @@
+# main holds the skill, the READMEs and the published evaluation. The site and its data live on the
+# `site` branch, checked out here as a worktree in site/ (git worktree add site site).
+/*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/assets/
+!/.claude-plugin/
+!/skills/
+!/eval/
+/eval/*
+!/eval/backtest-90/
+/eval/backtest-90/*
+!/eval/backtest-90/public/
+
+.DS_Store
+__pycache__/
+*.pyc

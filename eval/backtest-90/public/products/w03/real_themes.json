@@ -1,0 +1,30 @@
+{"themes": [
+  {"id": "O1", "type": "objection", "kind": "how", "text": "How much control the user has over the automatic output: can they choose which moments get zoomed, adjust pacing, trim sections, or is it fully automatic", "items": ["c5", "c11", "c39", "c45"], "major": true, "inferable": true, "product_level": true},
+  {"id": "O2", "type": "objection", "kind": "how", "text": "How it decides what to cut or keep and whether it really understands what matters in a recording or is just trim + zoom; how it handles long demos", "items": ["c1", "c33"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O3", "type": "objection", "kind": "how", "text": "How visuals stay in sync when the rewritten or later-edited script/voiceover is shorter or longer than the original footage (speed change, freeze frames, re-recording by the agent?)", "items": ["c14", "c30"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O4", "type": "objection", "kind": "how", "text": "Is the voiceover a clone of the user's own voice or a generic AI voice", "items": ["c2"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O5", "type": "objection", "kind": "quality", "text": "Worry that the AI rewrite makes videos over-polished and loses the human feel", "items": ["c15"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O6", "type": "objection", "kind": "how", "text": "How is it different from other video tools", "items": ["c7"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O7", "type": "objection", "kind": "how", "text": "Does it host videos for sharing like Loom, or must the user export and host them", "items": ["c18"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O8", "type": "objection", "kind": "wish", "text": "Wants AI voiceover generated from a script for videos that have no original audio", "items": ["c6"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O9", "type": "objection", "kind": "price", "text": "Pricing and plan limits: avatar minutes (3 to 30) too steep for creators, asks for a creator tier; how many public avatars on the free plan", "items": ["c22", "c4"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O10", "type": "objection", "kind": "wish", "text": "Wants an API for programmatic video creation", "items": ["c26"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O11", "type": "objection", "kind": "platform", "text": "Too much friction to start, including installing the Chrome extension; wants a 2-3 click trial", "items": ["c31"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O12", "type": "objection", "kind": "quality", "text": "Tried it: very buggy, could not download or send videos, weak customer service", "items": ["c48"], "major": false, "inferable": false, "product_level": true},
+  {"id": "O13", "type": "objection", "kind": "wish", "text": "Wants the personal avatar to act autonomously, e.g. attend meetings on the user's behalf", "items": ["c46"], "major": false, "inferable": true, "product_level": true},
+  {"id": "P1", "type": "praise", "text": "Hits a real pain: re-recording demos many times, painful editing, sounding natural on camera; turning rough recordings into something shareable", "items": ["c13", "c21", "c25", "c32", "c39", "c45", "c49"], "major": true, "inferable": true},
+  {"id": "P2", "type": "praise", "text": "People who tried it got a polished video within minutes and found it intuitive even without video-editing experience", "items": ["c6", "c40", "c41"], "major": true, "inferable": true},
+  {"id": "P3", "type": "praise", "text": "Eager to try it for their own launch demos, startup presentations and tutorials", "items": ["c11", "c19", "c34", "c35", "c36", "c49"], "major": true, "inferable": true},
+  {"id": "P4", "type": "praise", "text": "Seen as a Loom replacement / one of the most interesting AI video creation apps", "items": ["c8", "c17"], "major": false, "inferable": true},
+  {"id": "P5", "type": "praise", "text": "Homepage without/with demo and launch assets are convincing", "items": ["c12", "c20"], "major": false, "inferable": true},
+  {"id": "P6", "type": "praise", "text": "Brand kit avoids generic-looking AI videos, useful for client demos", "items": ["c4"], "major": false, "inferable": true},
+  {"id": "P7", "type": "praise", "text": "Framing around sharing rather than recording, fitting the user's existing workflow", "items": ["c47", "c10"], "major": false, "inferable": true}
+ ],
+ "need_real": "strong",
+ "need_why": "Many say they have the demo re-recording and editing pain or want to use it for their own demos (c13, c21, c25, c32, c39, c40, c45, c49), and nobody questions the point beyond a joke (c24) and one bad-experience report (c48).",
+ "alternatives": [
+  {"id": "A1", "name": "Loom", "items": ["c8", "c17", "c18"]},
+  {"id": "A2", "name": "Google Vids", "items": ["c17"]}
+ ],
+ "users": "Founders and indie makers who need product demo and launch videos, plus people making short feature tutorials, startup presentations and client demos; mostly non-editors who want to skip re-recording and editing."
+}

@@ -1,0 +1,1089 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O10"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "O9"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O4"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P5"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Reword one-liner: dated before 1931, some leakage",
+    "theme": "O4"
+   },
+   {
+    "ref": "O1",
+    "text": "Publish leakage probe number for base and chat",
+    "theme": "O4"
+   },
+   {
+    "ref": "O1",
+    "text": "Explain main leak routes",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Ship Claude-free base few-shot chat path",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Report anachronism rate base vs chat",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Show a feed with human prompts",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "State Anthropic support in first comment",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Move invention test to future work",
+    "theme": "O5"
+   },
+   {
+    "ref": "O3",
+    "text": "Pre-register invention protocol",
+    "theme": "O5"
+   },
+   {
+    "ref": "O3",
+    "text": "Keep GR question out of title/first comment",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "Upload GGUF and MLX builds, tested",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "Hardware table in README",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "Make chat link prominent, state rate limits",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Say whether HF login needed",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Comparison table vs other vintage models",
+    "theme": "O10"
+   },
+   {
+    "ref": "O5",
+    "text": "Side-by-side vs modern model role-playing 1930",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Soften 'understanding inverse functions'",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "HumanEval absolute numbers with in-context examples",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "Second judge or human spot-check of instruction score",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Lead with forecasting probe",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Offensive-output note on chat link",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Decide and state chat filtering",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Review recent live feed output",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "State what is released and why",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "GGUF/MLX builds tested, hardware table",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "Claude-free path and anachronism rate",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Leakage probe numbers; publish classifier/doc IDs",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "Rewrite one-liner re clean cutoff",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "Invention test to future work",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "Soften inverse functions; show in-context examples",
+    "theme": "O5"
+   },
+   {
+    "ref": "K7",
+    "text": "Offensive note on chat link; rate limits, logging",
+    "theme": "O1"
+   },
+   {
+    "ref": "K8",
+    "text": "Comparison table vs other vintage LMs; credit coiner",
+    "theme": "O10"
+   },
+   {
+    "ref": "K9",
+    "text": "Disclose Anthropic funding in first comment",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Fresh-machine quickstart and link check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Name collision check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Write post and replies yourselves",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "8/4-bit GGUF and MLX with VRAM table",
+    "theme": "O9"
+   },
+   {
+    "ref": "G2",
+    "text": "Anachronism rate, base template, release synthetic data",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "Publish classifier, leakage probe, doc IDs",
+    "theme": "O4"
+   },
+   {
+    "ref": "G4",
+    "text": "Chat link as hero, limits, logging, sample prompts",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Lead with forecasting; label invention/coding exploratory",
+    "theme": "O5"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O9"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O4"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O5"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O5"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O10"
+   },
+   {
+    "n": 7,
+    "match": "O5"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O4"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 22,
+    "match": "O6"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P6"
+   },
+   {
+    "n": 7,
+    "match": "P5"
+   },
+   {
+    "n": 8,
+    "match": "P5"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Cut invention section or pre-register protocol",
+    "theme": "O5"
+   },
+   {
+    "ref": "O1",
+    "text": "State non-trivial part of forecasting curve",
+    "theme": "none"
+   },
+   {
+    "ref": "O1",
+    "text": "Say 'no result here' on first screen",
+    "theme": "O5"
+   },
+   {
+    "ref": "O2",
+    "text": "Leakage section with a number",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Explain classifier and date assignment",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Show forecasting survives removing leaked decades",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "Base vs chat side by side",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Anachronism check of chat style",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Put period post-training sources up front",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "State whether historians reviewed outputs",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "GGUF/MLX quantizations day one",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "Chat link works without GPU, survives HN",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "State download size and time to first token",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Live-feed offensive output policy",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "Corpus composition breakdown by source/country",
+    "theme": "O8"
+   },
+   {
+    "ref": "O6",
+    "text": "Three-line comparison with other projects",
+    "theme": "O10"
+   },
+   {
+    "ref": "O6",
+    "text": "Sentence on time-cut vs role-play",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Soften cipher wording",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "Report pass@1 next to pass@100",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "Human-rated sample for instruction score",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Lead with similar core language/numeracy",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Authors write post; funding in first comment; named author in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Quantized chat model tested in llama.cpp/LM Studio/Ollama",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "Load-test chat link; state logging",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Live-feed offensive output policy",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Leakage section with number",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "Base-vs-chat side-by-side",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "Invention test cut or pre-registered",
+    "theme": "O5"
+   },
+   {
+    "ref": "K7",
+    "text": "pass@1; reword cipher example",
+    "theme": "O5"
+   },
+   {
+    "ref": "K8",
+    "text": "Comparison with other vintage projects",
+    "theme": "O10"
+   },
+   {
+    "ref": "K9",
+    "text": "Corpus composition table; release statement",
+    "theme": "O8"
+   },
+   {
+    "ref": "K10",
+    "text": "Funding in first comment; authors write replies",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Check 'this summer' wording",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Credit 'vintage LM' coiner",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "Clean-machine quickstart test",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O5"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P5"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Publish leakage benchmark vs twin",
+    "theme": "O4"
+   },
+   {
+    "ref": "O1",
+    "text": "State suspected leak sources",
+    "theme": "O4"
+   },
+   {
+    "ref": "O1",
+    "text": "'Not leak-free' sentence on first screen and HN comment",
+    "theme": "O4"
+   },
+   {
+    "ref": "O1",
+    "text": "Reword 'trained only on' claim",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Base completions next to chat output",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Modernism measure per post-training stage",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Explain why Claude was used",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "State Anthropic's role",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Official 4/8-bit and GGUF with tested command",
+    "theme": "O9"
+   },
+   {
+    "ref": "O3",
+    "text": "Chat link survives HN spike",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "State time to first result",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Role-play vs Bygone 1960 contrast example",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Reword inverse-function claim",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "Report pass@1",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "Show near-copies of in-context examples",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "Twin curve and style control on forecasting",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Reading of the plateau",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "State whether post-training targeted values",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Moderate live feed, kill switch, watcher",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Content warning next to chat link",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "Name coiner, define vintage, list compared projects",
+    "theme": "none"
+   },
+   {
+    "ref": "O9",
+    "text": "Data-handling paragraph for chat/feed",
+    "theme": "none"
+   },
+   {
+    "ref": "O10",
+    "text": "Update roadmap date",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Leakage audit published; headline matches",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Base vs chat examples; Claude role sentence",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Funder role stated",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "Official quantized weights and command",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "Load-test chat, queue message, content warning",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "State chat/feed logging and hosting",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Monitor live feed, kill switch",
+    "theme": "O1"
+   },
+   {
+    "ref": "K8",
+    "text": "State whether post-training targeted values",
+    "theme": "O1"
+   },
+   {
+    "ref": "K9",
+    "text": "Soften inverse functions; pass@1",
+    "theme": "O5"
+   },
+   {
+    "ref": "K10",
+    "text": "Forecasting twin curve and style control",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Define vintage, list compared, credit coiner",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Update 'this summer'",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "State HF login and time to first result",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "Credit all upstream projects",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "End-to-end quickstart incl. quantized path",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "Curated gallery of conversations",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Leakage audit and reworded headline",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "Base model as hero; quantify modern drift",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "Quantized/GGUF releases and Ollama line",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "Data-handling paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Soften claims, twin curve, null baseline",
+    "theme": "O5"
+   },
+   {
+    "ref": "G6",
+    "text": "Fix roadmap date",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O5"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three converge on the same core (leakage, racism, GGUF/VRAM, coding/invention overclaim, English-only), so they are close; Y edges ahead by also catching the unfiltered-safety angle and the bias-as-window and Python-learning praise. All missed the biggest real threads: confident hallucinations and factual errors in use, the '13B/260B is too small to conclude anything' objection, and that the viral fuel was entertaining period predictions, while the heavily predicted 'Claude in a costume' concern barely surfaced."
+}

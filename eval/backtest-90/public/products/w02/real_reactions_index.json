@@ -1,0 +1,408 @@
+{
+ "c1": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 327.0,
+  "source_id": "x2120549559604527205",
+  "url": "https://x.com/Ambani_Wessley/status/2120549559604527205"
+ },
+ "c2": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 292.0,
+  "source_id": "x2120536511380951511",
+  "url": "https://x.com/manishkumar_dev/status/2120536511380951511"
+ },
+ "c3": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 212.0,
+  "source_id": "x2120533568212312185",
+  "url": "https://x.com/ThatsEFM/status/2120533568212312185"
+ },
+ "c4": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 208.0,
+  "source_id": "x2120542109631463913",
+  "url": "https://x.com/sufyanmaan/status/2120542109631463913"
+ },
+ "c5": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 205.0,
+  "source_id": "x2120535911800906028",
+  "url": "https://x.com/DocumentingAGI/status/2120535911800906028"
+ },
+ "c6": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 197.0,
+  "source_id": "x2120561175687745994",
+  "url": "https://x.com/heyshrutimishra/status/2120561175687745994"
+ },
+ "c7": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 191.0,
+  "source_id": "x2120532579720073705",
+  "url": "https://x.com/thetripathi58/status/2120532579720073705"
+ },
+ "c8": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 174.0,
+  "source_id": "x2120533367821414791",
+  "url": "https://x.com/RAVIKUMARSAHU78/status/2120533367821414791"
+ },
+ "c9": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 159.0,
+  "source_id": "x2120531222757851191",
+  "url": "https://x.com/Parul_Gautam7/status/2120531222757851191"
+ },
+ "c10": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 157.0,
+  "source_id": "x2120540798722965821",
+  "url": "https://x.com/Krishnasagrawal/status/2120540798722965821"
+ },
+ "c11": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 146.0,
+  "source_id": "x2120540647765819405",
+  "url": "https://x.com/BharukaShraddha/status/2120540647765819405"
+ },
+ "c12": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 141.0,
+  "source_id": "x2120567530989510805",
+  "url": "https://x.com/atulkumarzz/status/2120567530989510805"
+ },
+ "c13": {
+  "platform": "x",
+  "date": "2026-12-01",
+  "engagement": 140.0,
+  "source_id": "x2127707860444271058",
+  "url": "https://x.com/MB_Hogan/status/2127707860444271058"
+ },
+ "c14": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 133.0,
+  "source_id": "x2120536594847605032",
+  "url": "https://x.com/mhdfaran/status/2120536594847605032"
+ },
+ "c15": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 130.0,
+  "source_id": "x2120543029501309074",
+  "url": "https://x.com/techwithakansha/status/2120543029501309074"
+ },
+ "c16": {
+  "platform": "x",
+  "date": "2026-11-11",
+  "engagement": 119.0,
+  "source_id": "x2120531237198774717",
+  "url": "https://x.com/VermaAakash3/status/2120531237198774717"
+ },
+ "c17": {
+  "platform": "x",
+  "date": "2026-10-31",
+  "engagement": 115.0,
+  "source_id": "x2116559612954505352",
+  "url": "https://x.com/AlphaOwlTrading/status/2116559612954505352"
+ },
+ "c18": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 12.0,
+  "source_id": "ph5329048",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c19": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 11.0,
+  "source_id": "ph5328906",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c20": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 11.0,
+  "source_id": "ph5328991",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c21": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 11.0,
+  "source_id": "ph5328817",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c22": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 10.0,
+  "source_id": "ph5328795",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c23": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 10.0,
+  "source_id": "ph5329412",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c24": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 10.0,
+  "source_id": "ph5329501",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c25": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5329520",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c26": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5329287",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c27": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5329539",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c28": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5329439",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c29": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5328826",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c30": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5329475",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c31": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 9.0,
+  "source_id": "ph5328793",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c32": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 8.0,
+  "source_id": "ph5330289",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c33": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 7.0,
+  "source_id": "ph5328850",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c34": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 7.0,
+  "source_id": "ph5331115",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c35": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 7.0,
+  "source_id": "ph5330137",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c36": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 6.0,
+  "source_id": "ph5330590",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c37": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 6.0,
+  "source_id": "ph5328960",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c38": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 6.0,
+  "source_id": "ph5329444",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c39": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 5.0,
+  "source_id": "ph5331103",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c40": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 5.0,
+  "source_id": "ph5331453",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c41": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 5.0,
+  "source_id": "ph5329885",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c42": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 5.0,
+  "source_id": "ph5329328",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c43": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5331519",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c44": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5330209",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c45": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5331701",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c46": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5331657",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c47": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 4.0,
+  "source_id": "ph5330073",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c48": {
+  "platform": "reddit",
+  "date": "2026-12-03",
+  "engagement": 3.0,
+  "source_id": "rp1ybzbo9",
+  "url": "https://www.reddit.com/comments/1ybzbo9/"
+ },
+ "c49": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 3.0,
+  "source_id": "ph5331917",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c50": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 3.0,
+  "source_id": "ph5331670",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c51": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 2.0,
+  "source_id": "ph5332171",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c52": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 2.0,
+  "source_id": "ph5331836",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c53": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 2.0,
+  "source_id": "ph5332537",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c54": {
+  "platform": "ph",
+  "date": "2026-05-01",
+  "engagement": 2.0,
+  "source_id": "ph5335056",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c55": {
+  "platform": "ph",
+  "date": "2026-04-30",
+  "engagement": 1.0,
+  "source_id": "ph5332866",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c56": {
+  "platform": "ph",
+  "date": "2026-04-29",
+  "engagement": 0,
+  "source_id": "ph5329431",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c57": {
+  "platform": "ph",
+  "date": "2026-05-11",
+  "engagement": 0,
+  "source_id": "ph5355511",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ },
+ "c58": {
+  "platform": "ph",
+  "date": "2026-05-07",
+  "engagement": 0,
+  "source_id": "ph5348160",
+  "url": "https://www.producthunt.com/products/plurai/launches/plurai"
+ }
+}

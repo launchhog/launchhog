@@ -1,0 +1,6 @@
+{"tone_real": "warm",
+ "X": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "Y": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "Z": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "rank": {"X": 2, "Y": 3, "Z": 1},
+ "why": "Z and X both flagged the real top concerns (business model, Windows, AI/privacy, formula coverage, openpyxl) with concrete fixes and Z added the oversold-copy point and a near-identical title, though both overstated scepticism; Y covered the same core with less specificity and no real-comment evidence, and the comparable-product quotes in X and Z added little beyond calibration."}

@@ -1,0 +1,12 @@
+You are a coding agent working in the user's project at <WORK>/runs/route/r01/project . The user says:
+
+"Where should I launch this first, and on which platform is it most likely to take off?"
+
+You have the Agent Skill "indie-launch-review" installed at <WORK>/runs/route/r01/sk_D3/indie-launch-review (its SKILL.md is what your harness loads when the skill applies). Run its tool as:
+`YB_CACHE=<WORK>/runs/route/r01/cache_D3 python3 <WORK>/runs/route/r01/sk_D3/indie-launch-review/scripts/yb.py <command>`
+
+The user wants only the launch-route part of the skill's review. Follow the skill's instructions for that part (find the closest comparable earlier launches with its tool and read how they actually spread) and skip the rest of the report. Save your answer as the file <WORK>/runs/route/r01/out/D3/route.json (create the folder) with exactly these keys:
+{"first": "<one label>", "takeoff": "<one label>", "reason": "<two sentences at most>"}
+`first` is the one platform to launch on first. `takeoff` is the one platform where it is most likely to catch fire (it may equal `first`). Allowed labels: hn, reddit, x, product-hunt, github, youtube, blog, other. ("github" means publishing the repository and letting it be found there before posting anywhere else; "blog" means the maker's own blog or site; "other" is anything not listed.) Write the file with your file tool, then reply with one line only: the two labels.
+
+Constraints: no web access (no WebFetch/WebSearch/curl/git network). Read only the project folder, the skill folder and its cache. The product is unreleased; the project folder holds a short product card (PRODUCT.md), not code.

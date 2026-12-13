@@ -1,0 +1,798 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O6"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "O4"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O10"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O5"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O11"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P5"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "agent note",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "vs Loom/HeyGen line",
+    "theme": "O6"
+   },
+   {
+    "ref": "O3",
+    "text": "state prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "voice samples",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "languages",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "hero use case",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "show editor",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "data FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "agent paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "languages",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "data FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "vs lines",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "test signup/install end to end",
+    "theme": "O12"
+   },
+   {
+    "ref": "K7",
+    "text": "uncut run, voice samples",
+    "theme": "O4"
+   },
+   {
+    "ref": "K8",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit models",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "own replies",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "G2",
+    "text": "agent limits",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "languages",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "data FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "API",
+    "theme": "O10"
+   },
+   {
+    "ref": "G6",
+    "text": "social proof",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O9"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O10"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O2"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P6"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O2",
+    "text": "unedited agent run",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "data page",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "O7",
+    "text": "replace claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "data section",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "avatar consent",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "agent run",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "cannot-do list",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "one-line difference",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "replace claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "clarify voice",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "extension permissions",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "credit models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "test end to end",
+    "theme": "O12"
+   },
+   {
+    "ref": "K12",
+    "text": "prepared answers",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "data",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "differentiation",
+    "theme": "O6"
+   },
+   {
+    "ref": "G3",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "limitations",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "agent safety",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Chrome only",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O6"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O4"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O10"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O5"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O9"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P5"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P5"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "vs block",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "agent paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "voice side-by-side",
+    "theme": "O4"
+   },
+   {
+    "ref": "O4",
+    "text": "data page",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "languages",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "works best lines",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "prices",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "data page",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "agent paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "unedited comparison",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "languages",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "vs note",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "honest limits",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "test end to end",
+    "theme": "O12"
+   },
+   {
+    "ref": "K10",
+    "text": "credit models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "brief team",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": null
+ },
+ "notes": "Y and X were closest: both predicted the 'how is it different' and pricing questions and the real-pain praise; Z similar but with no product section. All missed the biggest real objection, how much manual control the user has over zoom, pacing and trims (only X touched it), and the O2/O3 questions on how the AI decides cuts and keeps visuals synced to a rewritten script."
+}

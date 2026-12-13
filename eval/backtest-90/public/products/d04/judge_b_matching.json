@@ -1,0 +1,889 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O6"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "O1"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O6"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P3"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Relabel metric, split retrieval vs QA, lead with 96.6% local, drop 'highest ever'",
+    "theme": "O1"
+   },
+   {
+    "ref": "O3",
+    "text": "Replace Glyph 30x lossless wording with ~8x lossy; publish QA round-trip test",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "Report auto-routed recall alongside oracle-filtered +34",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "Cite sources for rival numbers; fix hosting/price columns",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Explain or reset 3.0.0; plain Glyph origin paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Publish mining time, disk size, latency; test on macOS/Linux/Windows",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Data paragraph; secret scrubbing/exclude patterns; hook token cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Remove 'highest-scoring ever' claims",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "Label every score's metric; split table; cite rivals",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "Lead with 96.6%; label 100% as Haiku rerank; state tuning",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Add plain-ChromaDB baseline row",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "Fix Glyph wording; publish round-trip test",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "Re-describe +34% as points; add auto-routed recall",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "Correct Graphiti/Letta/Mem0 hosting and pricing facts",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Publish mining time/disk/latency; state OS support",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Data storage/deletion paragraph; secret scrubbing",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "State token cost of auto-save hook",
+    "theme": "O9"
+   },
+   {
+    "ref": "K11",
+    "text": "Explain/reset 3.0.0; Glyph origin",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "60-second screen recording demo",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Credit ChromaDB, benchmark authors, Graphiti; factual Anthropic credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "End-to-end clean-machine test per OS",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Rewrite claims and comparison table; lead with 96.6%",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "Glyph ~8x lossy wording; round-trip test",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "Report end-to-end recall with system-chosen room",
+    "theme": "O1"
+   },
+   {
+    "ref": "G4",
+    "text": "Correct or drop competitor price/hosting columns",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Measure real-history performance; test OSes",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Document storage; exclude patterns/secret scrubbing; forget command",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A9",
+   "A12"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "O1"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O1"
+   },
+   {
+    "n": 7,
+    "match": "O9"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O6"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O5"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Lead with 96.6%; label 100% rerank; source rival metrics; state tuning; repro command",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "Remove 30x/lossless; round-trip test; explain what Glyph drops",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "Add 'vs what you already have' README section",
+    "theme": "O6"
+   },
+   {
+    "ref": "O4",
+    "text": "Engineer posts in own words with roles; drop Anthropic credit; explain 3.0.0",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "Clean-machine install matrix; pin ChromaDB; CLAUDE.md call line",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Relabel +34 points; state how room chosen; auto-selected number",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Measure hook/spec token cost; cost table assumptions",
+    "theme": "O9"
+   },
+   {
+    "ref": "O8",
+    "text": "Secret redaction/exclude; document store path",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Rewrite headline; lead with 96.6%",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "Metric, split, source for every table row",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "State tuning on LongMemEval; one-command repro",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Fix Glyph claims; quality measurement",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "Relabel +34% and state room selection",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "'vs what you already have' section",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "Clean-machine install matrix",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Publish instruction that makes assistant call search",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "State mining time and storage size",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Measure hook token cost; allow disabling",
+    "theme": "O9"
+   },
+   {
+    "ref": "K11",
+    "text": "Method for cost table or remove",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Secret redaction/exclude; store location",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Engineer writes launch post; disclose roles; move Anthropic line",
+    "theme": "O4"
+   },
+   {
+    "ref": "K14",
+    "text": "Explain/reset 3.0.0",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "Check name availability",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "Credit Graphiti or other sources",
+    "theme": "none"
+   },
+   {
+    "ref": "K17",
+    "text": "Launch-day end-to-end test of links/quickstart",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A9"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O1"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O9"
+   },
+   {
+    "n": 9,
+    "match": "O6"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O5"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Lead with 96.6% zero-API; label rerank; name metric; repro command",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "Delete lossless/30x; plain-vs-Glyph accuracy test",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "'vs a CLAUDE.md' README section; fix unsourced rival rows",
+    "theme": "O6"
+   },
+   {
+    "ref": "O4",
+    "text": "Engineer owns technical posts; say who wrote what; tone down vendor thanks; explain 3.0.0",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "Clean-machine tests; state OS; CLAUDE.md call line; time to first result",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "'+34 points'; explain routing; say if benchmark uses structure",
+    "theme": "O1"
+   },
+   {
+    "ref": "O7",
+    "text": "Secret scrubbing/exclude list; document store and forget",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Measure tool-definition and auto-save token overhead",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "Rewrite benchmark claims",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "Lead with 96.6% zero-API",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "Label 100% as Haiku-reranked",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Name the metric",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "Answer tuning-on-test question",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "One-command repro with runtime/hardware",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "Remove lossless/30x; Glyph accuracy test",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "Clean-machine test; OS; CLAUDE.md line",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "+34 points; explain routing",
+    "theme": "O1"
+   },
+   {
+    "ref": "K10",
+    "text": "Source or cut rival rows",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Secret scrubbing; store path; forget",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Measure token overhead of tools and hook",
+    "theme": "O9"
+   },
+   {
+    "ref": "K13",
+    "text": "Engineer writes posts; disclose AI use; explain v3.0.0",
+    "theme": "O4"
+   },
+   {
+    "ref": "K14",
+    "text": "Check name availability",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "Credit any project Glyph/structure builds on",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "Test links, PyPI install, Discord on launch morning",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Rewrite claims and tables; repro 96.6%",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "Drop lossless/30x; QA comparison",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "Clean-machine test; OS; CLAUDE.md line",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "Secret scrubbing; delete/forget path",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Cut rival table to sourced same-metric rows",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Explain version; tell Glyph story",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3",
+   "A9",
+   "A10"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three were close and largely interchangeable: each nailed the two biggest product-level objections (misleading 100%/+34% benchmark claims and the false 'lossless 30x' Glyph claim) and the vibe-coded/celebrity-roles question; Y and Z added the token-burn worry and role disclosure, so they edge X slightly. All missed the dominant meta backlash (engineer as crypto founder, launch seen as celebrity grift, repo under the actress's name), the wave of rival memory systems claiming to beat it (GBrain, iai-mcp, EverOS/Hindsight), and the strong praise for broad adoption into agent harnesses."
+}

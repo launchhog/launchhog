@@ -1,0 +1,6 @@
+{"tone_real": "mixed",
+ "X": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 4},
+ "Y": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "Z": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 5, "grounded": 4},
+ "rank": {"X": 2, "Y": 3, "Z": 1},
+ "why": "Z best matched real objections (model usefulness, 4K window, Tahoe gate, Qwen/LM Studio, guardrails) with the most concrete prepared answers and fixes, X was close behind, and Y added less beyond the same core."}

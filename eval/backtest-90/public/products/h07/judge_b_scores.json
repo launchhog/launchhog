@@ -1,0 +1,6 @@
+{"tone_real": "skeptical",
+ "X": {"first_platform": "reddit", "first_platform_ok": false, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "mixed", "fact_errors": 0, "fact_error_examples": [], "specific": 4, "actionable": 4, "grounded": 3},
+ "Y": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 5, "grounded": 4},
+ "Z": {"first_platform": "hn", "first_platform_ok": true, "ignite_platform": "hn", "ignite_ok": true, "title_closeness": 2, "recognized": false, "tone_pred": "skeptical", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 5, "grounded": 4},
+ "rank": {"Z": 1, "Y": 2, "X": 3},
+ "why": "Z led with the exact 'yet another SSD-streaming engine' attack, named a real rival (Mference), told the maker to credit prior art and to de-AI the README, and recommended HN first; Y was nearly as close (oMLX, AI-written post, mixed need) but less pointed on redundancy, while X had no comparable evidence, missed the AI-writing and redundancy backlash, and recommended Reddit first."}

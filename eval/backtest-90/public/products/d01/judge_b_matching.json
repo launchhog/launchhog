@@ -1,0 +1,832 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O3"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O11"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "O5"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O12"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O1"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "O10"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O8"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P5"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "P2"
+   },
+   {
+    "n": 8,
+    "match": "P3"
+   },
+   {
+    "n": 9,
+    "match": "P4"
+   },
+   {
+    "n": 10,
+    "match": "P3"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Rewrite hero examples around what a 3B model does well; show unedited outputs incl. failures",
+    "theme": "O3"
+   },
+   {
+    "ref": "O2",
+    "text": "Count tokens and fail fast on overflow; chunk/map-reduce mode; state ~3,000 words near install",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "Add Hearthline vs Ollama/LM Studio table",
+    "theme": "O11"
+   },
+   {
+    "ref": "O4",
+    "text": "Requirements in title and above install; exit 5 names exact cause",
+    "theme": "O2"
+   },
+   {
+    "ref": "O5",
+    "text": "Exit 3 says Apple guardrail and suggests --permissive; document tripping prompts",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "Credit or claim the earlier cmd tool",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Lead demo gallery with language tasks; dry-run default for cmd -x",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Change default port away from 11434 or detect Ollama",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Exits 3/4/5 print cause and fix",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "Token count before call, clear overflow message, chunked mode",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "Replace diff-review and drop-in hero claims with examples that fit 4k",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "Requirements line in title, site and brew info",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "Retire or qualify 'Two commands. Ten seconds.'",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Credit or claim earlier cmd tool",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Publish vs Ollama/LM Studio table with measured numbers",
+    "theme": "O11"
+   },
+   {
+    "ref": "K9",
+    "text": "Test OpenAI SDKs end to end; list which send stop",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Fix GUI screenshots/link while coming soon",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Check name and formula name are free",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Test Homebrew, make install, quickstart, demos on clean Mac",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A6"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "O11"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O7"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O5"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O10"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P4"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Swap hero examples for tasks that fit; overflow message with counts; --truncate; size note by install",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "Exit 5 names failing condition; requirements line above install",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "Reword drop-in claim; tested client matrix; ignore harmless params like stop",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Change default port or detect busy port",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Reword 'locked behind Siri' and 'nothing leaves. Ever.'",
+    "theme": "O7"
+   },
+   {
+    "ref": "O7",
+    "text": "Flag destructive commands in cmd -x; keep -x off in snippet",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Replace lead examples with tasks that fit 4k",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Overflow prints token count, limit, suggestion; --truncate",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "Size note and requirements line beside install",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "Change default port from 11434",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "Exit 5 names failing condition and fix",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "Reword drop-in and publish client list",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Reword Siri and 'nothing leaves' claims",
+    "theme": "O7"
+   },
+   {
+    "ref": "K8",
+    "text": "Harden cmd -x",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Link 50 unedited examples incl. weak ones from top",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "Label or remove GUI screenshots",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "State bottle vs source build, signing; verify ten seconds",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Credit Hummingbird and FoundationModels",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "End-to-end test on clean macOS 26 Mac and one with Apple Intelligence off",
+    "theme": "O2"
+   },
+   {
+    "ref": "G1",
+    "text": "Lead with tasks that fit; size check/auto-truncate on -f; 'best for short inputs'",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "Rename to OpenAI-compatible chat endpoint; works-with list",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "Different default port; busy-port message",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "hearthline doctor / richer exit-5; 'will this work on my Mac' line",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "Link 50 examples incl. bad ones; tone down 'sets it free'",
+    "theme": "O3"
+   },
+   {
+    "ref": "G6",
+    "text": "Show full command, default no-exec, warn on destructive patterns",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A8"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "O3"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O3"
+   },
+   {
+    "n": 2,
+    "match": "O11"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O1"
+   },
+   {
+    "n": 9,
+    "match": "O12"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O11"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O3"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P4"
+   },
+   {
+    "n": 8,
+    "match": "P2"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Model facts and good-at/bad-at list at top; easy-to-find examples incl. failures; lead with small jobs",
+    "theme": "O3"
+   },
+   {
+    "ref": "O2",
+    "text": "Hearthline vs Ollama/LM Studio section; side-by-side vs same-size Qwen",
+    "theme": "O11"
+   },
+   {
+    "ref": "O3",
+    "text": "Exit 5 names condition; requirements first line and brew caveats; test with AI never enabled",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "Reword drop-in claim; compatibility table under it",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Credit earlier wrappers; list other wrappers",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Drop 'Apple locked it', say Swift-only API",
+    "theme": "O7"
+   },
+   {
+    "ref": "O6",
+    "text": "Exit 3 hints --permissive; mention in quick start",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "Change default port or detect conflict",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Keep cmd -x confirmation mandatory; loud warning on --footgun / non-loopback without token",
+    "theme": "O1"
+   },
+   {
+    "ref": "K1",
+    "text": "README/site top: model size, 4K window, requirements, good at/bad at",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "Overflow prints tokens vs limit; reconsider git diff lead example",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "Change default port or detect Ollama conflict",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "Exit 5 names failing requirement; test with AI never enabled",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "Exit 3 suggests --permissive",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "Reword drop-in; compatibility table",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Credit prior project; drop 'Apple locked it behind Siri'",
+    "theme": "O7"
+   },
+   {
+    "ref": "K8",
+    "text": "Fix 'Two commands. Ten seconds.'",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Replace placeholders; test tap, make install, links on clean Mac",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Remove or label GUI screenshots",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Include failures in 50-examples doc, link from first screen",
+    "theme": "O3"
+   },
+   {
+    "ref": "K12",
+    "text": "Measure tokens/sec on one or two Macs",
+    "theme": "O11"
+   },
+   {
+    "ref": "G1",
+    "text": "State model size, window, five good jobs; short first example; publish failures",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "Overflow prints tokens vs limit; --truncate / chunked summarise",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "Different default port or busy-port message",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "Exit 5 names failing condition and fix",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "Accept stop; reword claim; compatibility table",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Credit prior work or state differences",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A8"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O3"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Z was closest to reality, hitting model quality, 4K context, Tahoe gating, guardrails, Ollama/Qwen comparison, use-case doubts and the Siri claim, with Y and X close behind. All three missed the biggest security thread (random webpages driving the localhost server via CORS/CSRF), the backlash against the LLM-written SaaS-style landing page, the self-hosted Homebrew tap, the closed-model trust debate, and demand for using it as a token-saving sub-agent; all also overweighted the Ollama port collision and drop-in OpenAI claims, which nobody raised."
+}

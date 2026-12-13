@@ -1,0 +1,51 @@
+{
+ "tone_real": "mixed",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 0,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 0,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 0,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "X": 2,
+  "Y": 1,
+  "Z": 3
+ },
+ "why": "All three predicted a Hopper-wrapper HN thread and missed the real REA story (lab refusals, misuse, hype); Y was marginally best for its tool-bloat, proof and local-model coverage with concrete fixes, while Z lacked comparable evidence."
+}

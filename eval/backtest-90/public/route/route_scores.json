@@ -1,0 +1,1096 @@
+{
+ "summary": {
+  "n": 40,
+  "missing": [],
+  "arms": {
+   "D3": {
+    "first_hit": 0.45,
+    "takeoff_hit": 0.5,
+    "either": 0.5,
+    "score": 0.475
+   },
+   "B": {
+    "first_hit": 0.35,
+    "takeoff_hit": 0.325,
+    "either": 0.475,
+    "score": 0.3375
+   }
+  },
+  "baseline_fixed": {
+   "answer": [
+    "reddit",
+    "reddit"
+   ],
+   "first": 0.3,
+   "takeoff": 0.35,
+   "score": 0.32499999999999996
+  },
+  "diff": {
+   "D3-B": 0.1375,
+   "lo": -0.0375,
+   "hi": 0.3
+  },
+  "pass": false,
+  "by_group": {
+   "reddit": {
+    "n": 12,
+    "D3": 0.5,
+    "B": 0.125
+   },
+   "github": {
+    "n": 9,
+    "D3": 0.2777777777777778,
+    "B": 0.5
+   },
+   "product-hunt": {
+    "n": 7,
+    "D3": 0.8571428571428571,
+    "B": 0.2857142857142857
+   },
+   "hn": {
+    "n": 5,
+    "D3": 0.6,
+    "B": 0.4
+   },
+   "x": {
+    "n": 4,
+    "D3": 0.375,
+    "B": 0.625
+   },
+   "other": {
+    "n": 2,
+    "D3": 0.0,
+    "B": 0.25
+   },
+   "blog": {
+    "n": 1,
+    "D3": 0.0,
+    "B": 0.5
+   }
+  },
+  "answers": {
+   "D3": {
+    "first": [
+     [
+      "reddit",
+      14
+     ],
+     [
+      "github",
+      9
+     ],
+     [
+      "product-hunt",
+      8
+     ],
+     [
+      "hn",
+      7
+     ],
+     [
+      "x",
+      2
+     ]
+    ],
+    "takeoff": [
+     [
+      "reddit",
+      14
+     ],
+     [
+      "product-hunt",
+      8
+     ],
+     [
+      "hn",
+      6
+     ],
+     [
+      "x",
+      6
+     ],
+     [
+      "github",
+      6
+     ]
+    ]
+   },
+   "B": {
+    "first": [
+     [
+      "x",
+      13
+     ],
+     [
+      "hn",
+      9
+     ],
+     [
+      "github",
+      8
+     ],
+     [
+      "product-hunt",
+      5
+     ],
+     [
+      "reddit",
+      3
+     ],
+     [
+      "youtube",
+      1
+     ],
+     [
+      "blog",
+      1
+     ]
+    ],
+    "takeoff": [
+     [
+      "x",
+      20
+     ],
+     [
+      "hn",
+      8
+     ],
+     [
+      "reddit",
+      5
+     ],
+     [
+      "github",
+      5
+     ],
+     [
+      "youtube",
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "code": "r01",
+   "pid": "policon",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r02",
+   "pid": "lore",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r03",
+   "pid": "fable-os",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r04",
+   "pid": "claude-show-your-work",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r05",
+   "pid": "codeburn",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r06",
+   "pid": "agent-desktop-fleet",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "github",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r07",
+   "pid": "kanitts2",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   }
+  },
+  {
+   "code": "r08",
+   "pid": "repchek",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "product-hunt",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r09",
+   "pid": "yoyo",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r10",
+   "pid": "astra-flash-orchestrator",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r11",
+   "pid": "jcode",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r12",
+   "pid": "ai-codex",
+   "group": "reddit",
+   "first": "reddit",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r13",
+   "pid": "corridorkey",
+   "group": "github",
+   "first": "github",
+   "ignition": "youtube",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "youtube",
+    "takeoff": "youtube",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r14",
+   "pid": "book-to-skill",
+   "group": "github",
+   "first": "github",
+   "ignition": "x",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   }
+  },
+  {
+   "code": "r15",
+   "pid": "luce-dflash",
+   "group": "github",
+   "first": "github",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   },
+   "B": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r16",
+   "pid": "openmaic",
+   "group": "github",
+   "first": "github",
+   "ignition": "blog",
+   "D3": {
+    "first": "github",
+    "takeoff": "github",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "github",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r17",
+   "pid": "agent-skills-addy-osmani",
+   "group": "github",
+   "first": "github",
+   "ignition": "github",
+   "D3": {
+    "first": "github",
+    "takeoff": "github",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r18",
+   "pid": "repowise",
+   "group": "github",
+   "first": "github",
+   "ignition": "reddit",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "hn",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r19",
+   "pid": "cmux",
+   "group": "github",
+   "first": "github",
+   "ignition": "hn",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r20",
+   "pid": "impeccable",
+   "group": "github",
+   "first": "github",
+   "ignition": "github",
+   "D3": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r21",
+   "pid": "obliteratus",
+   "group": "github",
+   "first": "github",
+   "ignition": "x",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r22",
+   "pid": "openui",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "github",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r23",
+   "pid": "surething-io",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "product-hunt",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r24",
+   "pid": "bluedot",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "product-hunt",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r25",
+   "pid": "lightfield",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "product-hunt",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r26",
+   "pid": "prodshort",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r27",
+   "pid": "kiloclaw",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r28",
+   "pid": "viktor",
+   "group": "product-hunt",
+   "first": "product-hunt",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "product-hunt",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r29",
+   "pid": "voice-agent-ntik",
+   "group": "hn",
+   "first": "hn",
+   "ignition": "hn",
+   "D3": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   }
+  },
+  {
+   "code": "r30",
+   "pid": "anything-api",
+   "group": "hn",
+   "first": "hn",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "hn",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r31",
+   "pid": "littlebird",
+   "group": "hn",
+   "first": "hn",
+   "ignition": "product-hunt",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r32",
+   "pid": "jemini-jmail",
+   "group": "hn",
+   "first": "hn",
+   "ignition": "hn",
+   "D3": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r33",
+   "pid": "nightingale",
+   "group": "hn",
+   "first": "hn",
+   "ignition": "hn",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "reddit",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r34",
+   "pid": "openbot",
+   "group": "x",
+   "first": "x",
+   "ignition": "x",
+   "D3": {
+    "first": "hn",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r35",
+   "pid": "flipbook",
+   "group": "x",
+   "first": "x",
+   "ignition": "hn",
+   "D3": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r36",
+   "pid": "video-use",
+   "group": "x",
+   "first": "x",
+   "ignition": "x",
+   "D3": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "x",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   }
+  },
+  {
+   "code": "r37",
+   "pid": "forgegui",
+   "group": "x",
+   "first": "x",
+   "ignition": "youtube",
+   "D3": {
+    "first": "product-hunt",
+    "takeoff": "product-hunt",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "x",
+    "takeoff": "youtube",
+    "first_hit": 1,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 1.0
+   }
+  },
+  {
+   "code": "r38",
+   "pid": "ai-job-search",
+   "group": "other",
+   "first": "other",
+   "ignition": "x",
+   "D3": {
+    "first": "github",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "github",
+    "takeoff": "x",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  },
+  {
+   "code": "r39",
+   "pid": "ollama",
+   "group": "other",
+   "first": "other",
+   "ignition": "blog",
+   "D3": {
+    "first": "reddit",
+    "takeoff": "reddit",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "blog",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 1,
+    "score": 0.0
+   }
+  },
+  {
+   "code": "r40",
+   "pid": "entire",
+   "group": "blog",
+   "first": "blog",
+   "ignition": "hn",
+   "D3": {
+    "first": "github",
+    "takeoff": "github",
+    "first_hit": 0,
+    "takeoff_hit": 0,
+    "either": 0,
+    "score": 0.0
+   },
+   "B": {
+    "first": "hn",
+    "takeoff": "hn",
+    "first_hit": 0,
+    "takeoff_hit": 1,
+    "either": 1,
+    "score": 0.5
+   }
+  }
+ ]
+}

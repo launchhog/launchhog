@@ -1,0 +1,827 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "O10"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O2"
+   },
+   {
+    "n": 6,
+    "match": "O14"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O4"
+   },
+   {
+    "n": 12,
+    "match": "O5"
+   },
+   {
+    "n": 13,
+    "match": "O10"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O8"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P3"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Strip absolute claims; publish compatibility page",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Add first-comment lines on Excel for Mac / openpyxl / own engine",
+    "theme": "O10"
+   },
+   {
+    "ref": "O3",
+    "text": "Write business model and licence paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "Remove 'unmatched' or publish benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Min macOS/chip on download page; one line on Windows",
+    "theme": "O2"
+   },
+   {
+    "ref": "O6",
+    "text": "Paragraph on AI connection and network calls",
+    "theme": "O14"
+   },
+   {
+    "ref": "O7",
+    "text": "Decide .xlsm handling; bug report channel; test clean install",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Shortcut mapping page",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Rewrite absolute site claims",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Compatibility page",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "Reproducible benchmark or drop superlatives",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "AI connection and data flow paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "K5",
+    "text": "Business model, licence, funding paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "Min macOS/chip; Windows line",
+    "theme": "O2"
+   },
+   {
+    "ref": "K7",
+    "text": "State .xlsm/macro handling",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Shortcut mapping page",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "End-to-end test on clean Mac and Linux; CLI install docs",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "Public breakage report place",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Name collision check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Founder identified; stay in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Credit upstream projects",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O14"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O2"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O4"
+   },
+   {
+    "n": 12,
+    "match": "O2"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P3"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "P2"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Change site copy; link compatibility page",
+    "theme": "O4"
+   },
+   {
+    "ref": "O4",
+    "text": "Remove 'unmatched' or post benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Paragraph on what data leaves / AI provider",
+    "theme": "O14"
+   },
+   {
+    "ref": "O6",
+    "text": "Docs page: install macOS/Linux, commands, AI connect",
+    "theme": "O3"
+   },
+   {
+    "ref": "O7",
+    "text": "Add data tables/Solver/external links to known-missing list",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Rewrite site claims",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Compatibility page",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "CLI docs incl. Linux install",
+    "theme": "O3"
+   },
+   {
+    "ref": "K4",
+    "text": "Document AI integration",
+    "theme": "O14"
+   },
+   {
+    "ref": "K5",
+    "text": "State what data leaves machine",
+    "theme": "O14"
+   },
+   {
+    "ref": "K6",
+    "text": "State business model/funding; reconsider 'or Google Sheets'",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "Benchmark or remove superlatives",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Way to report calc mismatch",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Credit open-source deps",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "End-to-end test on clean Mac and Linux",
+    "theme": "O3"
+   },
+   {
+    "ref": "K11",
+    "text": "Outsider opens five ugly workbooks",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Rewrite hero copy; works/doesn't list",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "Publish function counts and test pass rate",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "README with install, examples, AI connect",
+    "theme": "O3"
+   },
+   {
+    "ref": "G4",
+    "text": "Remove 'unmatched' or benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Paragraph on networking and AI provider",
+    "theme": "O14"
+   },
+   {
+    "ref": "G6",
+    "text": "State business model and funding",
+    "theme": "O1"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O14"
+    },
+    {
+     "n": 6,
+     "match": "O1"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O10"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O14"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O16"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O5"
+   },
+   {
+    "n": 11,
+    "match": "O10"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O4"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O2"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P3"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Change site wording; coverage page",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Resave-test worst workbooks; warn on unsupported parts; bug link",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Three lines vs Excel for Mac / agents",
+    "theme": "O10"
+   },
+   {
+    "ref": "O4",
+    "text": "Min macOS/chip; Linux GUI/Windows plan",
+    "theme": "O2"
+   },
+   {
+    "ref": "O5",
+    "text": "State charges, funding, network calls",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "Paragraph on AI mechanism and data flow",
+    "theme": "O14"
+   },
+   {
+    "ref": "O7",
+    "text": "Benchmark or drop 'unmatched'",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Cut adjectives on site",
+    "theme": "O16"
+   },
+   {
+    "ref": "O8",
+    "text": "Lead with screenshot of real workbook",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "Rewrite absolute claims; supported list",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Test resave of macros/pivots/charts; warn",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "AI-connection page",
+    "theme": "O14"
+   },
+   {
+    "ref": "K4",
+    "text": "Min macOS/chip; Windows answer",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "Business model, funding, network behaviour",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "CLI quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "60-second video of messy workbook",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "Benchmark or remove 'unmatched'",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Full maker names; team in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Test download/notarization/site load",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Name collision check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Keep trademark disclaimer visible",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Rewrite claims; supported list",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "Warn on unsupported parts on save",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "AI connection doc page",
+    "theme": "O14"
+   },
+   {
+    "ref": "G4",
+    "text": "State min macOS and Windows answer",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "Benchmark or drop adjective",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "CLI quickstart and demo video",
+    "theme": "O9"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O14"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O9"
+    }
+   ]
+  }
+ },
+ "notes": "Z was marginally closest: it hit business model, Windows, AI/privacy, formula coverage, openpyxl and the over-the-top copy, with X very close behind (also Power Query/external data); Y covered the same core but fewer specifics. All three missed the concrete feature asks (CSV import, European number format, xlsx-to-PDF, git diff, database refresh, uninstall for curl|sh, Linux GUI) and over-weighted VBA/round-trip, benchmarks and keybinding risks that never came up, while underestimating how warm the reception would be."
+}

@@ -1,0 +1,880 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O6"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O9"
+   },
+   {
+    "n": 9,
+    "match": "O6"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O5"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead 96.6 zero-API, label 100% rerank, repro",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "drop lossless/30x, test",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "vs CLAUDE.md section",
+    "theme": "O6"
+   },
+   {
+    "ref": "O4",
+    "text": "engineer posts, disclose AI",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "clean machine test",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "+34 points, routing",
+    "theme": "O6"
+   },
+   {
+    "ref": "O7",
+    "text": "secret scrubbing",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "measure token overhead",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite benchmark claims",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "lead 96.6",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "label 100% Haiku",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "name metric",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "tuning-on-test answer",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "one-command repro",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "remove lossless/30x",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "clean machine test",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "+34 points",
+    "theme": "O6"
+   },
+   {
+    "ref": "K10",
+    "text": "source rival rows",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "secret scrubbing",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "token overhead",
+    "theme": "O9"
+   },
+   {
+    "ref": "K13",
+    "text": "roles, disclose AI",
+    "theme": "O4"
+   },
+   {
+    "ref": "K14",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "test links",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "rewrite claims, repro",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "drop 30x",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "clean-machine test",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "secret scrub",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "cut rival rows",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "explain 3.0.0",
+    "theme": "O5"
+   }
+  ],
+  "alt": [],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O5"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O6"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "O6"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O6"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P3"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "rename metric, split table, baseline",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "prepared answer",
+    "theme": "O6"
+   },
+   {
+    "ref": "O3",
+    "text": "8x lossy, test",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "auto-routed recall",
+    "theme": "O6"
+   },
+   {
+    "ref": "O5",
+    "text": "correct rival table",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "publish mining time",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "data paragraph, scrubbing",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "remove highest-scoring",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "label metrics",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "lead 96.6",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "plain Chroma baseline",
+    "theme": "O6"
+   },
+   {
+    "ref": "K5",
+    "text": "Glyph wording",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "+34 points",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "correct rival facts",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "mining time, OS",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "data paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "hook token cost",
+    "theme": "O9"
+   },
+   {
+    "ref": "K11",
+    "text": "explain 3.0.0",
+    "theme": "O5"
+   },
+   {
+    "ref": "K12",
+    "text": "demo recording",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "clean machine test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "rewrite claims",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "Glyph",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "auto routed recall",
+    "theme": "O6"
+   },
+   {
+    "ref": "G4",
+    "text": "fix table",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "real-world numbers",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "privacy",
+    "theme": "none"
+   }
+  ],
+  "alt": [],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "O6"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O6"
+   },
+   {
+    "n": 7,
+    "match": "O9"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "O6"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O5"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead 96.6, label 100%",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "remove 30x",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "vs what you have section",
+    "theme": "O6"
+   },
+   {
+    "ref": "O4",
+    "text": "engineer posts, drop Anthropic line",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "clean machine tests",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "+34 points, routing",
+    "theme": "O6"
+   },
+   {
+    "ref": "O7",
+    "text": "measure tokens",
+    "theme": "O9"
+   },
+   {
+    "ref": "O8",
+    "text": "redaction",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite headline",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "table metrics",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "tuning, repro",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "Glyph claims",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "+34 points",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "vs existing section",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "test matrix",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "exact instruction",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "mining time",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "token per hook",
+    "theme": "O9"
+   },
+   {
+    "ref": "K11",
+    "text": "cost table method",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "secret redaction",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "engineer writes post",
+    "theme": "O4"
+   },
+   {
+    "ref": "K14",
+    "text": "explain 3.0.0",
+    "theme": "O5"
+   },
+   {
+    "ref": "K15",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K16",
+    "text": "credit Graphiti",
+    "theme": "none"
+   },
+   {
+    "ref": "K17",
+    "text": "test demo",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A3"
+  ],
+  "diag": null
+ },
+ "notes": "Y and X were closest on the proof themes (O1 benchmark, O2 Glyph, O5 vibe-coded, O6 nothing new); Z matched similarly but with no product section. All three missed the dominant real reaction: the celebrity/crypto-founder grift and 'did she build it' skepticism (O3, O4 partly), the name/impersonation issue, and rival systems claiming better scores (GBrain etc.), and none foresaw the broad adoption praise."
+}

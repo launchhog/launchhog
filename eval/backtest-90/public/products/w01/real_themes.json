@@ -1,0 +1,31 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "how", "text": "How does the intro actually happen: direct ping, email, Slack message to the hiring manager; is the pitch tailored or templated?", "items": ["c18", "c42", "c52", "c53"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O2", "type": "objection", "kind": "how", "text": "How are candidates and roles sourced and matched: does the company side get a similar intake (two-sided), are candidates only platform users, how many sources feed roles, does it learn preferences over time?", "items": ["c4", "c17", "c20", "c23", "c27", "c31"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O3", "type": "objection", "kind": "alternative", "text": "How is it different from Mercor, Braintrust, A.Team or LinkedIn?", "items": ["c7", "c54"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O4", "type": "objection", "kind": "how", "text": "Scope of coverage: is it only for the West / only for IT roles, can I choose a region?", "items": ["c25", "c58"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O5", "type": "objection", "kind": "privacy", "text": "Job search over iMessage/WhatsApp feels risky (job scams, sensitive career data); where does that data live?", "items": ["c43", "c56"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O6", "type": "objection", "kind": "quality", "text": "Bugs found in use: resume analysis is generic and does not update on a new upload, analyses the old file, profile out of sync between web UI and iMessage, no matches yet.", "items": ["c37", "c44", "c51"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O7", "type": "objection", "kind": "proof", "text": "The 8-days-to-first-interview number is bold; is it real or from a narrow set of users?", "items": ["c52"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O8", "type": "objection", "kind": "wish", "text": "Wants more: matching contract recruiters to short hiring sprints using funding/LinkedIn signals; sourcing plus EOR/payroll in one workflow instead of handing off after the hire.", "items": ["c36", "c45"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O9", "type": "objection", "kind": "meta", "text": "Many launch reviews look incentivized, against Product Hunt rules.", "items": ["c47"], "major": false, "inferable": false, "product_level": false},
+ {"id": "O10", "type": "objection", "kind": "other", "text": "What is the long-term vision as traditional jobs change with AI?", "items": ["c3"], "major": false, "inferable": true, "product_level": true},
+ {"id": "P1", "type": "praise", "text": "Conversational intake over iMessage/WhatsApp feels natural, no other app or job board to check; smart distribution.", "items": ["c3", "c4", "c6", "c11", "c17", "c28", "c39", "c42"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Hiring companies say it works: real hires (engineers, first GTM hire), better candidates than traditional recruiters, a key hiring channel.", "items": ["c5", "c13", "c22", "c24", "c29"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Candidates who tried it report smooth onboarding and relevant, compelling matches that led to interviews.", "items": ["c8", "c15", "c21", "c26", "c33", "c37", "c38", "c46", "c51"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Warm intros beat job boards and application firehoses; job search is broken and silence is the worst part.", "items": ["c1", "c9", "c28", "c30", "c42", "c46", "c48", "c50", "c55"], "major": true, "inferable": true},
+ {"id": "P5", "type": "praise", "text": "General congratulations and team cheering, much of it from team members.", "items": ["c10", "c12", "c14", "c16", "c34", "c35", "c40", "c41", "c49", "c59"], "major": true, "inferable": true}
+],
+ "need_real": "strong",
+ "need_why": "Many say job search is broken and want intros instead of applications (c1, c26, c46, c48, c50), and both companies (c5, c13, c22, c29) and candidates (c15, c21, c38) report using it with results; nobody questions the point, though many reactions come from insiders (c9, c12, c47).",
+ "alternatives": [
+  {"id": "A1", "name": "Mercor", "items": ["c7"]},
+  {"id": "A2", "name": "Braintrust", "items": ["c7"]},
+  {"id": "A3", "name": "A.Team", "items": ["c7"]},
+  {"id": "A4", "name": "LinkedIn", "items": ["c54"]},
+  {"id": "A5", "name": "Jack and Jill", "items": ["c45"]},
+  {"id": "A6", "name": "Traditional recruiters", "items": ["c5", "c29"]},
+  {"id": "A7", "name": "Job boards", "items": ["c1", "c11"]},
+  {"id": "A8", "name": "Asking Claude to match jobs to people", "items": ["c36"]}
+ ],
+ "users": "Job seekers in tech and GTM (engineers, PMs, SF/remote roles) who want relevant startup roles and warm intros without applying, and small startups/recruiting firms using it as a hiring channel to source vetted candidates."
+}

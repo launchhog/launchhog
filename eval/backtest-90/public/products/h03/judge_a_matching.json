@@ -1,0 +1,790 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O9"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O8"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "O7"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "free tier taste",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "side-by-side vs chat",
+    "theme": "O9"
+   },
+   {
+    "ref": "O3",
+    "text": "name provider/retention",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "original sample",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "free tier/card-free trial",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "where your book goes page",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "original sample no signup",
+    "theme": "O11"
+   },
+   {
+    "ref": "K4",
+    "text": "side-by-side vs chat",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "export formats, shutdown",
+    "theme": "O4"
+   },
+   {
+    "ref": "K7",
+    "text": "discount code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "credit OSS",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "stress test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "free reading",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "data page",
+    "theme": "O1"
+   },
+   {
+    "ref": "G3",
+    "text": "side-by-side",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "second sample",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "accuracy test",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "export/shutdown",
+    "theme": "O4"
+   }
+  ],
+  "alt": [
+   "A6",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O1"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O4"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O1"
+   },
+   {
+    "n": 3,
+    "match": "O10"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "O12"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O10"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O1"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O7"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P3"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "check findings, wrong note",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "provider paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "O3",
+    "text": "before/after in post",
+    "theme": "O10"
+   },
+   {
+    "ref": "O4",
+    "text": "sample no account, trial terms",
+    "theme": "O11"
+   },
+   {
+    "ref": "O5",
+    "text": "one sentence vs chat",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "write post yourself",
+    "theme": "O12"
+   },
+   {
+    "ref": "O7",
+    "text": "how it reads paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "sample viewable no account",
+    "theme": "O11"
+   },
+   {
+    "ref": "K2",
+    "text": "hand-check sample findings",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "data-flow paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "trial terms, code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "how it reads explanation",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "what it gets wrong note",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "vs chatbot sentence",
+    "theme": "O9"
+   },
+   {
+    "ref": "K8",
+    "text": "write post yourself",
+    "theme": "O12"
+   },
+   {
+    "ref": "K9",
+    "text": "test imports",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "load test",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "credit OSS",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A6"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O10"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O12"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O4"
+   },
+   {
+    "n": 8,
+    "match": "O4"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O8"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O3"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "O8"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "lead with dialectic",
+    "theme": "O10"
+   },
+   {
+    "ref": "O2",
+    "text": "unseen text, hand-check",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "data page",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "one-line difference",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "write post yourself",
+    "theme": "O12"
+   },
+   {
+    "ref": "O6",
+    "text": "free reading or no-card trial",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "offline/Scrivener state",
+    "theme": "O4"
+   },
+   {
+    "ref": "O8",
+    "text": "export, shutdown",
+    "theme": "O4"
+   },
+   {
+    "ref": "K1",
+    "text": "data page",
+    "theme": "O1"
+   },
+   {
+    "ref": "K2",
+    "text": "unseen text",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "tryable without paying",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "code in post",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "clean profile test",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "traffic check",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "write post yourself",
+    "theme": "O12"
+   },
+   {
+    "ref": "K8",
+    "text": "shutdown answer",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "offline statement",
+    "theme": "O4"
+   },
+   {
+    "ref": "G1",
+    "text": "data page",
+    "theme": "O1"
+   },
+   {
+    "ref": "G2",
+    "text": "demo on unseen text",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "free reading",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "BYO key/zero retention",
+    "theme": "O1"
+   },
+   {
+    "ref": "G5",
+    "text": "offline statement",
+    "theme": "O4"
+   },
+   {
+    "ref": "G6",
+    "text": "code in post",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A6"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O1"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O1"
+    },
+    {
+     "n": 5,
+     "match": "O4"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Z and Y were closest on the premise (thinking is the point), AI-sounding copy and ChatGPT alternative; X had non-fiction and Lean. All three missed the biggest real threads: dark fiction logged by AI providers, the unusable demo video on mobile/pause, branching-story maps, and the crowd of named similar tools (Fleshnote etc.). Privacy was covered by all but only as provider/retention, not training fear or the missing private setting."
+}

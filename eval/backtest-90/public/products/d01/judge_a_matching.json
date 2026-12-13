@@ -1,0 +1,829 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O3"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O11"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "O5"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O12"
+   },
+   {
+    "n": 8,
+    "match": "O12"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "O10"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O8"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P5"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "P2"
+   },
+   {
+    "n": 8,
+    "match": "P3"
+   },
+   {
+    "n": 9,
+    "match": "P4"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "rewrite hero examples to what 3B does well",
+    "theme": "O12"
+   },
+   {
+    "ref": "O2",
+    "text": "token count fail-fast, chunk",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "vs Ollama table",
+    "theme": "O11"
+   },
+   {
+    "ref": "O4",
+    "text": "requirements line, exit 5 cause",
+    "theme": "O2"
+   },
+   {
+    "ref": "O5",
+    "text": "exit 3 message",
+    "theme": "O5"
+   },
+   {
+    "ref": "O6",
+    "text": "credit earlier tool",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "demo gallery",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "exit codes",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "token count",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "hero claims fit 4k",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "requirements line",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "ten seconds",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "vs table",
+    "theme": "O11"
+   },
+   {
+    "ref": "K9",
+    "text": "SDK test",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "GUI",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "name",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "clean Mac test",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "O11"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O7"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O5"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P4"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "swap hero examples, overflow message",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "exit-5 cause",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "reword drop-in",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "reword Siri claim",
+    "theme": "O7"
+   },
+   {
+    "ref": "O7",
+    "text": "harden cmd -x",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "hero examples",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "overflow message",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "requirements and size note",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "exit 5",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "drop-in table",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "reword claims",
+    "theme": "O7"
+   },
+   {
+    "ref": "K8",
+    "text": "cmd -x",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "link 50 examples",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "GUI",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "bottle",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "credit Hummingbird",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "clean Mac test",
+    "theme": "O2"
+   },
+   {
+    "ref": "G1",
+    "text": "lead with fitting tasks",
+    "theme": "O4"
+   },
+   {
+    "ref": "G2",
+    "text": "drop-in",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "doctor/exit5",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "expectations",
+    "theme": "O3"
+   },
+   {
+    "ref": "G6",
+    "text": "exec commands",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A8"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O4"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "O3"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O12"
+   },
+   {
+    "n": 2,
+    "match": "O11"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O12"
+   },
+   {
+    "n": 10,
+    "match": "O12"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O3"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P4"
+   },
+   {
+    "n": 8,
+    "match": "P2"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "good/bad list, lead small jobs",
+    "theme": "O12"
+   },
+   {
+    "ref": "O2",
+    "text": "vs Ollama section",
+    "theme": "O11"
+   },
+   {
+    "ref": "O3",
+    "text": "exit 5 cause, requirements",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "reword drop-in",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "credit prior work",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "exit 3 hint",
+    "theme": "O5"
+   },
+   {
+    "ref": "O7",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "cmd -x warnings",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite README top",
+    "theme": "O12"
+   },
+   {
+    "ref": "K2",
+    "text": "overflow message",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "exit 5",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "exit 3 permissive",
+    "theme": "O5"
+   },
+   {
+    "ref": "K6",
+    "text": "drop-in",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "ten seconds",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "placeholders, tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "GUI",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "failures in examples",
+    "theme": "O3"
+   },
+   {
+    "ref": "K12",
+    "text": "tokens/sec",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "first-run expectations",
+    "theme": "O12"
+   },
+   {
+    "ref": "G2",
+    "text": "overflow",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "port",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "exit 5",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "compat",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "credit",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A8"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O12"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Y and Z were closest, both covering context window, platform requirement, guardrails, Ollama/LM Studio comparison and usefulness. All three missed the localhost CSRF/browser attack vector (top real objection), the vibe-coded landing page and marketing claims, hallucination and quality specifics, and the sub-agent/MCP use."
+}

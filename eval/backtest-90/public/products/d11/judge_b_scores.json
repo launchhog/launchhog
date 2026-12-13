@@ -1,0 +1,53 @@
+{
+ "tone_real": "enthusiastic",
+ "X": {
+  "first_platform": "reddit",
+  "first_platform_ok": false,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "reddit",
+  "first_platform_ok": false,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "reddit",
+  "first_platform_ok": false,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 1,
+  "fact_error_examples": [
+   "Prepared answer states the Qwen3-VL text encoder is frozen, which PRODUCT.md does not say"
+  ],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 3
+ },
+ "rank": {
+  "Y": 1,
+  "X": 2,
+  "Z": 3
+ },
+ "why": "Y and X both drew on real comparable threads and flagged the safety-refusal, VRAM and img2img issues that actually came up, with Y adding a product section and a less hostile tone prediction closer to the enthusiastic reality, while Z reasoned without data and missed more; all three wrongly made r/StableDiffusion the first and igniting room when the launch actually ignited on HN the same day."
+}

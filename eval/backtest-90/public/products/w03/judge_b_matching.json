@@ -1,0 +1,804 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O2"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P5"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P6"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O2",
+    "text": "Post unedited real-time agent run on real SaaS; list agent limits",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Publish avatar data/consent page",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Data-flow and extension permissions paragraph in listing",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Post Pro/Ultra prices and free limits in first comment",
+    "theme": "O9"
+   },
+   {
+    "ref": "O7",
+    "text": "Replace 'only tool you'll need' tagline",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Your data section",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Avatar consent and deletion",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Unedited agent run on real site",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "What it can't do yet list",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "One-line difference from Clueso/Trupeer/Descript/Loom",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "Prices, free-tier limits, 20% offer in currency",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "Replace tagline; verify desktop capture claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Clarify whether voiceover is own voice, clone or stock",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "Explain extension permissions",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Credit open-source/models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "End-to-end test on clean machine",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Prepared answers with real numbers",
+    "theme": "O6"
+   },
+   {
+    "ref": "G1",
+    "text": "Data page + avatar consent flow",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "Lead with agent run; one-line comparison",
+    "theme": "O6"
+   },
+   {
+    "ref": "G3",
+    "text": "Prices and free limits in listing",
+    "theme": "O9"
+   },
+   {
+    "ref": "G4",
+    "text": "Honest can't-do list",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Explain agent access/scope",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "State platform support; verify desktop capture",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O6"
+    },
+    {
+     "n": 3,
+     "match": "O9"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O6"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "O4"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O10"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O5"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P5"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Align agent descriptions, can/can't note, uncut agent video",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "vs Loom / vs HeyGen lines in first comment",
+    "theme": "O6"
+   },
+   {
+    "ref": "O3",
+    "text": "State prices, free limits, minutes per plan",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "Voice side-by-side; clarify keep-own-voice option",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "List input/output languages",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Pick one hero use case",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Show the editor in the gallery",
+    "theme": "O1"
+   },
+   {
+    "ref": "O8",
+    "text": "Data FAQ incl. avatar consent",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Prices, limits, credits",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "Agent can/can't paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Supported languages",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "Data FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "vs Loom / vs HeyGen lines",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "End-to-end test on clean Chrome profile",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Uncut agent run + voice samples original/enhanced/cloned",
+    "theme": "O4"
+   },
+   {
+    "ref": "K8",
+    "text": "Name/trademark check",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Credit third-party models",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Write own replies; ask for use stories",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Prices and limits in first comment",
+    "theme": "O9"
+   },
+   {
+    "ref": "G2",
+    "text": "Agent limits paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "Languages + non-English example",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "Data/permissions FAQ",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Say what API/integrations exist or roadmap",
+    "theme": "O10"
+   },
+   {
+    "ref": "G6",
+    "text": "Line up hunter, early users, customer case",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O9"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O10"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O4"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O10"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O5"
+   },
+   {
+    "n": 14,
+    "match": "O6"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P5"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "P6"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P5"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "vs block in first comment; drop absolute tagline",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "Agent mechanism paragraph + unedited run with correction",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "Raw/voiceover/avatar side-by-side; say clone or stock voice",
+    "theme": "O4"
+   },
+   {
+    "ref": "O4",
+    "text": "Plain-language data page + extension permissions",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "Prices, free tier, monthly caps in first comment",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "List supported languages",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Works best/struggles lines; transcript next to rewrite",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Prices, limits, caps",
+    "theme": "O9"
+   },
+   {
+    "ref": "K2",
+    "text": "Data page",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Agent paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "Unedited agent run and raw/voiceover/avatar comparison",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "Languages listed",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "vs Loom/HeyGen/Screen Studio note; soften tagline",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "Works best/struggles lines",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "End-to-end test + render capacity",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Credit third-party models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Brief team, no canned congrats",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": null
+ },
+ "notes": "Y and Z came closest: both raised the voice clone-vs-stock question, pricing limits, API, differentiation and the human-touch worry, and Y alone asked about manual control over zooms/timing (the biggest real theme). All three over-weighted data/privacy, agent reliability and languages, which nobody raised, and missed how cuts are chosen, script/visual re-sync when length changes, hosting vs export, and the extension-install friction."
+}

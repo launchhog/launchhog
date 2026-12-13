@@ -1,0 +1,851 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "O7"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O1"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O1"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P9"
+   },
+   {
+    "n": 2,
+    "match": "P9"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P7"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P7"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   },
+   {
+    "n": 11,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "State what open weights filter; test ordinary prompts",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "Say open weights, publish threshold, code licence",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM/speed table, Mac/AMD status, quant builds",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "Back aesthetic claim with grids vs rivals",
+    "theme": "O7"
+   },
+   {
+    "ref": "O5",
+    "text": "Lead with weights, labelled accounts, researchers on HN",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Phrase from-scratch precisely, credit Qwen",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "CLI defaults follow checkpoint",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Clean-machine quickstart and ComfyUI template test",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Disclose filtering, test false refusals",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "Say open weights",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Threshold, can-I-use table, code licence",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "VRAM and s/image table, Mac/AMD, LoRA VRAM",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "Back most aesthetic or soften; grids vs rivals",
+    "theme": "O7"
+   },
+   {
+    "ref": "K6",
+    "text": "Show LoRA transfer Base->Quick",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Credit Qwen components",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "CLI defaults per checkpoint, env var errors",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "End-to-end test on clean machine",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "HF sample images, scan watermarks",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "State invisible watermark",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "One labelled account per community",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Check name collision",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A5",
+   "A6",
+   "A7"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O7"
+   },
+   {
+    "n": 14,
+    "match": "O1"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P9"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P9"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P7"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "P7"
+   },
+   {
+    "n": 11,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Threshold on cards, LICENSE file, open-weights wording",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "State filtering and watermark; test false positives",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM table, LoRA VRAM, FP8 day one",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "External/blind eval plus grids or drop SOTA",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "When-to-use-vs-rivals README section",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "Lead with weights, disclose staff, no seeding",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Credit Qwen in model card, HF model-tree",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Training-data sentence in tech report",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Licence threshold, summary, LICENSE, open weights",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Hardware table, LoRA VRAM, FP8",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "Eval/arena plus grids vs Z-Image, FLUX.2, Qwen, Ideogram 4",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "State safety filtering and watermarking",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "CLI defaults follow checkpoint",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "Credit Qwen, model-tree fields",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Clean-machine end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Seeds and prompts for gallery",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Disclose team, one post per community",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Check name collision",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Publish licence terms, say open weights",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "Measured VRAM table, FP8 day one",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "Preference/arena result plus grids",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "State filtering in weights vs API",
+    "theme": "O4"
+   },
+   {
+    "ref": "G5",
+    "text": "CLI defaults per checkpoint",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Roadmap line for edit/img2img; check ComfyUI img2img",
+    "theme": "O1"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3",
+   "A5",
+   "A6",
+   "A7"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O4"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O1"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O1"
+   },
+   {
+    "n": 10,
+    "match": "O3"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P3"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P7"
+   },
+   {
+    "n": 7,
+    "match": "P10"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Publish threshold and terms, code licence, open-weights wording",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Fixed-seed comparison grid vs rivals, retitle HN",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM/time table, fp8 checkpoint, Mac status",
+    "theme": "O2"
+   },
+   {
+    "ref": "O7",
+    "text": "Credit Qwen in README and model card",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Publish threshold and commercial terms",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Standard licence on inference code",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "Open-weights wording, drop/justify SOTA",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "VRAM/time table",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "fp8/GGUF weights, Mac/AMD status",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "Comparison grid vs rivals incl. losses",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Training-data paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Say what safety guide covers; full-body and hands samples",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "Example LoRA Base->Quick with config",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Align CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Credit Qwen",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Clean-machine end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Team in threads first hours",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Publish licence terms",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "VRAM table, fp8/GGUF, encoder offload",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "Grids vs rivals or soften wording",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "Training-data paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "Say what's planned; confirm img2img/inpainting in ComfyUI",
+    "theme": "O1"
+   },
+   {
+    "ref": "G6",
+    "text": "Publish example LoRAs Base vs Quick",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A3",
+   "A6",
+   "A7",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O1"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "All three caught the same handful of real issues (safety/refusal behaviour, local VRAM/running questions, missing img2img/edit/ControlNet); X and Y also anticipated the Nano Banana/Ideogram comparison, and Y covered the most praise themes. All missed that reception would be dominated by hobbyist character/fan-art and NSFW use, uncensored knowledge as the top praise, style range and reference-image/style transfer, and in-use limits like LoRA stacking and prompt-length questions; licence, 'trained from scratch' and ad/funnel worries never surfaced."
+}

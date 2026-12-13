@@ -1,0 +1,817 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O10"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O2"
+   },
+   {
+    "n": 6,
+    "match": "O14"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O4"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O10"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O8"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P3"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "strip absolute claims, compat page",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "answer alternatives in first comment",
+    "theme": "O10"
+   },
+   {
+    "ref": "O3",
+    "text": "business model paragraph",
+    "theme": "O1"
+   },
+   {
+    "ref": "O4",
+    "text": "benchmark or drop",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "min macOS, Windows line",
+    "theme": "O2"
+   },
+   {
+    "ref": "O6",
+    "text": "AI connection paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "O7",
+    "text": "macro handling",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "shortcut page",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite claims",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "compat page",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "AI data paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "K5",
+    "text": "business model",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "macOS/chip, Windows",
+    "theme": "O2"
+   },
+   {
+    "ref": "K7",
+    "text": "xlsm handling",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "shortcut page",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "clean-machine tests, CLI docs",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "issue tracker",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "founder names",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "credit",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O1"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O14"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O8"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O4"
+   },
+   {
+    "n": 12,
+    "match": "O2"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "rewrite site copy",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "benchmark or drop",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "network/AI data paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "O6",
+    "text": "CLI docs page",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "state business plan",
+    "theme": "O1"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite claims",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "compat page",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "CLI docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "AI mechanism docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "what data leaves",
+    "theme": "O14"
+   },
+   {
+    "ref": "K6",
+    "text": "business model",
+    "theme": "O1"
+   },
+   {
+    "ref": "K7",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "mismatch report channel",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit OSS",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "clean-machine tests incl Linux",
+    "theme": "O3"
+   },
+   {
+    "ref": "K11",
+    "text": "ugly workbooks test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "claims",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "correctness evidence",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "CLI docs",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "privacy paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "G6",
+    "text": "business model",
+    "theme": "O1"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O14"
+    },
+    {
+     "n": 6,
+     "match": "O1"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O10"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O14"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O16"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O10"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O4"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O2"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P3"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "rewrite claims, coverage page",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "resave test, warn on unsupported",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "three lines on differences",
+    "theme": "O10"
+   },
+   {
+    "ref": "O4",
+    "text": "macOS/chip, Windows plan",
+    "theme": "O2"
+   },
+   {
+    "ref": "O5",
+    "text": "business model, network calls",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "AI mechanism paragraph",
+    "theme": "O14"
+   },
+   {
+    "ref": "O7",
+    "text": "benchmark or drop",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "screenshot-led site",
+    "theme": "O9"
+   },
+   {
+    "ref": "K1",
+    "text": "rewrite claims",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "macro save test",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "AI connection page",
+    "theme": "O14"
+   },
+   {
+    "ref": "K4",
+    "text": "macOS/chip, Windows",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "business model, network",
+    "theme": "O1"
+   },
+   {
+    "ref": "K6",
+    "text": "CLI quickstart, video",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "full names",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "clean Mac tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "claims",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "unsupported parts on save",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "AI docs",
+    "theme": "O14"
+   },
+   {
+    "ref": "G4",
+    "text": "macOS/Windows",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "CLI quickstart, video",
+    "theme": "O9"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O14"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O9"
+    }
+   ]
+  }
+ },
+ "notes": "Z and X were closest on the business-model, Windows, privacy and alternative questions; all three correctly flagged business model (O1) and AI privacy (O14). All three missed Linux/uninstall/CSV-import/external-data questions, the real HN focus on engine origin and dynamic-array/LAMBDA support was only partly hit, and all over-focused on the site-claims-vs-parity contradiction that readers barely raised."
+}

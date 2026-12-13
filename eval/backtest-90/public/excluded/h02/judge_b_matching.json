@@ -1,0 +1,837 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O3"
+   },
+   {
+    "n": 5,
+    "match": "O8"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O11"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O5"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "O3"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "README comparison table vs Lima/Apple container/Docker Sandboxes/devcontainer//sandbox",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "Threat-model section; switch to disable ssh-agent forwarding; strict policy without github.com",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "Lead README with built-in sandbox vs VM comparison; show cat id_rsa failing in GIF",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "Publish boundary tests, signed CI binaries, say who you are",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "'Not for' line; measure virtio-fs install vs native",
+    "theme": "O8"
+   },
+   {
+    "ref": "O7",
+    "text": "Default agent instruction/refusal message for blocked connections",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "Hand-write first comment and README intro; move extras below fold",
+    "theme": "O11"
+   },
+   {
+    "ref": "K1",
+    "text": "Comparison table in README",
+    "theme": "O6"
+   },
+   {
+    "ref": "K2",
+    "text": "Threat model on first README screen",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "Option to disable/scope ssh-agent forwarding, strict policy",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "Runnable boundary tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "CI-built binaries with checksums",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "Refusal messages the agent understands",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "'Not for' line: macOS/iOS, Windows, Intel; Linux experimental",
+    "theme": "O9"
+   },
+   {
+    "ref": "K8",
+    "text": "Hardware list for Docker/Kind inside",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Measured virtio-fs install and first-boot time",
+    "theme": "O8"
+   },
+   {
+    "ref": "K10",
+    "text": "Credit vendored components in README",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Clean-machine install test",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "Name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Hand-written first comment, stay in thread",
+    "theme": "O11"
+   }
+  ],
+  "alt": [
+   "A4",
+   "A14",
+   "A25",
+   "A38"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O6"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O3"
+   },
+   {
+    "n": 4,
+    "match": "O9"
+   },
+   {
+    "n": 5,
+    "match": "O1"
+   },
+   {
+    "n": 6,
+    "match": "O10"
+   },
+   {
+    "n": 7,
+    "match": "O11"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O8"
+   },
+   {
+    "n": 10,
+    "match": "O8"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "O4"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P2"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Comparison table high in README; GIF showing one command vs five",
+    "theme": "O6"
+   },
+   {
+    "ref": "O2",
+    "text": "Way to run without ssh-agent forwarding; default-reach list; soften keys claim",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "Egress and escape test suite linked from first comment",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "Support matrix and 'not for iOS builds' on first README screen",
+    "theme": "O9"
+   },
+   {
+    "ref": "O5",
+    "text": "Lead first comment with capability (root, services) rather than fear",
+    "theme": "O1"
+   },
+   {
+    "ref": "O6",
+    "text": "Publish measured boot/RAM/disk numbers on named machine",
+    "theme": "O10"
+   },
+   {
+    "ref": "O7",
+    "text": "Write README first screen and replies yourself; clean-Mac quickstart",
+    "theme": "O11"
+   },
+   {
+    "ref": "O8",
+    "text": "Docs for persistent deps, agent-readable block message, Docker-capable Macs",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "Boundary/egress tests and self-check command",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Narrow default blast radius, reword keys claim",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "README comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "K4",
+    "text": "Support matrix on first screen",
+    "theme": "O9"
+   },
+   {
+    "ref": "K5",
+    "text": "Measured resource numbers",
+    "theme": "O10"
+   },
+   {
+    "ref": "K6",
+    "text": "Document persistent deps and allowing hosts",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "Credit components in README",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Clean-Mac install incl. signing",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "Name the person behind hullworks",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "Name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Write README/replies yourself, stay in thread",
+    "theme": "O11"
+   },
+   {
+    "ref": "G1",
+    "text": "Readable boundary test suite and selftest command",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "Per-sandbox ssh-agent switch; default-reach table",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "Comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "G4",
+    "text": "State platform limits up front",
+    "theme": "O9"
+   },
+   {
+    "ref": "G5",
+    "text": "Worked example for persistent deps",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Publish resource numbers",
+    "theme": "O10"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A4",
+   "A25",
+   "A34"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "O6"
+    },
+    {
+     "n": 4,
+     "match": "O9"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O10"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O6"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O9"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O8"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O5"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "NXDOMAIN for unlisted names or fix 'every protocol' claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "Strict mode: ssh-agent forwarding off, GitHub only when on",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "First comment and README comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "O5",
+    "text": "Put 'for Apple-silicon Macs' in title/first line",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "Sign/notarize binary, checksums, say where token is stored",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "Measured boot/RAM/disk numbers on named machine",
+    "theme": "O10"
+   },
+   {
+    "ref": "O8",
+    "text": "Show on-create hooks; benchmark npm install on mount vs guest disk",
+    "theme": "O8"
+   },
+   {
+    "ref": "K1",
+    "text": "Fix DNS claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "ssh-agent forwarding opt-in, strict preset",
+    "theme": "O4"
+   },
+   {
+    "ref": "K3",
+    "text": "Threat model on first README screen",
+    "theme": "O4"
+   },
+   {
+    "ref": "K4",
+    "text": "Prepared first comment with comparison",
+    "theme": "O6"
+   },
+   {
+    "ref": "K5",
+    "text": "Measured numbers",
+    "theme": "O10"
+   },
+   {
+    "ref": "K6",
+    "text": "Platform limit in title",
+    "theme": "O9"
+   },
+   {
+    "ref": "K7",
+    "text": "Nested Docker hardware list",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "Sign/notarize, checksums, token location",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "State data egress/no telemetry",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "on-create hooks in quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "Credit components, acknowledge Lima/Apple container",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "End-to-end clean-Mac test",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "Answer every security question on launch day",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "Resolve only allow-listed names / log lookups",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "ssh-agent opt-in, strict preset",
+    "theme": "O4"
+   },
+   {
+    "ref": "G3",
+    "text": "Comparison table",
+    "theme": "O6"
+   },
+   {
+    "ref": "G4",
+    "text": "Disclose platform limits",
+    "theme": "O9"
+   },
+   {
+    "ref": "G5",
+    "text": "Document hooks/images or keep disk",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "Signed release, checksums",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A2",
+   "A4",
+   "A11",
+   "A25",
+   "A34"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O4"
+    },
+    {
+     "n": 3,
+     "match": "O6"
+    },
+    {
+     "n": 4,
+     "match": "O9"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Y was closest: it alone hit the top 'a separate user is enough' premise (O1) plus crowding, ssh-agent/credentials, platform, disk and AI-written README; X was close behind (crowding, cloud/remote, lighter sandboxes, file IO, AI README). All three missed how much of the thread was 'just use Docker' and a flood of self-built competing tools, called the need strong when it was mixed, and none foresaw the Linux-guest-is-faster praise."
+}

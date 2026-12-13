@@ -1,0 +1,19 @@
+{
+ "replaced": [
+  {
+   "code": "r34",
+   "old": "ds4",
+   "new": "openbot",
+   "why": "named in the skill's own text"
+  }
+ ],
+ "group_sizes": {
+  "blog": 1,
+  "github": 9,
+  "hn": 5,
+  "other": 2,
+  "product-hunt": 7,
+  "reddit": 12,
+  "x": 4
+ }
+}

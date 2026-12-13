@@ -1,0 +1,33 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "privacy", "text": "Telemetry is on by default (opt-out); commenters want opt-in, call it surveillance or a 'bugged' product, ask how they could verify what is sent, and some say they will not use it", "items": ["c16", "c18", "c23", "c40", "c42", "c47", "c51", "c63", "c72", "c79"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O2", "type": "objection", "kind": "quality", "text": "Computer-use runs are still slow: a simple browser task took almost two minutes to submit", "items": ["c8", "c12"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O3", "type": "objection", "kind": "platform", "text": "Asks whether the background driver will come to Windows, since it is macOS-only", "items": ["c19"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O4", "type": "objection", "kind": "how", "text": "Unclear what is agent-specific about the driver versus a general automation library, and what the use cases are for letting agents run programs", "items": ["c33", "c34"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O5", "type": "objection", "kind": "alternative", "text": "Sandboxing agents in VMs is not needed: some just give agents direct supervised access, or use Tart, which already makes local VMs easy", "items": ["c20", "c91"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O6", "type": "objection", "kind": "wish", "text": "Wants an audit trail that explains why the agent took each action, for compliance", "items": ["c53"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O7", "type": "objection", "kind": "meta", "text": "The makers' blog/launch post on VM llama.cpp speedups reads as AI-written, which is against HN rules", "items": ["c25", "c48", "c52", "c58", "c82"], "major": true, "inferable": false, "product_level": false},
+ {"id": "O8", "type": "objection", "kind": "proof", "text": "The macOS VM llama.cpp speedup claim is narrower than its title suggests (only inside that VM, tiny model); people ask for results on other chips and what the GPU family numbers mean", "items": ["c28", "c32", "c35", "c36", "c58"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O9", "type": "objection", "kind": "how", "text": "Questions about the CUA-S1 specialist model: how specialists would be orchestrated, its training method, and whether it can be used to build a bot", "items": ["c26", "c38", "c39"], "major": true, "inferable": false, "product_level": true},
+ {"id": "O10", "type": "objection", "kind": "premise", "text": "Doubts that separate specialist models are the future; a single integrated model is expected to win", "items": ["c55"], "major": false, "inferable": false, "product_level": true},
+ {"id": "O11", "type": "objection", "kind": "wish", "text": "Wants a general add-on that dismisses cookie consent popups", "items": ["c60"], "major": false, "inferable": false, "product_level": true},
+ {"id": "P1", "type": "praise", "text": "Agents work in the background without hijacking the user's cursor, keyboard or focus, so the user and the agent share one machine; this fills a real gap between full takeover and a VM", "items": ["c6", "c7", "c9", "c11", "c13", "c16", "c27", "c43", "c61"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "One free, open-source SDK gives agents a mouse, keyboard and screen across macOS, Linux and Windows, local or cloud, with benchmarks and trajectory export; it is trending on GitHub", "items": ["c2", "c3", "c7", "c9", "c11", "c15"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Plugs into other agents (Hermes Agent, Antigravity, Codex) as an MCP server and works with any capable model, local or frontier", "items": ["c4", "c6", "c7", "c8", "c10", "c11", "c14"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Excitement that Cua runs natively on Omarchy Linux", "items": ["c1", "c10"], "major": true, "inferable": false},
+ {"id": "P5", "type": "praise", "text": "Demos and technical write-up are impressive: 'mind blowing', one of the coolest hacks, clear implementation writeup", "items": ["c4", "c14", "c27", "c30", "c62"], "major": true, "inferable": true},
+ {"id": "P6", "type": "praise", "text": "A small tuned specialist model (CUA-S1) beats large hosted models on form-filling and is cheaper and faster; seen as the logical next step", "items": ["c5", "c21", "c59", "c83"], "major": true, "inferable": false},
+ {"id": "P7", "type": "praise", "text": "The makers' local macOS VM tool worked well in practice", "items": ["c20"], "major": false, "inferable": true},
+ {"id": "P8", "type": "praise", "text": "New agent cursor styles make computer-use runs easy to follow and demo", "items": ["c13"], "major": true, "inferable": false},
+ {"id": "P9", "type": "praise", "text": "The VM inference speedup is welcome even if narrow", "items": ["c95"], "major": false, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Many high-engagement posts show people already using it through Hermes Agent and Antigravity and calling background co-working a real pain point (c1, c3, c6, c7, c9, c11, c43, c61); only a few ask what the use case is or prefer plain VMs or direct access (c20, c33, c34, c91).",
+ "alternatives": [
+  {"id": "A1", "name": "Codex computer use", "items": ["c11", "c19"]},
+  {"id": "A2", "name": "Giving agents direct supervised access to your own device", "items": ["c20", "c43"]},
+  {"id": "A3", "name": "Tart (tart.run) macOS VMs", "items": ["c91"]},
+  {"id": "A4", "name": "Self-built Windows virtual desktop with VNC (RemoteApp-style)", "items": ["c71"]},
+  {"id": "A5", "name": "Single integrated (MoE-style) model instead of specialists", "items": ["c55"]}
+ ],
+ "users": "Developers and hobbyists running agent harnesses like Hermes Agent, Antigravity or Codex who want the agent to drive desktop apps on Mac, Windows or Linux (Omarchy) in the background while they keep working, for jobs like browser tasks, form filling and UI-testing their own native apps; also solo devs who find VMs overkill."
+}

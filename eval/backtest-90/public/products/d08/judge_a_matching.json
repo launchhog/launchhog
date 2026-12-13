@@ -1,0 +1,797 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O3"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "O10"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O6"
+   },
+   {
+    "n": 7,
+    "match": "O7"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O5"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O4"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O1"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "O3"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P5"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P2"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "P2"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "softer no-hedging, prose for warnings, side-by-side",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "public eval, drop 100%/3x",
+    "theme": "O3"
+   },
+   {
+    "ref": "O3",
+    "text": "whole-session tokens, rewrite headline",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "compare vs CLAUDE.md line, RTK note",
+    "theme": "O10"
+   },
+   {
+    "ref": "O5",
+    "text": "rename",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "test 30+ turns and compact",
+    "theme": "O6"
+   },
+   {
+    "ref": "O7",
+    "text": "port to Codex/Gemini/Cursor",
+    "theme": "O7"
+   },
+   {
+    "ref": "O8",
+    "text": "credit source",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "eval 20-50 prompts",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "uncertainty flag",
+    "theme": "O1"
+   },
+   {
+    "ref": "K3",
+    "text": "reword cost claim",
+    "theme": "O2"
+   },
+   {
+    "ref": "K4",
+    "text": "trigger and persistence test",
+    "theme": "O6"
+   },
+   {
+    "ref": "K5",
+    "text": "other agents",
+    "theme": "O7"
+   },
+   {
+    "ref": "K6",
+    "text": "rename",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "plain README",
+    "theme": "O5"
+   },
+   {
+    "ref": "K9",
+    "text": "intensity knob, savings readout",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "test installs",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "write post yourself",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A9",
+   "A5"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O3"
+   },
+   {
+    "n": 4,
+    "match": "O10"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O7"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O4"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O2"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O2"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O6"
+   },
+   {
+    "n": 16,
+    "match": "O1"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O11"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "P2"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "quality eval",
+    "theme": "O1"
+   },
+   {
+    "ref": "O2",
+    "text": "drop 75% cost, session breakdown",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "publish eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "O4",
+    "text": "comparison vs be concise",
+    "theme": "O10"
+   },
+   {
+    "ref": "O5",
+    "text": "plain English README",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "AGENTS.md variant",
+    "theme": "O7"
+   },
+   {
+    "ref": "O7",
+    "text": "opt-in",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "whole-session share",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "when to turn off",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "opt-in activation",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "plain README",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "name",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "skill token cost, cache",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "AGENTS.md variant",
+    "theme": "O7"
+   },
+   {
+    "ref": "K10",
+    "text": "test installs",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "remove 3x",
+    "theme": "O3"
+   },
+   {
+    "ref": "G1",
+    "text": "eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "real-session breakdown",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "quality check",
+    "theme": "O1"
+   },
+   {
+    "ref": "G4",
+    "text": "opt-in",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "other agents",
+    "theme": "O7"
+   },
+   {
+    "ref": "G6",
+    "text": "credit/name",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A9",
+   "A2",
+   "A5"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O3"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "O1"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O7"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O2"
+   },
+   {
+    "n": 2,
+    "match": "O10"
+   },
+   {
+    "n": 3,
+    "match": "O3"
+   },
+   {
+    "n": 4,
+    "match": "O1"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O5"
+   },
+   {
+    "n": 7,
+    "match": "O6"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O7"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O2"
+   },
+   {
+    "n": 13,
+    "match": "O9"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "scoped whole-session measure",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "baseline vs be concise",
+    "theme": "O10"
+   },
+   {
+    "ref": "O3",
+    "text": "eval script",
+    "theme": "O3"
+   },
+   {
+    "ref": "O4",
+    "text": "fix hedging rule, quality check",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "ship lite",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "persistence test, narrow trigger",
+    "theme": "O6"
+   },
+   {
+    "ref": "K1",
+    "text": "eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "scoped claims",
+    "theme": "O3"
+   },
+   {
+    "ref": "K3",
+    "text": "hedging rule",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "quality check",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "lite level",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "persistence test",
+    "theme": "O6"
+   },
+   {
+    "ref": "K7",
+    "text": "skill overhead",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "why not CLAUDE.md section",
+    "theme": "O10"
+   },
+   {
+    "ref": "K9",
+    "text": "privacy statement",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "launch date",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "test installs",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "hedging, quality",
+    "theme": "O1"
+   },
+   {
+    "ref": "G3",
+    "text": "levels",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "differentiation vs one-liner",
+    "theme": "O10"
+   },
+   {
+    "ref": "G5",
+    "text": "persistence/trigger",
+    "theme": "O6"
+   },
+   {
+    "ref": "G6",
+    "text": "overhead",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A5"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O3"
+    },
+    {
+     "n": 2,
+     "match": "O1"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O10"
+    },
+    {
+     "n": 5,
+     "match": "O6"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Y and Z were closest: both hit output-only savings, missing benchmark, dumber-model and be-concise alternative; Y also caught caching and token-saver comparison. All three missed the human-language-erosion worry, how to use outside Claude Code in Copilot/web specifically, and the huge staple/top-repo-list praise and the Chinese-mode meme."
+}

@@ -1,0 +1,51 @@
+{
+ "tone_real": "mixed",
+ "X": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": true,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 2,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 3
+ },
+ "Z": {
+  "first_platform": "hn",
+  "first_platform_ok": true,
+  "ignite_platform": "hn",
+  "ignite_ok": true,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 5,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "rank": {
+  "Z": 1,
+  "X": 2,
+  "Y": 3
+ },
+ "why": "Z matched the most real threads (model quality, 4K window, Tahoe gate, guardrails, Qwen/LM Studio comparison, use-case doubts, the Siri claim) and backed them with relevant Apple-model comments, X was nearly as close with similar evidence, and Y was equally actionable but less grounded and spent more weight on issues nobody raised (port, drop-in claims)."
+}

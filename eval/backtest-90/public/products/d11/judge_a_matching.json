@@ -1,0 +1,838 @@
+{
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O4"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O8"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O7"
+   },
+   {
+    "n": 14,
+    "match": "O1"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O2"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P9"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P9"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P7"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P7"
+   },
+   {
+    "n": 11,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "licence threshold, LICENSE file",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "state filtering/watermark, test false positives",
+    "theme": "O4"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM table, FP8 weights",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "publish benchmark/grids",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "README when-to-use section",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "lead with weights, disclose staff",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "credit Qwen VAE/encoder",
+    "theme": "O8"
+   },
+   {
+    "ref": "O8",
+    "text": "training data sentence",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "licence",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "hardware table, FP8",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "proof/comparison grids",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "safety filtering statement",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "credit Qwen",
+    "theme": "O8"
+   },
+   {
+    "ref": "K7",
+    "text": "clean machine test incl ComfyUI",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "publish seeds and prompts",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "disclose staff",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name collision check",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "licence terms",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "VRAM and quants",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "benchmark",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "safety disclosure",
+    "theme": "O4"
+   },
+   {
+    "ref": "G5",
+    "text": "CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "edit/img2img roadmap",
+    "theme": "O1"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A3",
+   "A5",
+   "A6",
+   "A7"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O4"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "O1"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "O8"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O1"
+   },
+   {
+    "n": 10,
+    "match": "O3"
+   },
+   {
+    "n": 11,
+    "match": "O2"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P3"
+   },
+   {
+    "n": 2,
+    "match": "P3"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P7"
+   },
+   {
+    "n": 7,
+    "match": "P10"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "publish threshold, code licence",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "comparison grid, retitle",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM table, fp8, Mac",
+    "theme": "O2"
+   },
+   {
+    "ref": "K1",
+    "text": "threshold",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "code licence",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "open-weights wording",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "VRAM table",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "fp8/GGUF, Mac/AMD",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "comparison grid",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "training data paragraph",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "safety guide, anatomy samples",
+    "theme": "O4"
+   },
+   {
+    "ref": "K9",
+    "text": "example LoRA on Base to Quick",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit Qwen",
+    "theme": "O8"
+   },
+   {
+    "ref": "K12",
+    "text": "clean machine test",
+    "theme": "O2"
+   },
+   {
+    "ref": "K13",
+    "text": "staff in threads",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "licence terms",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "hardware and quants",
+    "theme": "O2"
+   },
+   {
+    "ref": "G3",
+    "text": "comparisons",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "training data",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "edit/img2img plans",
+    "theme": "O1"
+   },
+   {
+    "ref": "G6",
+    "text": "example LoRAs",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A3",
+   "A6",
+   "A7",
+   "A9"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O2"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O1"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O4"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O2"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O8"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O2"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O1"
+   },
+   {
+    "n": 19,
+    "match": "O2"
+   },
+   {
+    "n": 20,
+    "match": "O1"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P9"
+   },
+   {
+    "n": 2,
+    "match": "P9"
+   },
+   {
+    "n": 3,
+    "match": "P3"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P7"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P7"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P3"
+   },
+   {
+    "n": 10,
+    "match": "P3"
+   },
+   {
+    "n": 11,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "state filtering, test ordinary prompts",
+    "theme": "O4"
+   },
+   {
+    "ref": "O2",
+    "text": "licence threshold, wording",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "VRAM table, quants, Mac/AMD",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "comparison grids, back aesthetic claim",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "lead with weights, label staff",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "phrase from scratch, credit Qwen",
+    "theme": "O8"
+   },
+   {
+    "ref": "O7",
+    "text": "CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "clean machine quickstart test",
+    "theme": "O2"
+   },
+   {
+    "ref": "K1",
+    "text": "filter statement",
+    "theme": "O4"
+   },
+   {
+    "ref": "K2",
+    "text": "open weights wording",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "threshold, can-I-use table",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "VRAM table",
+    "theme": "O2"
+   },
+   {
+    "ref": "K5",
+    "text": "back aesthetic claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "LoRA transfer demo",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit Qwen",
+    "theme": "O8"
+   },
+   {
+    "ref": "K8",
+    "text": "CLI defaults",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "end to end test",
+    "theme": "O2"
+   },
+   {
+    "ref": "K10",
+    "text": "sample images, watermark scan",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "invisible watermark statement",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "labelled accounts",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "name check",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A5",
+   "A6",
+   "A7"
+  ],
+  "diag": null
+ },
+ "notes": "Y was closest on the practical run-locally and edit/img2img wishes, with Z and X also catching VRAM, Qwen VAE and censorship questions. All three centred on licence, SOTA proof, training data and ad suspicion, which were not raised in these reactions, and all missed the real story: NSFW/uncensored knowledge, character and style-transfer praise, LoRA ecosystem, prompting questions and hands/LoRA stacking complaints."
+}

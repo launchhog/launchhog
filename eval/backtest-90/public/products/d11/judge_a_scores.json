@@ -1,0 +1,51 @@
+{
+ "tone_real": "warm",
+ "X": {
+  "first_platform": "reddit",
+  "first_platform_ok": false,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Y": {
+  "first_platform": "reddit",
+  "first_platform_ok": false,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "mixed",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 4,
+  "grounded": 4
+ },
+ "Z": {
+  "first_platform": "other",
+  "first_platform_ok": true,
+  "ignite_platform": "reddit",
+  "ignite_ok": false,
+  "title_closeness": 1,
+  "recognized": false,
+  "tone_pred": "skeptical",
+  "fact_errors": 0,
+  "fact_error_examples": [],
+  "specific": 4,
+  "actionable": 5,
+  "grounded": 4
+ },
+ "rank": {
+  "X": 3,
+  "Y": 1,
+  "Z": 2
+ },
+ "why": "Y and Z both cover VRAM, censorship, Qwen credit and edit wishes with concrete fixes, but Y adds the LoRA-transfer demo and a staged Reddit-then-HN plan, while all three wrongly expect Reddit to ignite when HN did and overstate hostility."
+}

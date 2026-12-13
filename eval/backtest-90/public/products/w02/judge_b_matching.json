@@ -1,0 +1,838 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O1"
+   },
+   {
+    "n": 5,
+    "match": "O2"
+   },
+   {
+    "n": 6,
+    "match": "O3"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O7"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P4"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P4"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison vs LLM judge, libraries, classifiers",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "integration quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "security & data section",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "document edit/retrain/threshold/feedback loop",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "explain debate, base model, inspect data, link paper",
+    "theme": "O2"
+   },
+   {
+    "ref": "O6",
+    "text": "one baseline, benchmark, failure definition",
+    "theme": "O3"
+   },
+   {
+    "ref": "O7",
+    "text": "prices and free-tier limits",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "scope PH page to Evals & Guardrails",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "integration quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "data and hosting statement",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "consistent numbers, link paper, source multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K4",
+    "text": "document guardrail-wrong handling, retrain",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "prices on Pricing page",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "demo video and try-without-setup example",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "comparison page",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "scope PH page",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "end-to-end load test of signup/training",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check vs ASP.NET Kestrel",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit base model",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "line up design partners to post catches",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "quickstart with code sample",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "data-handling paragraph",
+    "theme": "O7"
+   },
+   {
+    "ref": "G3",
+    "text": "consistent sourced numbers",
+    "theme": "O3"
+   },
+   {
+    "ref": "G4",
+    "text": "document edit/retrain/threshold loop",
+    "theme": "O1"
+   },
+   {
+    "ref": "G5",
+    "text": "60-second demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "visible prices",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O7"
+    },
+    {
+     "n": 3,
+     "match": "O3"
+    },
+    {
+     "n": 4,
+     "match": "O1"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O1"
+   },
+   {
+    "n": 5,
+    "match": "O3"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O8"
+   },
+   {
+    "n": 12,
+    "match": "O6"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O7"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O2"
+   },
+   {
+    "n": 18,
+    "match": "O4"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "off"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P4"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "P1"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P2"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison block vs LLM judge and guard models",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "mechanism paragraph and diagram, link paper",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "integration page plus data/export/self-host paragraph",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "publish FP/FN, block behaviour, label-and-retrain",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "one baseline, named eval set, source multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "O6",
+    "text": "prices, export/ownership line, PH offer",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "load test, progress state, pre-trained examples",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "state what is open vs hosted value",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "one baseline, held-out eval set, fix latency",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "remove or source simulation figures",
+    "theme": "O3"
+   },
+   {
+    "ref": "K3",
+    "text": "publish FP/FN rates, shadow mode",
+    "theme": "O3"
+   },
+   {
+    "ref": "K4",
+    "text": "integration page",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "data page incl export/self-host",
+    "theme": "O7"
+   },
+   {
+    "ref": "K6",
+    "text": "prices and PH offer",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "mechanism paragraph with debate rule and base model",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "pre-trained example guardrails",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "load test train/deploy",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "demo video and docs",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit base models",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "name check, reconsider vibe-training",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "rewrite post in own words, authors in thread",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "test links on clean browser/mobile",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "confirm launch/research date",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O3"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O4"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O3"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O7"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "O1"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison vs guard models, judge, DIY with number",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "consistent baseline, link paper table",
+    "theme": "O3"
+   },
+   {
+    "ref": "O3",
+    "text": "data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "quickstart and demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "show prices/free-tier limits",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "precision/recall, test on own examples, shadow mode",
+    "theme": "O4"
+   },
+   {
+    "ref": "O8",
+    "text": "footnote or remove simulation multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K1",
+    "text": "one baseline label, benchmark linked",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "data page incl ownership/self-host",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "quickstart API/SDK",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "prices visible",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "comparison incl small model",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "limitations, false-block rate, shadow mode",
+    "theme": "O3"
+   },
+   {
+    "ref": "K8",
+    "text": "real p50/p95 latency",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "footnote simulation multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "credit base models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "G2",
+    "text": "quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "consistent baseline, linked table",
+    "theme": "O3"
+   },
+   {
+    "ref": "G4",
+    "text": "price",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "precision/recall and weak spots",
+    "theme": "O3"
+   },
+   {
+    "ref": "G6",
+    "text": "footnote simulation numbers",
+    "theme": "O3"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O7"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O3"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O3"
+    },
+    {
+     "n": 6,
+     "match": "O3"
+    }
+   ]
+  }
+ },
+ "notes": "All three converged on the same core (baseline/benchmark proof, data hosting/export, debate mechanism, feedback on wrong guardrails); Y covered the most real themes (debate bias, guardrail conflict, vague-policy sensitivity, export) while Z alone called the need strong, matching reality. All missed that the reception was overwhelmingly warm, that the always-on/no-sampling economics would be the headline praise, and that the big later spread came from the Simulation product (digital twin, replaying failures, checking world state) via X, which no review anticipated; integration, pricing and comparison worries never surfaced."
+}

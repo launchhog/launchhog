@@ -1,0 +1,831 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O6"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "O4"
+   },
+   {
+    "n": 5,
+    "match": "O3"
+   },
+   {
+    "n": 6,
+    "match": "O15"
+   },
+   {
+    "n": 7,
+    "match": "O7"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O6"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O2"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O15"
+   },
+   {
+    "n": 14,
+    "match": "O8"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O5"
+   },
+   {
+    "n": 18,
+    "match": "O10"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P2"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "benchmark llama.cpp and oMLX",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "TTFT table, prefix cache",
+    "theme": "O6"
+   },
+   {
+    "ref": "O3",
+    "text": "measure 16/24GB Macs",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "README SSD read-only line",
+    "theme": "O4"
+   },
+   {
+    "ref": "O5",
+    "text": "write post yourself",
+    "theme": "O3"
+   },
+   {
+    "ref": "O6",
+    "text": "state scope",
+    "theme": "O15"
+   },
+   {
+    "ref": "O8",
+    "text": "fix ollama run /api/show",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "benchmark table",
+    "theme": "O2"
+   },
+   {
+    "ref": "K2",
+    "text": "measure 16/24GB or label estimated",
+    "theme": "O5"
+   },
+   {
+    "ref": "K3",
+    "text": "fix ollama run",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "pick one MTP story",
+    "theme": "O8"
+   },
+   {
+    "ref": "K5",
+    "text": "TTFT table",
+    "theme": "O6"
+   },
+   {
+    "ref": "K6",
+    "text": "SSD line, telemetry",
+    "theme": "O4"
+   },
+   {
+    "ref": "K7",
+    "text": "explain decimal GB",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "say who hosts mirror",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "credit prior work",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "clean Mac test",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "own voice",
+    "theme": "O3"
+   },
+   {
+    "ref": "G1",
+    "text": "head-to-head",
+    "theme": "O2"
+   },
+   {
+    "ref": "G2",
+    "text": "measure tiers",
+    "theme": "O5"
+   },
+   {
+    "ref": "G3",
+    "text": "fix validator",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "tool calling/prefill",
+    "theme": "O6"
+   },
+   {
+    "ref": "G5",
+    "text": "one MTP story",
+    "theme": "O8"
+   },
+   {
+    "ref": "G6",
+    "text": "state scope",
+    "theme": "O15"
+   }
+  ],
+  "alt": [
+   "A7",
+   "A10",
+   "A12"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O2"
+    },
+    {
+     "n": 2,
+     "match": "O5"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O6"
+    },
+    {
+     "n": 5,
+     "match": "O8"
+    },
+    {
+     "n": 6,
+     "match": "O15"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O5"
+   },
+   {
+    "n": 3,
+    "match": "O4"
+   },
+   {
+    "n": 4,
+    "match": "O3"
+   },
+   {
+    "n": 5,
+    "match": "O6"
+   },
+   {
+    "n": 6,
+    "match": "O15"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "O7"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O8"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O5"
+   },
+   {
+    "n": 19,
+    "match": "O10"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P3"
+   },
+   {
+    "n": 7,
+    "match": "P1"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "Compared with section",
+    "theme": "O2"
+   },
+   {
+    "ref": "O2",
+    "text": "measure 16/24GB",
+    "theme": "O5"
+   },
+   {
+    "ref": "O3",
+    "text": "SSD wear paragraph",
+    "theme": "O4"
+   },
+   {
+    "ref": "O4",
+    "text": "write post yourself",
+    "theme": "O3"
+   },
+   {
+    "ref": "O5",
+    "text": "say what it is good for",
+    "theme": "O6"
+   },
+   {
+    "ref": "O6",
+    "text": "scope and roadmap",
+    "theme": "O15"
+   },
+   {
+    "ref": "O7",
+    "text": "measure on 128GB vs oMLX",
+    "theme": "O2"
+   },
+   {
+    "ref": "O8",
+    "text": "fix /api/show, test macOS",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "measure 16/24GB",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "Compared with table",
+    "theme": "O2"
+   },
+   {
+    "ref": "K3",
+    "text": "credit prior art",
+    "theme": "O1"
+   },
+   {
+    "ref": "K4",
+    "text": "fix /api/show",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "test macOS 14/15",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "clean machine path",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "SSD paragraph",
+    "theme": "O4"
+   },
+   {
+    "ref": "K8",
+    "text": "settle MTP story",
+    "theme": "O8"
+   },
+   {
+    "ref": "K9",
+    "text": "explain n-gram table",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "what it is for line",
+    "theme": "O6"
+   },
+   {
+    "ref": "K11",
+    "text": "own voice",
+    "theme": "O3"
+   },
+   {
+    "ref": "K12",
+    "text": "check name",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "benchmark command",
+    "theme": "O2"
+   }
+  ],
+  "alt": [
+   "A6",
+   "A7",
+   "A8",
+   "A10",
+   "A12"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O5"
+   },
+   {
+    "n": 2,
+    "match": "O1"
+   },
+   {
+    "n": 3,
+    "match": "O4"
+   },
+   {
+    "n": 4,
+    "match": "O10"
+   },
+   {
+    "n": 5,
+    "match": "O8"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O15"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   },
+   {
+    "n": 11,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "measured headline, estimates labelled",
+    "theme": "O5"
+   },
+   {
+    "ref": "O2",
+    "text": "Why not X benchmark section",
+    "theme": "O2"
+   },
+   {
+    "ref": "O4",
+    "text": "disk and download up front",
+    "theme": "O10"
+   },
+   {
+    "ref": "O5",
+    "text": "pick one MTP story",
+    "theme": "O8"
+   },
+   {
+    "ref": "O6",
+    "text": "ship fix or qualify",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "measured headline",
+    "theme": "O5"
+   },
+   {
+    "ref": "K2",
+    "text": "real run on 16/24/32GB",
+    "theme": "O5"
+   },
+   {
+    "ref": "K3",
+    "text": "MTP wording",
+    "theme": "O8"
+   },
+   {
+    "ref": "K4",
+    "text": "ollama fix",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "head-to-head llama.cpp",
+    "theme": "O2"
+   },
+   {
+    "ref": "K6",
+    "text": "disk, download, external SSD",
+    "theme": "O10"
+   },
+   {
+    "ref": "K7",
+    "text": "SSD wear check",
+    "theme": "O4"
+   },
+   {
+    "ref": "K8",
+    "text": "mirror owner",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "n-gram, decimal GB",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "demo recording",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit in README",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "clean machine test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "claims vs measurements",
+    "theme": "O5"
+   },
+   {
+    "ref": "G2",
+    "text": "MTP contradiction",
+    "theme": "O8"
+   },
+   {
+    "ref": "G3",
+    "text": "Ollama CLI",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "comparison table",
+    "theme": "O2"
+   },
+   {
+    "ref": "G5",
+    "text": "disk and download",
+    "theme": "O10"
+   },
+   {
+    "ref": "G6",
+    "text": "demo",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A6",
+   "A12",
+   "A13"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O5"
+    },
+    {
+     "n": 2,
+     "match": "O8"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O2"
+    },
+    {
+     "n": 5,
+     "match": "O10"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "X and Y came closest: they hit the dominant 'yet another repo / compare to others', AI-written README, SSD wear and 16GB-from-one-machine themes; Z missed the README and wider-repo themes. All missed energy use, native app, USB-disk crawl, and none predicted the named sibling repos (mlx-moe-offload, streamlx) as the top thread."
+}

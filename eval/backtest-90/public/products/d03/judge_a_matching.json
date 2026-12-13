@@ -1,0 +1,815 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O1"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "O5"
+   },
+   {
+    "n": 13,
+    "match": "O1"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "off"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P1"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "P1"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "why-not section",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "example parts with measured dims",
+    "theme": "O3"
+   },
+   {
+    "ref": "O3",
+    "text": "publish token cost",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "test install on OSes",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "what runs note",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "write post yourself",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "list tested agents",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "example parts with measurements",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "clean OS tests",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "tokens and cost table",
+    "theme": "O7"
+   },
+   {
+    "ref": "K4",
+    "text": "credit build123d",
+    "theme": "O4"
+   },
+   {
+    "ref": "K5",
+    "text": "why-not section",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "what runs note",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "explain refs and URDF",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "list agents",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "links resolve",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "write post yourself",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "photo of real part",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "example gallery",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "test quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "cost table",
+    "theme": "O7"
+   },
+   {
+    "ref": "G4",
+    "text": "show measured dimensions",
+    "theme": "O1"
+   },
+   {
+    "ref": "G5",
+    "text": "why-not README",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "skills auditable",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A6"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O3"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O7"
+    },
+    {
+     "n": 4,
+     "match": "O1"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "O1"
+   },
+   {
+    "n": 2,
+    "match": "O7"
+   },
+   {
+    "n": 3,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O5"
+   },
+   {
+    "n": 16,
+    "match": "O7"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "O1"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "O1"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "P1"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P1"
+   },
+   {
+    "n": 10,
+    "match": "P1"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "examples gallery with photos",
+    "theme": "O3"
+   },
+   {
+    "ref": "O2",
+    "text": "what it costs table",
+    "theme": "O7"
+   },
+   {
+    "ref": "O3",
+    "text": "what you get over bare agent",
+    "theme": "none"
+   },
+   {
+    "ref": "O4",
+    "text": "explain ref stability",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "reword fully local",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "test quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "reframe not never learn CAD",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "write post yourself",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "examples gallery",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "token cost per part",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "over bare agent section",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "explain refs and checks",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "reword fully local",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "OS support stated",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "credit build123d",
+    "theme": "O4"
+   },
+   {
+    "ref": "K8",
+    "text": "demo GIF and links",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "write post, be in thread",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O1"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O2"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "O1"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O5"
+   },
+   {
+    "n": 12,
+    "match": "O5"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "none"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P4"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "side-by-side with/without",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "examples gallery",
+    "theme": "O3"
+   },
+   {
+    "ref": "O3",
+    "text": "measure tokens and cost",
+    "theme": "O7"
+   },
+   {
+    "ref": "O6",
+    "text": "clean installs",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "show printed parts, good/not good",
+    "theme": "O3"
+   },
+   {
+    "ref": "O8",
+    "text": "read subreddit rules",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "examples folder",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "photo of printed part",
+    "theme": "O3"
+   },
+   {
+    "ref": "K3",
+    "text": "README over just prompting",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "token cost table",
+    "theme": "O7"
+   },
+   {
+    "ref": "K5",
+    "text": "supported OS tested",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "time to first part",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "good at / not good at",
+    "theme": "O1"
+   },
+   {
+    "ref": "K8",
+    "text": "data sentence",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "why build123d",
+    "theme": "O4"
+   },
+   {
+    "ref": "K10",
+    "text": "credit build123d",
+    "theme": "O4"
+   },
+   {
+    "ref": "K11",
+    "text": "links and quickstart tested",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "read sub rules",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "examples gallery",
+    "theme": "O3"
+   },
+   {
+    "ref": "G2",
+    "text": "value over prompt",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "token cost",
+    "theme": "O7"
+   },
+   {
+    "ref": "G4",
+    "text": "OS tests",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "limits section",
+    "theme": "O1"
+   },
+   {
+    "ref": "G6",
+    "text": "credit build123d",
+    "theme": "O4"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2",
+   "A6"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O3"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O7"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O1"
+    },
+    {
+     "n": 6,
+     "match": "O4"
+    }
+   ]
+  }
+ },
+ "notes": "Z and X were closest: both hit spatial-reasoning doubts (O1), proof/examples (O3) and token cost (O7), and named Zoo, OpenSCAD+LLM and conventional CAD. All missed the premise objection that text is too imprecise for professionals (mostly), the hardware-engineer GUI wish (O6), the 'which engine' confusion as a real complaint, and the later-version praise (P3) and the foundation-for-others praise (P6)."
+}

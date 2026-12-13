@@ -1,0 +1,31 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "quality", "text": "LLMs are weak at spatial reasoning; generated geometry is often wrong (e.g. misunderstood servos, wrong parts) and needs heavy manual checking and re-explaining, especially for complex assemblies where edits must be aware of other parts.", "items": ["c6", "c13", "c18", "c25", "c26", "c41"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O2", "type": "objection", "kind": "premise", "text": "Why describe CAD in text at all: language is imprecise, a usable prompt must be so detailed (and needs expert vocabulary) that modelling it yourself is faster; fine for hobbyists, not for professional engineers.", "items": ["c14", "c17", "c21", "c27", "c51"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O3", "type": "objection", "kind": "proof", "text": "Doubts about the evidence: demo/benchmark prompts are far more detailed than shown, benchmark parts have missing dimensions, overlapping gussets and holes that do not go through; wants non-cherry-picked benchmarks.", "items": ["c14", "c22", "c24", "c51"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O4", "type": "objection", "kind": "how", "text": "Unclear what the CAD engine is (does the LLM write STEP directly?); answer had to be dug out of requirements.txt (build123d on OpenCascade).", "items": ["c15", "c32", "c63"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O5", "type": "objection", "kind": "how", "text": "Questions about what it can do: are outputs editable later in SolidWorks, can it make meshes, segment areas, fill voids, go 2D to 3D and back, make a vehicle.", "items": ["c35", "c36", "c39"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O6", "type": "objection", "kind": "wish", "text": "A terminal coding agent built for software engineers is the wrong interface for hardware engineers; wants a CAD app with sketching, hand-editable feature tree / GUI alongside text, FEA and drawings.", "items": ["c3", "c49"], "major": true, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O7", "type": "objection", "kind": "price", "text": "Burns through tokens heavily; long context compacts even on small files.", "items": ["c53"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O8", "type": "objection", "kind": "quality", "text": "Bug from use: the part was rotated 90 degrees in the viewer versus what the AI believed its orientation was.", "items": ["c20"], "major": false, "inferable": false, "product_level": true, "acknowledged": false},
+ {"id": "O9", "type": "objection", "kind": "wish", "text": "Wants the same approach for other domains: PCBs/circuitry and buildings (Bonsai/FreeCAD with IFC).", "items": ["c23", "c47"], "major": false, "inferable": true, "product_level": true, "acknowledged": false},
+ {"id": "O10", "type": "objection", "kind": "meta", "text": "Posting a Codex tool in a Claude community is lame.", "items": ["c38"], "major": false, "inferable": true, "product_level": false, "acknowledged": false},
+ {"id": "P1", "type": "praise", "text": "Exciting that coding agents can now produce real CAD from plain English: open source, fully local, broad exports (STEP/STL/DXF/GLB/3MF), URDF for robots, a full robot arm demo.", "items": ["c1", "c4", "c5", "c7", "c8", "c9", "c11", "c12", "c65", "c69"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Works surprisingly well in hands-on use and is powerful even if imperfect; useful for annoying simple shapes and as a starting point.", "items": ["c6", "c18", "c20", "c52", "c53"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Mechanism validation, animated STEP assemblies (meshing planetary gears), manufacturability checks and drawings added in later versions impress.", "items": ["c2", "c7", "c9"], "major": true, "inferable": false},
+ {"id": "P4", "type": "praise", "text": "The render-snapshots-and-inspect-from-several-angles feedback loop is the right trick and gives much better results.", "items": ["c19", "c28", "c29", "c40", "c54"], "major": true, "inferable": true},
+ {"id": "P5", "type": "praise", "text": "Works from images and drawings, e.g. a blueprint or a YouTube reference turned into a 3D model.", "items": ["c6", "c9", "c37"], "major": true, "inferable": true},
+ {"id": "P6", "type": "praise", "text": "Became a foundation others build on (25k+ stars, a hardware-engineer app built on top, skills worth borrowing).", "items": ["c3", "c46"], "major": true, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Heavy enthusiasm on X (c1, c2, c4, c5, c7-c9) and many HN users already doing LLM-driven CAD themselves (c18, c19, c21, c40, c41, c53, c54) outweigh the premise doubters who say text is too imprecise for CAD (c14, c17, c27, c51).",
+ "alternatives": [
+  {"id": "A1", "name": "Zoo (zoo.dev)", "items": ["c13"]},
+  {"id": "A2", "name": "Claude/LLM + OpenSCAD", "items": ["c18", "c19", "c21", "c53"]},
+  {"id": "A3", "name": "cordyceps", "items": ["c40"]},
+  {"id": "A4", "name": "openscad-studio", "items": ["c41"]},
+  {"id": "A5", "name": "Adam in Onshape", "items": ["c6"]},
+  {"id": "A6", "name": "Modelling the part yourself in conventional CAD", "items": ["c14", "c51"]},
+  {"id": "A7", "name": "Printytron", "items": ["c50"]}
+ ],
+ "users": "Hobbyists and makers 3D-printing custom parts (adapters, enclosures, holders), robotics builders, and software engineers new to CAD who already use Claude Code or Codex; one hardware-minded fan built a GUI app on top for hardware engineers."
+}

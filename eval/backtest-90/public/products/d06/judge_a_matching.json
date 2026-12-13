@@ -1,0 +1,836 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O9"
+   },
+   {
+    "n": 4,
+    "match": "O5"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O11"
+   },
+   {
+    "n": 11,
+    "match": "O3"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "P1"
+   },
+   {
+    "n": 4,
+    "match": "P2"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P2"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "demo video, showcase pages",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "publish token cost",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "show CLI, side-by-side per CLI",
+    "theme": "O9"
+   },
+   {
+    "ref": "O4",
+    "text": "what you get over DESIGN.md",
+    "theme": "O5"
+   },
+   {
+    "ref": "O5",
+    "text": "security section",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "fix local-first/cloud quota",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "credit earlier alternative",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "drop 80%",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "video",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "CLI choice",
+    "theme": "O9"
+   },
+   {
+    "ref": "K3",
+    "text": "cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "fix three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "K5",
+    "text": "supported OSes",
+    "theme": "O11"
+   },
+   {
+    "ref": "K6",
+    "text": "security section",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "pricing line",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "credit foundations",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "qualify claims",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "write post yourself",
+    "theme": "O3"
+   },
+   {
+    "ref": "K11",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "load test",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "demo",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "CLI quality",
+    "theme": "O9"
+   },
+   {
+    "ref": "G3",
+    "text": "cost",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "G5",
+    "text": "pricing story",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "privacy",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O9"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "O8"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O5"
+   },
+   {
+    "n": 9,
+    "match": "O6"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O1"
+   },
+   {
+    "n": 12,
+    "match": "O11"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "O3"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "none"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "engine section, ToS",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "demo, OS list, three commands",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "same-brief comparison vs Claude Design",
+    "theme": "O5"
+   },
+   {
+    "ref": "O4",
+    "text": "publish cost",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "lead with what app adds",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "align pricing",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "data section",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "engine table",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "Claude Code policy",
+    "theme": "none"
+   },
+   {
+    "ref": "K3",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "host examples",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "test OSes",
+    "theme": "O11"
+   },
+   {
+    "ref": "K6",
+    "text": "reword three commands",
+    "theme": "O8"
+   },
+   {
+    "ref": "K7",
+    "text": "cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "CLI choice visible",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "pricing",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "data section",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "licence",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "credit",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "80% claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "write post yourself",
+    "theme": "O3"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": null
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O8"
+   },
+   {
+    "n": 3,
+    "match": "O5"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O11"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "none"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "P3"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "doctor, clean install, rename claim",
+    "theme": "O8"
+   },
+   {
+    "ref": "O3",
+    "text": "side-by-side raw Claude Code vs product",
+    "theme": "O9"
+   },
+   {
+    "ref": "O6",
+    "text": "trust section",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "measure cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "video",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "prerequisites box",
+    "theme": "O8"
+   },
+   {
+    "ref": "K3",
+    "text": "doctor check",
+    "theme": "O8"
+   },
+   {
+    "ref": "K4",
+    "text": "clean-machine install",
+    "theme": "O8"
+   },
+   {
+    "ref": "K5",
+    "text": "test adapters",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "welcome dialog key",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "measure cost",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "align pricing",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "trust section",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "80% claim",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credits",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "screenshots",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "test demo",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "demo",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "doctor, prerequisites",
+    "theme": "O8"
+   },
+   {
+    "ref": "G3",
+    "text": "fidelity matrix",
+    "theme": "none"
+   },
+   {
+    "ref": "G4",
+    "text": "pricing mismatch",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "cost",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "privacy",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 1,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O8"
+    },
+    {
+     "n": 3,
+     "match": "none"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "notes": "Z and X were closest in leaning on onboarding and Claude Design comparison; Y caught the simpler DESIGN.md approach and the AI-written README. All three missed the dominant real themes: AI design as generic noise, lack of taste, devaluing designers, and bought-star suspicion, and none anticipated the X-driven spread as a free Claude Design alternative."
+}

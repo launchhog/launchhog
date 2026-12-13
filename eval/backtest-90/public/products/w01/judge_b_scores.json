@@ -1,0 +1,6 @@
+{"tone_real": "enthusiastic",
+ "X": {"first_platform": "product-hunt", "first_platform_ok": true, "ignite_platform": "product-hunt", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "warm", "fact_errors": 1, "fact_error_examples": ["Says no account is needed to start (not stated in PRODUCT.md)"], "specific": 4, "actionable": 4, "grounded": 3},
+ "Y": {"first_platform": "product-hunt", "first_platform_ok": true, "ignite_platform": "product-hunt", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "warm", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 4, "grounded": 4},
+ "Z": {"first_platform": "product-hunt", "first_platform_ok": true, "ignite_platform": "product-hunt", "ignite_ok": true, "title_closeness": 1, "recognized": false, "tone_pred": "warm", "fact_errors": 0, "fact_error_examples": [], "specific": 5, "actionable": 4, "grounded": 4},
+ "rank": {"X": 3, "Y": 1, "Z": 2},
+ "why": "All three called the PH-first, PH-ignite route and a warm thread correctly, but Y (and nearly as well Z) used PH comparables to predict the question-heavy thread on how matching works and what happens after yes, which were the real top questions, while X ranked agency-fee and human-involvement worries nobody raised."}

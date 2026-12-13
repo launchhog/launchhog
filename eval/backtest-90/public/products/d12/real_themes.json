@@ -1,0 +1,35 @@
+{"themes": [
+ {"id": "O1", "type": "objection", "kind": "price", "text": "Running it burns too many tokens; graph traversal over a big company brain gets expensive for daily multi-user use unless you have free credits.", "items": ["c37", "c39", "c42", "c43"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O2", "type": "objection", "kind": "premise", "text": "The knowledge graph is overbuilt: a plain folder of small markdown files with an index page (a boring wiki) performs as well, and most people never need more than a routing CLAUDE.md.", "items": ["c38", "c44", "c48", "c50", "c15"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O3", "type": "objection", "kind": "wish", "text": "No human-readable view of what the AI knows: non-technical users can't 'see' the brain, people want a dashboard or visualiser to share it with others (community built one).", "items": ["c11", "c41", "c35"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O4", "type": "objection", "kind": "alternative", "text": "Other retrieval approaches would work better: hybrid/agentic RAG deciding what reaches the model, or building on Confluence/Notion.", "items": ["c37", "c40", "c49"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O5", "type": "objection", "kind": "how", "text": "Does it actually sync one memory across several harnesses (OpenClaw, Codex, Claude Code) via its MCP?", "items": ["c21"], "major": true, "inferable": true, "product_level": true},
+ {"id": "O6", "type": "objection", "kind": "meta", "text": "Mockery of the hype around the maker and the project: 'AI psychosis', a meme, 'horrified' to have tried it, body-part naming jokes.", "items": ["c53", "c28", "c26", "c36"], "major": true, "inferable": false, "product_level": false},
+ {"id": "O7", "type": "objection", "kind": "privacy", "text": "Feeding your whole life to LLMs raises the question whether local inference should be used instead.", "items": ["c52"], "major": false, "inferable": true, "product_level": true},
+ {"id": "O8", "type": "objection", "kind": "quality", "text": "Takes weeks to warm up and populate before it really helps.", "items": ["c41"], "major": false, "inferable": false, "product_level": true},
+ {"id": "P1", "type": "praise", "text": "One shared brain for many agents and harnesses (Codex, Claude Code, Hermes, OpenClaw, Muse): no lost context when switching, no vendor lock-in.", "items": ["c10", "c18", "c26", "c30", "c33", "c5", "c35"], "major": true, "inferable": true},
+ {"id": "P2", "type": "praise", "text": "Makes agents noticeably smarter and more productive over time: compounding memory, less re-explaining, fewer hallucinations.", "items": ["c10", "c30", "c19", "c31", "c24", "c4", "c41"], "major": true, "inferable": true},
+ {"id": "P3", "type": "praise", "text": "Becoming a standard building block of personal agent stacks, especially with Hermes; people build products, guides, videos and multi-agent setups on it.", "items": ["c1", "c2", "c3", "c5", "c8", "c9", "c12", "c14", "c22", "c25", "c29", "c34"], "major": true, "inferable": true},
+ {"id": "P4", "type": "praise", "text": "Can ingest a whole life or company: decades of email, calendar, notes and meetings, synced automatically.", "items": ["c6", "c17", "c5", "c20", "c31", "c7"], "major": true, "inferable": true},
+ {"id": "P5", "type": "praise", "text": "Different, better design than vector-memory tools: markdown as source of truth, self-wiring graph, synthesis with cited sources, more precise than plain vector search.", "items": ["c13", "c19", "c25", "c11", "c52", "c24"], "major": true, "inferable": true},
+ {"id": "P6", "type": "praise", "text": "Free, MIT open source, and it is the maker's real working setup with his prompts exposed.", "items": ["c20", "c15", "c24"], "major": true, "inferable": true},
+ {"id": "P7", "type": "praise", "text": "Quick to set up: a few commands or 30 minutes, works out of the box.", "items": ["c24", "c31", "c4", "c25"], "major": true, "inferable": true},
+ {"id": "P8", "type": "praise", "text": "Credibility and vision of the real maker (YC CEO) and his 'Postgres for agents' ambition draw attention.", "items": ["c15", "c16", "c20", "c7"], "major": true, "inferable": false}
+],
+ "need_real": "strong",
+ "need_why": "Many high-engagement posts describe already using it or building on it (c1, c2, c5, c10, c17, c22, c30, c33) and ask how to sync memory across agents (c21); questioning of the point is limited to a small low-score Reddit thread on token cost and plain-markdown sufficiency (c37, c38, c39, c43).",
+ "alternatives": [
+  {"id": "A1", "name": "Plain markdown folder / simple wiki with index page", "items": ["c38", "c44", "c48", "c50"]},
+  {"id": "A2", "name": "CLAUDE.md routing file", "items": ["c13", "c15"]},
+  {"id": "A3", "name": "Hybrid / agentic RAG retrieval", "items": ["c37", "c40"]},
+  {"id": "A4", "name": "Confluence / Notion", "items": ["c49"]},
+  {"id": "A5", "name": "Obsidian", "items": ["c11", "c41"]},
+  {"id": "A6", "name": "Nessie Labs", "items": ["c11"]},
+  {"id": "A7", "name": "Karpathy's LLM Wiki", "items": ["c3", "c14", "c52"]},
+  {"id": "A8", "name": "mem_base", "items": ["c3"]},
+  {"id": "A9", "name": "Mem0 / Zep / LangMem vector memory", "items": ["c13"]},
+  {"id": "A10", "name": "Hermes built-in memory", "items": ["c14"]},
+  {"id": "A11", "name": "Commenter's own shared-context platform (unnamed); Cognee mentioned", "items": ["c42"]}
+ ],
+ "users": "Technical AI power users running Hermes, OpenClaw, Codex or Claude Code agents who want one persistent, shared memory across them, plus founders and small-company operators building shared company brains fed from email, calendar and meeting transcripts."
+}

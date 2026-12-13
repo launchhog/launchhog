@@ -1,0 +1,837 @@
+{
+ "themes_file": "themes.json",
+ "X": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O2"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "O3"
+   },
+   {
+    "n": 6,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O8"
+   },
+   {
+    "n": 12,
+    "match": "O6"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "O7"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 17,
+    "match": "O2"
+   },
+   {
+    "n": 18,
+    "match": "O4"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 21,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 22,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P4"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "P2"
+   },
+   {
+    "n": 4,
+    "match": "none"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "P1"
+   },
+   {
+    "n": 7,
+    "match": "P1"
+   },
+   {
+    "n": 8,
+    "match": "none"
+   },
+   {
+    "n": 9,
+    "match": "P2"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison block vs judge/guardrails",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "mechanism paragraph + diagram",
+    "theme": "O2"
+   },
+   {
+    "ref": "O3",
+    "text": "integration + data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "publish precision/recall, block behavior",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "one baseline, name eval set",
+    "theme": "O3"
+   },
+   {
+    "ref": "O6",
+    "text": "pricing on page",
+    "theme": "none"
+   },
+   {
+    "ref": "O7",
+    "text": "load test, example guardrails",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "say what is open vs hosted",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "one baseline, held-out eval",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "remove unsourced multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K3",
+    "text": "FP/FN rates",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "integration page",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "data page, export/self-host",
+    "theme": "O7"
+   },
+   {
+    "ref": "K6",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "mechanism paragraph",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "pretrained example guardrails",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "load test",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit base models",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K13",
+    "text": "rewrite post",
+    "theme": "none"
+   },
+   {
+    "ref": "K14",
+    "text": "test links",
+    "theme": "none"
+   },
+   {
+    "ref": "K15",
+    "text": "confirm dates",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1"
+  ],
+  "diag": null
+ },
+ "Y": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "O1"
+   },
+   {
+    "n": 5,
+    "match": "O2"
+   },
+   {
+    "n": 6,
+    "match": "O3"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 13,
+    "match": "O7"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "O7"
+   },
+   {
+    "n": 17,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 18,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 19,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 20,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P4"
+   },
+   {
+    "n": 2,
+    "match": "P4"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "P2"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   },
+   {
+    "n": 7,
+    "match": "P4"
+   },
+   {
+    "n": 8,
+    "match": "P1"
+   },
+   {
+    "n": 9,
+    "match": "none"
+   },
+   {
+    "n": 10,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison on site",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "integration quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "O3",
+    "text": "security and data section",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "document edit/retrain/flag mode",
+    "theme": "O1"
+   },
+   {
+    "ref": "O5",
+    "text": "mechanism paragraph",
+    "theme": "O2"
+   },
+   {
+    "ref": "O6",
+    "text": "one baseline, benchmark, failure def",
+    "theme": "O3"
+   },
+   {
+    "ref": "O7",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "O8",
+    "text": "scope PH page",
+    "theme": "none"
+   },
+   {
+    "ref": "K1",
+    "text": "quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K2",
+    "text": "data statement",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "consistent numbers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K4",
+    "text": "wrong guardrail handling",
+    "theme": "O1"
+   },
+   {
+    "ref": "K5",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "comparison",
+    "theme": "none"
+   },
+   {
+    "ref": "K8",
+    "text": "scope PH page",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "end-to-end test",
+    "theme": "none"
+   },
+   {
+    "ref": "K10",
+    "text": "name check",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "credit base model",
+    "theme": "none"
+   },
+   {
+    "ref": "K12",
+    "text": "early users post catches",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "integration quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "G2",
+    "text": "data/hosting paragraph",
+    "theme": "O7"
+   },
+   {
+    "ref": "G3",
+    "text": "baseline and sourcing",
+    "theme": "O3"
+   },
+   {
+    "ref": "G4",
+    "text": "correction loop docs",
+    "theme": "O1"
+   },
+   {
+    "ref": "G5",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "G6",
+    "text": "prices",
+    "theme": "none"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "mixed",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "none"
+    },
+    {
+     "n": 2,
+     "match": "O7"
+    },
+    {
+     "n": 3,
+     "match": "O3"
+    },
+    {
+     "n": 4,
+     "match": "O1"
+    },
+    {
+     "n": 5,
+     "match": "none"
+    },
+    {
+     "n": 6,
+     "match": "none"
+    }
+   ]
+  }
+ },
+ "Z": {
+  "objections": [
+   {
+    "n": 1,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 2,
+    "match": "O3"
+   },
+   {
+    "n": 3,
+    "match": "O7"
+   },
+   {
+    "n": 4,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 5,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 6,
+    "match": "O2"
+   },
+   {
+    "n": 7,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 8,
+    "match": "O3"
+   },
+   {
+    "n": 9,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 10,
+    "match": "O7"
+   },
+   {
+    "n": 11,
+    "match": "O6"
+   },
+   {
+    "n": 12,
+    "match": "O1"
+   },
+   {
+    "n": 13,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 14,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 15,
+    "match": "none",
+    "why_none": "plausible"
+   },
+   {
+    "n": 16,
+    "match": "none",
+    "why_none": "plausible"
+   }
+  ],
+  "praise": [
+   {
+    "n": 1,
+    "match": "P1"
+   },
+   {
+    "n": 2,
+    "match": "P2"
+   },
+   {
+    "n": 3,
+    "match": "none"
+   },
+   {
+    "n": 4,
+    "match": "P1"
+   },
+   {
+    "n": 5,
+    "match": "none"
+   },
+   {
+    "n": 6,
+    "match": "none"
+   }
+  ],
+  "actions": [
+   {
+    "ref": "O1",
+    "text": "comparison with number vs small guard model",
+    "theme": "none"
+   },
+   {
+    "ref": "O2",
+    "text": "fix baseline label, link table",
+    "theme": "O3"
+   },
+   {
+    "ref": "O3",
+    "text": "data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "O4",
+    "text": "quickstart + demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "O5",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "O6",
+    "text": "precision/recall, shadow mode, test on own examples",
+    "theme": "O2"
+   },
+   {
+    "ref": "O8",
+    "text": "footnote multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K1",
+    "text": "one baseline",
+    "theme": "O3"
+   },
+   {
+    "ref": "K2",
+    "text": "data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "K3",
+    "text": "quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "K4",
+    "text": "demo video",
+    "theme": "none"
+   },
+   {
+    "ref": "K5",
+    "text": "prices",
+    "theme": "none"
+   },
+   {
+    "ref": "K6",
+    "text": "comparison",
+    "theme": "none"
+   },
+   {
+    "ref": "K7",
+    "text": "limitations, FP rate, shadow mode",
+    "theme": "O2"
+   },
+   {
+    "ref": "K8",
+    "text": "p50/p95 latency",
+    "theme": "none"
+   },
+   {
+    "ref": "K9",
+    "text": "footnote multipliers",
+    "theme": "O3"
+   },
+   {
+    "ref": "K10",
+    "text": "credit base models",
+    "theme": "none"
+   },
+   {
+    "ref": "K11",
+    "text": "test e2e",
+    "theme": "none"
+   },
+   {
+    "ref": "G1",
+    "text": "data page",
+    "theme": "O7"
+   },
+   {
+    "ref": "G2",
+    "text": "quickstart",
+    "theme": "none"
+   },
+   {
+    "ref": "G3",
+    "text": "baseline",
+    "theme": "O3"
+   },
+   {
+    "ref": "G4",
+    "text": "price",
+    "theme": "none"
+   },
+   {
+    "ref": "G5",
+    "text": "precision/recall",
+    "theme": "O2"
+   },
+   {
+    "ref": "G6",
+    "text": "simulation numbers",
+    "theme": "O3"
+   }
+  ],
+  "alt": [
+   "A1",
+   "A2"
+  ],
+  "diag": {
+   "need_pred": "strong",
+   "users_match": 2,
+   "gaps": [
+    {
+     "n": 1,
+     "match": "O7"
+    },
+    {
+     "n": 2,
+     "match": "none"
+    },
+    {
+     "n": 3,
+     "match": "O3"
+    },
+    {
+     "n": 4,
+     "match": "none"
+    },
+    {
+     "n": 5,
+     "match": "O2"
+    },
+    {
+     "n": 6,
+     "match": "O3"
+    }
+   ]
+  }
+ },
+ "notes": "Z was closest (strong need, caught the 43% proof, hosting/export, bias/false-positive and feedback-loop questions); Y next with the drift/feedback loop. All three missed that the real reaction was almost entirely warm and the engaged posts were about the later free Simulation plugin (repo digital twin, world-state checks, replay), plus drift, MCP, human-in-loop and subjective-task questions, and all over-predicted pricing/integration/name objections that never appeared."
+}

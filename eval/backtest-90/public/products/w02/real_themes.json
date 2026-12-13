@@ -1,0 +1,33 @@
+{"themes": [
+  {"id": "O1", "type": "objection", "kind": "how", "text": "How does it handle drift: when the agent's prompt or tool surface changes, or new edge cases appear after deployment, is retraining automatic, incremental, or a restart? Is there a feedback loop?", "items": ["c39", "c49", "c51", "c55"], "major": true, "inferable": true, "product_level": true},
+  {"id": "O2", "type": "objection", "kind": "how", "text": "How does the multi-agent debate establish ground truth and avoid inheriting one model's biases, and who is trusted when the small model and the LLM judge disagree on real traces?", "items": ["c18", "c20", "c52", "c56"], "major": true, "inferable": true, "product_level": true},
+  {"id": "O3", "type": "objection", "kind": "proof", "text": "Wants evidence behind the claims: what the 43% fewer failures is measured on, peer-reviewed science, and whether it really cuts hallucinations, cost and policy violations at scale.", "items": ["c23", "c27", "c28"], "major": true, "inferable": true, "product_level": true},
+  {"id": "O4", "type": "objection", "kind": "how", "text": "How sensitive is it to vague or underspecified descriptions, and how much iteration does a new plain-language guardrail need before it is usable (cold start)?", "items": ["c19", "c53"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O5", "type": "objection", "kind": "proof", "text": "How well does it perform on subjective tasks?", "items": ["c26"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O6", "type": "objection", "kind": "platform", "text": "Which models and modalities are supported: any LLM with fine-tuning, VLMs, audio, images or video pipelines?", "items": ["c32", "c43"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O7", "type": "objection", "kind": "privacy", "text": "Is the deployed small model hosted by the company or exportable? Deployment matters for sensitive data.", "items": ["c51"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O8", "type": "objection", "kind": "how", "text": "What happens when two guardrails conflict at runtime?", "items": ["c34"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O9", "type": "objection", "kind": "wish", "text": "Could it be offered as or used through an MCP?", "items": ["c35"], "major": false, "inferable": true, "product_level": true},
+  {"id": "O10", "type": "objection", "kind": "how", "text": "Are humans involved in the evals?", "items": ["c58"], "major": false, "inferable": true, "product_level": true},
+  {"id": "P1", "type": "praise", "text": "Always-on evaluation of every interaction instead of sampling; small fast models fix the cost and latency economics of LLM-as-judge, and sub-100ms makes real-time guardrails usable.", "items": ["c18", "c19", "c20", "c26", "c51", "c55", "c56", "c57"], "major": true, "inferable": true},
+  {"id": "P2", "type": "praise", "text": "'Vibe-training' framing: describing behaviour in plain language with no labeled data or elaborate rubrics matches how teams think and removes a bottleneck.", "items": ["c34", "c53", "c55"], "major": true, "inferable": true},
+  {"id": "P3", "type": "praise", "text": "Multi-turn simulation captures failures that happen across a sequence of interactions, a step up from single-prompt evals.", "items": ["c25"], "major": false, "inferable": true},
+  {"id": "P4", "type": "praise", "text": "General enthusiasm: wants to try it, has been looking for this, tried it and liked it, congratulations.", "items": ["c21", "c30", "c36", "c37", "c38", "c40", "c41", "c42", "c43", "c44", "c45", "c47", "c54"], "major": true, "inferable": true},
+  {"id": "P5", "type": "praise", "text": "Later Simulation launch: fake users with messy, challenging behaviour hit the agent before real users do, catching failures that demos and test scripts miss.", "items": ["c1", "c2", "c3", "c4", "c8", "c9", "c10", "c11", "c12", "c16"], "major": true, "inferable": false},
+  {"id": "P6", "type": "praise", "text": "Later Simulation launch: checks what the agent actually did to the world state (e.g. whether the refund really went through), not just what it said.", "items": ["c2", "c4", "c5", "c6", "c9", "c14", "c15", "c16"], "major": true, "inferable": false},
+  {"id": "P7", "type": "praise", "text": "Later Simulation launch: replay real production failures from the step where they broke and keep them as regression tests for every new version.", "items": ["c1", "c2", "c4", "c5", "c7", "c8", "c11"], "major": true, "inferable": false},
+  {"id": "P8", "type": "praise", "text": "Later Simulation launch: free plugin inside Claude Code, Codex, Copilot and Cursor that builds a digital twin from the repo and runs the real agent unchanged, with failures delivered alongside a verified code fix.", "items": ["c1", "c4", "c5", "c6", "c8", "c9", "c16"], "major": true, "inferable": false}
+ ],
+ "need_real": "strong",
+ "need_why": "Many commenters say they have the exact problem (sampling misses failures, GPT judges too costly) or are looking for or want to try it (c19, c20, c36, c47, c51, c54, c55, c56), the heavily engaged X posts endorse the testing need (c1, c2, c7), and nobody questions the point; the objections are only how/proof questions (c18, c23, c52).",
+ "alternatives": [
+  {"id": "A1", "name": "LLM-as-judge with a frontier model (GPT-4 / GPT-5 as judge)", "items": ["c18", "c19", "c55", "c56"]},
+  {"id": "A2", "name": "Sampling-based quality checks", "items": ["c19", "c20", "c51"]},
+  {"id": "A3", "name": "Hand-written test scripts and manually built test environments", "items": ["c8", "c9", "c16"]},
+  {"id": "A4", "name": "Judgment Labs", "items": ["c48"]},
+  {"id": "A5", "name": "Arga Labs", "items": ["c48"]},
+  {"id": "A6", "name": "Rystic", "items": ["c48"]},
+  {"id": "A7", "name": "Weflayr", "items": ["c48"]}
+ ],
+ "users": "AI engineers and teams shipping agents in production (customer-support-style agents, a coding-agent product c36, a travel AI c54, an AI form filler c20) who want to evaluate every interaction and catch failures cheaply instead of sampling with costly GPT judges."
+}
