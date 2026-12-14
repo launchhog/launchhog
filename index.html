@@ -572,7 +572,12 @@ footer .end{display:flex;justify-content:space-between;align-items:center;margin
 .top .lang{order:8}
 .drawl{order:10;display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:600;padding:7px 15px 7px 12px;border-radius:999px;background:var(--ink);color:var(--paper);white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s}
 .skn{order:9;position:relative;flex:none;margin-left:-12px}
-.ghl{order:11;flex:none;display:inline-grid;place-items:center;width:36px;height:36px;margin-left:-8px;border-radius:999px;color:var(--ink);transition:background .2s}.ghl:hover{background:var(--fill)}.ghl:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.ghl{order:11;flex:none;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px 0 11px;border-radius:999px;background:var(--fill);color:var(--ink);font:600 12.5px/1 var(--sans);text-decoration:none;transition:background .2s,color .2s}.ghl:hover{background:var(--ink);color:var(--paper)}
+@media(max-width:1099px){.ghl{width:34px;height:34px;padding:0;justify-content:center}.ghl span{display:none}}
+@media(max-width:560px){.ghl{width:36px;height:36px;margin-left:-8px;background:none}.ghl:hover{background:var(--fill);color:var(--ink)}}
+@media(max-width:560px){.top .wrap{column-gap:6px}}
+@media(max-width:370px){.lang .lgi{display:none}.lang select{padding-left:11px}}
+.ghl:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .foot .big a{color:inherit;text-decoration:none;background:linear-gradient(var(--hog),var(--hog)) 0 92%/100% .09em no-repeat}.foot .big a:hover{color:var(--hog2)}
 .fby{max-width:40em;margin:18px 0 0;font-size:15px;line-height:1.65;color:var(--ink3)}.fby a{color:var(--ink);font-weight:600;white-space:nowrap}
 .fol{position:fixed;right:20px;bottom:20px;z-index:45;width:min(340px,calc(100vw - 24px));display:grid;gap:10px;padding:18px 20px 18px;border-radius:22px;background:var(--surf);box-shadow:0 0 0 1px rgba(17,17,17,.06),0 24px 60px -18px rgba(17,17,17,.35);transform:translateY(18px);opacity:0;transition:transform .45s var(--ease),opacity .3s}
@@ -594,6 +599,9 @@ footer .end{display:flex;justify-content:space-between;align-items:center;margin
 .sknp .skl code{font-size:13px}
 .sknp .skl .btn{background:var(--surf);border-color:transparent;box-shadow:var(--sh1);min-height:36px;padding:6px 14px}.sknp .skl .btn:hover{background:var(--ink);color:var(--paper)}
 .sknp .more{justify-self:start}
+.sknl{display:flex;flex-wrap:wrap;gap:8px 20px}
+.hsk .hgh{align-self:flex-start;margin-top:16px}
+.fgh{margin:10px 0 0;font-size:15px;line-height:1.65}.fgh a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}.fgh a:hover{color:var(--hog2)}
 @media(max-width:1180px){.skn{margin-left:-6px}}
 @media(max-width:560px){.top .sknb span{display:none}.sknb{padding:8px 9px}.sknp{position:fixed;top:66px;left:12px;right:12px;width:auto}}
 .drawl:hover{transform:translateY(-1px) rotate(-1deg)}.drawl.on{box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--ink)}
@@ -1071,7 +1079,8 @@ html:not([lang=zh-CN]) .evr>div{grid-template-columns:minmax(0,15em) minmax(0,1f
   if(L.indexOf(s)<0){s='en';var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'];for(var i=0;i<ls.length;i++){var k=String(ls[i]).toLowerCase().split('-')[0];if(L.indexOf(k)>=0){s=k;break}}}
   window.YB_LANG=s;document.documentElement.lang=s==='zh'?'zh-CN':s;
   if(s!=='zh'){document.documentElement.classList.add('tx');setTimeout(function(){document.documentElement.classList.remove('tx')},4000)}
-  if(s!=='zh')document.write('<script src="i18n/'+s+'.js"><\/script><script src="i18n/content-'+(CL.indexOf(s)>=0?s:'en')+'.js"><\/script>');})();
+  window.YB_CL=CL.indexOf(s)>=0?s:'en';
+  if(s!=='zh')document.write('<script src="i18n/'+s+'.js"><\/script>');})();
 </script>
 </head>
 <body>
@@ -1080,9 +1089,9 @@ html:not([lang=zh-CN]) .evr>div{grid-template-columns:minmax(0,15em) minmax(0,1f
   <nav aria-label="章节"><a href="#home" data-pg="home">首页</a><a href="#rank" data-pg="rank">榜单</a><a href="#zone" data-pg="zone">分区</a><a href="#trend" data-pg="trend">趋势</a><a href="#how" data-pg="how">打法</a><a href="#talk" data-pg="talk">评论区</a></nav>
   <a class="drawl" href="#draw" data-pg="draw" aria-label="抽卡"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="3.5" width="8" height="11" rx="1.5" transform="rotate(-10 6.5 9)"/><rect x="6" y="1.5" width="8" height="11" rx="1.5" fill="currentColor" fill-opacity=".18"/></svg>抽卡</a>
   <div class="skn" id="skn"><button type="button" class="sknb" id="sknB" aria-label="安装 Skill" aria-expanded="false" aria-controls="sknP"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5 6.5 8 3 11.5M8.5 12H13"/></svg><span class="l">安装 Skill</span><span class="s" aria-hidden="true">Skill</span></button>
-    <div class="sknp" id="sknP" hidden><b id="sknH"></b><p id="sknT"></p><div class="skl"><code id="sknCmd"></code><button type="button" class="btn" id="sknCopy"></button></div><a class="more" href="#home" id="sknMore"></a></div></div>
+    <div class="sknp" id="sknP" hidden><b id="sknH"></b><p id="sknT"></p><div class="skl"><code id="sknCmd"></code><button type="button" class="btn" id="sknCopy"></button></div><div class="sknl"><a class="more" href="#home" id="sknMore"></a><a class="more" href="https://github.com/launchhog/launchhog" target="_blank" rel="noopener">开源代码在 GitHub ↗</a></div></div></div>
   <label class="lang"><span class="vh">Language</span><svg class="lgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><select id="lang" aria-label="Language"></select></label>
-  <a class="ghl" href="https://github.com/launchhog/launchhog" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a class="ghl" href="https://github.com/launchhog/launchhog" aria-label="Star on GitHub"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>Star</span></a>
   <div class="qs"><input id="qs" type="search" placeholder="搜索产品…" autocomplete="off" aria-label="搜索产品"><kbd>⌘K</kbd><div class="qr" id="qr"></div></div>
 </div></header>
 
@@ -1107,7 +1116,7 @@ html:not([lang=zh-CN]) .evr>div{grid-template-columns:minmax(0,15em) minmax(0,1f
 <section class="hs" id="skill"><div class="wrap">
   <div class="hband">
     <div class="hsk rv"><h2 id="sklH"></h2><p id="sklP"></p>
-      <div class="skl"><span class="ic" id="sklI"></span><code id="sklCmd"></code><button type="button" class="btn" id="sklCopy"></button></div></div>
+      <div class="skl"><span class="ic" id="sklI"></span><code id="sklCmd"></code><button type="button" class="btn" id="sklCopy"></button></div><a class="more hgh" href="https://github.com/launchhog/launchhog" target="_blank" rel="noopener">开源代码在 GitHub ↗</a></div>
     <div class="hev rv" style="--d:.06s" id="sklEv"></div>
   </div>
 </div></section>
@@ -1231,6 +1240,7 @@ html:not([lang=zh-CN]) .evr>div{grid-template-columns:minmax(0,15em) minmax(0,1f
 <footer class="foot"><div class="wrap">
   <p class="big">Built by <a href="https://x.com/saturnddd" target="_blank" rel="noopener">Saturn</a>.</p>
   <p class="fby" id="fby"></p>
+  <p class="fgh"><a href="https://github.com/launchhog/launchhog" target="_blank" rel="noopener">在 GitHub 上给 LaunchHog 点 Star ↗</a></p>
   <div class="end"><span>数据从哪来<button type="button" class="info" data-src="m-src" aria-label="说明">i</button></span><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="30" ry="25" fill="#FF7FA8"/><ellipse cx="21.5" cy="32" rx="5.5" ry="9" fill="#B02A58"/><ellipse cx="42.5" cy="32" rx="5.5" ry="9" fill="#B02A58"/></svg><span>SNAPSHOT 2026.12.04</span></div>
 </div></footer>
 
@@ -1240,6 +1250,15 @@ html:not([lang=zh-CN]) .evr>div{grid-template-columns:minmax(0,15em) minmax(0,1f
 </div>
 <div class="tip" id="tip" role="status"></div>
 
+<script>
+(function(){var L=window.YB_LANG,D=(window.I18N||{})[L];
+  if(D){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode())){var v=n.nodeValue,k=v.trim();if(k&&/[\u3000-\u9fff]/.test(k)&&D[k]!=null)n.nodeValue=v.replace(k,D[k])}
+    document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(function(el){['placeholder','aria-label','title'].forEach(function(a){var v=el.getAttribute(a);if(v&&D[v]!=null)el.setAttribute(a,D[v])})})}
+  var sl=document.getElementById('lang'),NM={zh:'中文',en:'English',ja:'日本語',ko:'한국어',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',ru:'Русский'};if(sl&&!sl.options.length&&NM[L]){var o=document.createElement('option');o.textContent=NM[L];sl.appendChild(o)}
+  document.documentElement.classList.remove('tx');
+  if(!location.hash||location.hash==='#home')document.querySelectorAll('#hh1,.hsub.rv,.ctas.rv').forEach(function(e){e.classList.add('in')});   // the static hero shows while the data loads
+  if(L&&L!=='zh')document.write('<script src="i18n/content-'+window.YB_CL+'.js"><\/script>');})();
+</script>
 <script src="data/products.js"></script>
 <script>
 {
