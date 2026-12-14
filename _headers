@@ -1,3 +1,12 @@
 # Cloudflare Pages headers: the data API can be read from any origin (browser-based agents, notebooks).
 /api/*
   Access-Control-Allow-Origin: *
+
+# Product images and the vendored three.js rarely change: let browsers reuse them without
+# re-checking on every visit. HTML, data and the API keep Cloudflare's default (always re-checked)
+# so data updates show at once.
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/vendor/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
